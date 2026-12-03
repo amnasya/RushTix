@@ -1,5 +1,6 @@
 const express = require('express');
 const { resetDatabase, validateResetOptions } = require('./schema');
+const { purchase, validateOrderRequest, MESSAGES } = require('./purchase');
 
 function sendError(res, status, code, message) {
   res.status(status).json({ code, message });
@@ -28,6 +29,17 @@ function createApp({ config, pool, availability, metrics } = {}) {
     res.json(data);
   });
 
+  app.post('/api/orders', async (req, res) => {
+    const order = validateOrderRequest(req.body);
+    if (!order) {
+      metrics?.recordOrderResult('INVALID_REQUEST');
+      return sendError(res, 400, 'INVALID_REQUEST', MESSAGES.INVALID_REQUEST);
+    }
+    const result = await purchase(pool, config.purchaseMode, order);
+    metrics?.recordOrderResult(result.status === 201 ? 'CREATED' : result.body.code);
+    res.status(result.status).json(result.body);
+  });
+
   app.post('/api/admin/reset', async (req, res) => {
     if (!config.adminEnabled) {
       return sendError(res, 404, 'NOT_FOUND', 'Tidak ditemukan');
@@ -42,6 +54,18 @@ function createApp({ config, pool, availability, metrics } = {}) {
     const result = await resetDatabase(pool, config.purchaseMode, options);
     availability?.clear();
     res.json(result);
+  });
+
+  // Error handler global: JSON rusak → 400, error lain → 500. Selalu berformat { code, message }.
+  // eslint-disable-next-line no-unused-vars
+  app.use((err, req, res, next) => {
+    if (err.type === 'entity.parse.failed') {
+      if (req.path === '/api/orders') metrics?.recordOrderResult('INVALID_REQUEST');
+      return sendError(res, 400, 'INVALID_REQUEST', MESSAGES.INVALID_REQUEST);
+    }
+    if (req.path === '/api/orders') metrics?.recordOrderResult('INTERNAL_ERROR');
+    console.error(err);
+    sendError(res, 500, 'INTERNAL_ERROR', MESSAGES.INTERNAL_ERROR);
   });
 
   return app;
