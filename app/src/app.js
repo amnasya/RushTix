@@ -18,6 +18,16 @@ function createApp({ config, pool, availability, metrics } = {}) {
     }
   });
 
+  app.get('/api/concerts/:id', async (req, res) => {
+    const id = Number(req.params.id);
+    if (!/^\d+$/.test(req.params.id) || !Number.isSafeInteger(id) || id < 1) {
+      return sendError(res, 404, 'NOT_FOUND', 'Konser tidak ditemukan');
+    }
+    const data = await availability.get(id);
+    if (!data) return sendError(res, 404, 'NOT_FOUND', 'Konser tidak ditemukan');
+    res.json(data);
+  });
+
   app.post('/api/admin/reset', async (req, res) => {
     if (!config.adminEnabled) {
       return sendError(res, 404, 'NOT_FOUND', 'Tidak ditemukan');

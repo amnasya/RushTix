@@ -1,6 +1,7 @@
 const { loadConfig } = require('./config');
 const { createPool } = require('./db');
 const { createApp } = require('./app');
+const { createAvailabilityService } = require('./availability');
 const { resetDatabase, validateResetOptions, isDatabaseInitialized } = require('./schema');
 
 async function main() {
@@ -11,7 +12,8 @@ async function main() {
     console.log(`Database kosong, data awal dibuat (penjualan dibuka ${result.saleOpensAt})`);
   }
 
-  const app = createApp({ config, pool });
+  const availability = createAvailabilityService(pool, { cacheMs: config.availabilityCacheMs });
+  const app = createApp({ config, pool, availability });
 
   const server = app.listen(config.port, () => {
     console.log(`RushTix berjalan di port ${config.port} (mode=${config.purchaseMode}, pool=${config.dbPoolSize}, cacheMs=${config.availabilityCacheMs})`);

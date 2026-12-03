@@ -1,6 +1,7 @@
 const { loadConfig } = require('../src/config');
 const { createPool } = require('../src/db');
 const { createApp } = require('../src/app');
+const { createAvailabilityService } = require('../src/availability');
 
 async function testContext({ mode = 'safe', cacheMs = 0, adminEnabled = true } = {}) {
   const config = loadConfig({
@@ -10,7 +11,8 @@ async function testContext({ mode = 'safe', cacheMs = 0, adminEnabled = true } =
     ADMIN_ENABLED: adminEnabled ? 'true' : 'false',
   });
   const pool = createPool(config);
-  const app = createApp({ config, pool });
+  const availability = createAvailabilityService(pool, { cacheMs: config.availabilityCacheMs });
+  const app = createApp({ config, pool, availability });
   return {
     app,
     pool,
