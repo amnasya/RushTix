@@ -69,6 +69,7 @@
       "errorRate": 0,
       "successPerSec": 50,
       "dropped": 0,
+      "offered": 15000,
       "hasData": true
     },
     {
@@ -79,6 +80,7 @@
       "errorRate": 0,
       "successPerSec": 100.01666666666667,
       "dropped": 0,
+      "offered": 30000,
       "hasData": true
     },
     {
@@ -89,6 +91,7 @@
       "errorRate": 0,
       "successPerSec": 150.01666666666668,
       "dropped": 0,
+      "offered": 45000,
       "hasData": true
     },
     {
@@ -99,6 +102,7 @@
       "errorRate": 0,
       "successPerSec": 200.01666666666668,
       "dropped": 0,
+      "offered": 60000,
       "hasData": true
     },
     {
@@ -109,6 +113,7 @@
       "errorRate": 0,
       "successPerSec": 250.01666666666668,
       "dropped": 0,
+      "offered": 75000,
       "hasData": true
     },
     {
@@ -119,6 +124,7 @@
       "errorRate": 0,
       "successPerSec": 287.21666666666664,
       "dropped": 3716,
+      "offered": 90000,
       "hasData": true
     },
     {
@@ -129,6 +135,7 @@
       "errorRate": 0,
       "successPerSec": 350.8666666666667,
       "dropped": 21371,
+      "offered": 105000,
       "hasData": true
     },
     {
@@ -139,6 +146,7 @@
       "errorRate": 0,
       "successPerSec": 397.85,
       "dropped": 36992,
+      "offered": 120000,
       "hasData": true
     },
     {
@@ -149,6 +157,7 @@
       "errorRate": 0,
       "successPerSec": 448.71666666666664,
       "dropped": 51435,
+      "offered": 135000,
       "hasData": true
     },
     {
@@ -159,8 +168,10 @@
       "errorRate": 0,
       "successPerSec": 493.21666666666664,
       "dropped": 70904,
+      "offered": 150000,
       "hasData": true
     }
   ],
-  "capacity": 250
+  "capacity": 250,
+  "capacityPassedAfterFailure": false
 }

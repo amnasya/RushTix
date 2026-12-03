@@ -47,5 +47,5 @@ dropped_iterations (permintaan yang tidak sempat dikirim k6): **209960**
 | 450 | 1800 | 1185.3 ms | 1197.3 ms | 0.00% | 448.7 | 51435 |
 | 500 | 2000 | 1652.4 ms | 1686.7 ms | 0.00% | 493.2 | 70904 |
 
-**C = 250 order/s** (laju beli tertinggi dengan p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%)
+**C = 250 order/s** (anak tangga terakhir sebelum kegagalan pertama yang memenuhi: p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%, dropped ≤ 1% dari request yang direncanakan)
 

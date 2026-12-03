@@ -145,10 +145,13 @@ async function main() {
         errorRate: all.errorRate,
         successPerSec: order.successPerSec,
         dropped: droppedBetween(dropped, stair.startSec, stair.endSec),
+        offered: (stair.orderRate + stair.availRate) * (stair.endSec - stair.startSec),
         hasData: all.count > 0,
       };
     }).filter((s) => s.hasData);
-    report.capacity = capacityFromStairs(report.stairs);
+    const result = capacityFromStairs(report.stairs);
+    report.capacity = result.capacity;
+    report.capacityPassedAfterFailure = result.passedAfterFailure;
   }
 
   if (Array.isArray(meta.phases) && meta.phases.length > 0) {

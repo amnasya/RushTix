@@ -78,7 +78,9 @@ function recoveryTimeSec(samples, {
   for (let t = start; t <= lastSec + 1; t++) {
     if (healthy(t)) {
       if (streakStart === null) streakStart = t;
-      if (t - streakStart + 1 >= sustainSec) return streakStart - spikeEndSec;
+      // Jendela sehat pertama [streakStart - windowSec, streakStart) berarti latensi sudah normal sejak
+      // streakStart - windowSec. Lebar jendela pengukuran tidak ikut dihitung sebagai waktu pemulihan.
+      if (t - streakStart + 1 >= sustainSec) return Math.max(0, streakStart - windowSec - spikeEndSec);
     } else {
       streakStart = null;
     }
@@ -86,13 +88,22 @@ function recoveryTimeSec(samples, {
   return null;
 }
 
-function capacityFromStairs(rows, slo = SLO) {
-  let best = null;
+// C = laju beli anak tangga terakhir yang lolos SLO sebelum kegagalan pertama.
+// Anak tangga dianggap gagal juga bila request yang tidak sempat dikirim (dropped) > maxDropRatio dari yang direncanakan.
+// passedAfterFailure = ada anak tangga yang lolos setelah kegagalan (tanda gangguan lingkungan; hasil perlu dicurigai).
+function capacityFromStairs(rows, slo = SLO, { maxDropRatio = 0.01 } = {}) {
+  let capacity = null;
+  let failed = false;
+  let passedAfterFailure = false;
   for (const row of rows) {
-    const ok = row.p95Availability < slo.availabilityP95 && row.p95Order < slo.orderP95 && row.errorRate < slo.errorRate;
-    if (ok && (best === null || row.orderRate > best)) best = row.orderRate;
+    const dropRatio = row.offered > 0 ? (row.dropped || 0) / row.offered : 0;
+    const ok = row.p95Availability < slo.availabilityP95 && row.p95Order < slo.orderP95
+      && row.errorRate < slo.errorRate && dropRatio <= maxDropRatio;
+    if (!ok) failed = true;
+    else if (failed) passedAfterFailure = true;
+    else capacity = row.orderRate;
   }
-  return best;
+  return { capacity, passedAfterFailure };
 }
 
 function k6Saturation(lines, { container = 'rushtix-k6', limitPct = 540, consecutive = 3 } = {}) {
@@ -174,7 +185,10 @@ function renderMarkdown(r) {
     for (const s of r.stairs) {
       out.push(`| ${s.orderRate} | ${s.availRate} | ${fmtMs(s.p95Availability)} | ${fmtMs(s.p95Order)} | ${fmtPct(s.errorRate)} | ${fmtNum(s.successPerSec)} | ${s.dropped} |`);
     }
-    out.push('', `**C = ${r.capacity === null ? 'tidak ada anak tangga yang memenuhi SLO' : `${r.capacity} order/s`}** (laju beli tertinggi dengan p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%)`, '');
+    out.push('', `**C = ${r.capacity === null ? 'tidak ada (anak tangga pertama sudah gagal)' : `${r.capacity} order/s`}** (anak tangga terakhir sebelum kegagalan pertama yang memenuhi: p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%, dropped ≤ 1% dari request yang direncanakan)`, '');
+    if (r.capacityPassedAfterFailure) {
+      out.push('> **Peringatan:** ada anak tangga yang lolos SETELAH anak tangga yang gagal. Ini tidak wajar untuk beban yang naik terus dan biasanya tanda gangguan lingkungan. Hasil run ini perlu dicurigai.', '');
+    }
   }
 
   if (r.phases) {
@@ -192,7 +206,7 @@ function renderMarkdown(r) {
     out.push('## Recovery time', '');
     if (r.recovery === 'no-baseline') out.push('Baseline tidak diberikan (`--baseline <folder run load>`), recovery time tidak dihitung.');
     else if (r.recovery === null) out.push('**Tidak pulih** sampai data berakhir (p95 ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1% selama 30 detik tidak tercapai).');
-    else out.push(`**${r.recovery} detik** setelah lonjakan berakhir (detik ke-${r.spikeEndSec}), p95 kembali ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik.`);
+    else out.push(`**${r.recovery} detik** setelah lonjakan berakhir (detik ke-${r.spikeEndSec}): sejak saat itu p95 (jendela 10 detik) ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik.`);
     out.push('');
   }
 

@@ -13,7 +13,7 @@ SLO: p95 cek kuota < 500 ms, p95 beli < 1.000 ms, error (5xx + timeout) < 1%.
 |---|---|---|
 | Q1 | Berapa request per detik yang bisa ditangani sebelum melambat/gagal? | **C = 300 order/detik** (median 3 run: 250, 300, 300), setara **±1.500 request/detik** termasuk cek kuota. Di atas itu p95 melompat dari puluhan ms ke **±1 detik** dalam satu anak tangga. Bottleneck: **CPU satu proses Node.js** (mentok 1,00 core). |
 | Q2 | Bagaimana perilakunya saat lonjakan? | Saat penjualan dibuka (3× C), p95 beli **2,3–5,0 detik** dan **40–51% percobaan beli tidak terlayani** (4 dari 4 run tanpa cache). Pada 4× C muncul **3.760 timeout** (>10 detik). Tidak ada error 5xx: sistem **mengantre**, tidak menolak. Fase **pra-buka** melanggar SLO di 3 run pagi (p95 cek kuota 930–1.083 ms), tetapi tidak pada run malam (10 ms). Temuan pra-buka ini **dipengaruhi kondisi lingkungan**, bukan temuan yang kokoh. |
-| Q3 | Berapa lama pulih setelah lonjakan? | Spike 3× C: **15 / 19 / 79 / 160 detik (median ±49 detik)**, variasinya besar. Stress (1,5× C ditahan 5 menit): **28 detik**. Spike 4× C: **95 detik**. |
+| Q3 | Berapa lama pulih setelah lonjakan? | Spike 3× C (Run 5, 3 ulangan): **9 / 69 / 150 detik → median 69 detik**, variasinya besar. Stress (1,5× C ditahan 5 menit): **18 detik**. Spike 4× C: **85 detik**. Run spike malam (`001712`, volume baru): 5 detik. Recovery dihitung sejak lonjakan berakhir sampai latensi kembali normal. |
 | Q4 | Apakah kuota tetap benar di bawah konkurensi tinggi? | Mode **naive**: **520–523 tiket terjual untuk 100 kursi** dan 20–23 user membeli ganda (3/3 run FAIL). Mode **safe**: **tepat 100** tiket, 0 duplikat (3/3 run PASS). Varian 1.000 kursi: naive 4.202 terjual (FAIL), safe tepat 1.000 (PASS). **Temuan paling kokoh**: tidak bergantung pada kecepatan lingkungan. |
 
 ### Seberapa kokoh setiap temuan
@@ -23,7 +23,7 @@ SLO: p95 cek kuota < 500 ms, p95 beli < 1.000 ms, error (5xx + timeout) < 1%.
 | Overselling & beli ganda di mode naive, tepat di mode safe | **Kokoh** | 8/8 run konsisten, ini soal kebenaran data, bukan kecepatan |
 | Kapasitas ±300 order/s, bottleneck CPU Node | **Kokoh** (pagi) | 3/3 run pagi konsisten + bukti CPU 1,00 core dari Prometheus |
 | Saat buka 3× C: lambat (detik) dan ±40–51% beli tidak terlayani, tanpa 5xx | **Kokoh** | 4/4 run spike tanpa cache |
-| Recovery time spike | **Variasi besar** (15–160 dtk) | Bergantung panjang antrean sisa dan gangguan I/O |
+| Recovery time spike | **Variasi besar** (5–150 dtk) | Bergantung panjang antrean sisa dan gangguan I/O |
 | Pra-buka saja sudah melanggar SLO | **Tidak kokoh** | 3 run pagi ya, 1 run malam tidak |
 | Cache mempercepat cek kuota | **Kokoh** | p95 1,6–4,7 ms di semua run dengan cache |
 | Cache menaikkan kapasitas pembelian | **Belum bisa disimpulkan** | Tertutup macetnya I/O lingkungan (lihat Run 8) |
@@ -73,7 +73,7 @@ Naik ke 1,5× C (450 beli/s + 1.800 cek/s), **ditahan 5 menit**, turun ke 0,2× 
 | Turun (540–570) | 5.531 ms | 5.811 ms | 247,9 | 0% |
 | Pemulihan (570–870) | 3,5 ms | 7,6 ms | 59,9 | 0% |
 
-**Recovery time: 28 detik.** Cara sistem gagal: **melambat** (antrean), bukan crash dan bukan error 5xx.
+**Recovery time: 18 detik.** Cara sistem gagal: **melambat** (antrean), bukan crash dan bukan error 5xx.
 Lonjakan p95 justru terjadi di fase "turun" (5,5 detik), yaitu saat antrean yang menumpuk sedang dikosongkan.
 4.031 dari 205.650 percobaan beli (1,96%) tidak terlayani.
 
@@ -89,13 +89,13 @@ Lonjakan p95 justru terjadi di fase "turun" (5,5 detik), yaitu saat antrean yang
 | **Tidak terlayani** | fans gagal masuk | **40,3%** | **51,3%** | **50,5%** |
 | Beli terlalu dini (403) | | 1.190 | 1.191 | 1.191 |
 | Error 5xx / timeout | | 0 / 0 | 0 / 0 | 0 / 1 |
-| **Recovery time** | | **19 dtk** | **79 dtk** | **160 dtk** |
+| **Recovery time** | | **9 dtk** | **69 dtk** | **150 dtk** |
 
-Median recovery: **79 detik**. Variasinya besar karena bergantung pada panjang antrean yang tersisa saat lonjakan berakhir.
+Median recovery: **69 detik**. Variasinya besar karena bergantung pada panjang antrean yang tersisa saat lonjakan berakhir.
 
 **Varian 4× C** (`20261203-230444_spike_safe_x4`, 1.200 beli/detik): p95 beli saat buka **9.999 ms**
 (menyentuh batas timeout 10 detik), **3.760 timeout**, error beli 5,66% saat buka.
-Hanya **25,5%** percobaan beli yang sukses (74,5% tidak terlayani). Recovery 95 detik.
+Hanya **25,5%** percobaan beli yang sukses (74,5% tidak terlayani). Recovery 85 detik.
 
 ### Run 6–7 — Quota (integritas data) · 100 kursi, 500 pembeli unik + 50 percobaan beli kedua serentak
 
@@ -125,9 +125,9 @@ folder `*_diagcache`, `*_diagnocache`, `*_diagcache2`, `*_diagfresh`). Run 8 diu
 | Run | Cache | Hasil |
 |---|---|---|
 | `20261203-235902_capacity_safe_before` | 0 | Macet di anak tangga **pertama** (50 order/s: p95 10 dtk, 250 timeout), dihentikan otomatis |
-| `20261203-235951_capacity_safe_tuned2` | 1.000 ms | Loncat-loncat: 50/s → 4,2 dtk; 250/s → 8 ms; 300/s → 479 ms; ≥350/s → 3–10 dtk. C terhitung 300 |
-| `20261204-001712_spike_safe_before` | 0 | Pra-buka p95 cek kuota **10 ms**; buka p95 beli 2,3 dtk; 57,8% beli sukses; recovery **15 dtk** |
-| `20261204-002750_spike_safe_tuned2` | 1.000 ms | Pra-buka p95 cek kuota **1,6 ms**; buka p95 beli 10 dtk, 3.609 timeout; 24,9% beli sukses; recovery 72 dtk |
+| `20261203-235951_capacity_safe_tuned2` | 1.000 ms | Loncat-loncat: 50/s → 4,2 dtk; 250/s → 8 ms; 300/s → 479 ms; ≥350/s → 3–10 dtk. C **tidak ada** (anak tangga pertama gagal); analisis memberi peringatan "lolos setelah gagal" |
+| `20261204-001712_spike_safe_before` | 0 | Pra-buka p95 cek kuota **10 ms**; buka p95 beli 2,3 dtk; 57,8% beli sukses; recovery **5 dtk** |
+| `20261204-002750_spike_safe_tuned2` | 1.000 ms | Pra-buka p95 cek kuota **1,6 ms**; buka p95 beli 10 dtk, 3.609 timeout; 24,9% beli sukses; recovery 62 dtk |
 
 Pola hasilnya acak dan tidak mengikuti variabel yang diubah. Pengukuran lingkungan **tanpa beban uji** (pgbench, 90 detik)
 menunjukkan commit PostgreSQL turun dari 1.400–2.600/detik ke **200–440/detik selama ±25 detik**. Disk VM Docker macet
@@ -143,12 +143,22 @@ Tidak dijalankan (opsional, ±1 jam). Perintah: `.\scripts\run-test.ps1 -Test so
 
 ## Validitas dan batasan
 
+- **Definisi recovery time:** detik sejak lonjakan berakhir sampai latensi kembali normal, yaitu p95 jendela 10 detik
+  ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik. Lebar jendela 10 detik tidak ikut dihitung.
+- **Angka di atas kapasitas dibentuk oleh batas 2.000 VU.** k6 memakai maksimal 2.000 virtual user (±1.000 per scenario
+  cek kuota dan beli; 50 untuk beli dini). Saat server melambat, semua VU sibuk menunggu, sehingga:
+  - p95 di atas C (±1 detik di capacity, 2,3–5 detik saat spike) kira-kira = jumlah request yang sedang menunggu ÷ throughput server.
+    Dengan lebih banyak VU, antrean (dan p95) akan lebih panjang.
+  - "Tidak terlayani" = request yang tidak sempat dikirim karena VU habis (*dropped*) ditambah timeout. Angkanya bergantung pada
+    pembagian VU per scenario. Artinya dibaca sebagai "pengguna yang tidak mendapat giliran", bukan "server menolak".
+  - Di atas C, pembelian yang terkirim tetap diproses (tanpa 5xx). Sistem **melambat**, bukan gagal.
+
 - CPU container k6 maksimal 298% dari batas 600% di semua run. Tidak ada run yang ditandai "k6 jenuh".
 - Di host Docker yang sama berjalan container project lain (cluster kind `task-tracker-control-plane`, `studmate-postgres`)
   sepanjang pengujian. Pengukuran tanpa beban uji (pgbench) menunjukkan **disk VM Docker macet secara intermiten**
   (commit turun 5–10× selama ±25 detik). Ini batasan utama pengujian, dan karena inilah Run 8 tidak meyakinkan.
 - Run 2–7 dijalankan berurutan pada satu volume database. Latensi di fase normal semua run konsisten (p95 cek kuota 2,3–2,9 ms),
-  tetapi variasi recovery time (15–160 dtk) dan perbedaan hasil pra-buka pagi vs malam kemungkinan ikut dipengaruhi gangguan I/O tersebut.
+  tetapi variasi recovery time (5–150 dtk) dan perbedaan hasil pra-buka pagi vs malam kemungkinan ikut dipengaruhi gangguan I/O tersebut.
 - **Rekomendasi pengulangan:** hentikan container project lain, jalankan setiap run dengan `-FreshDb`, dan ukur pgbench
   sebelum run untuk memastikan lingkungan tenang.
 - Skala jauh di bawah Ticketmaster. Yang ditiru adalah **pola** dan **rasio permintaan terhadap kapasitas** (3–4× C).

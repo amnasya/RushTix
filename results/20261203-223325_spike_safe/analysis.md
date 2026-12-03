@@ -51,5 +51,5 @@ p95 baseline: availability 2.3 ms, order 8.7 ms
 
 ## Recovery time
 
-**19 detik** setelah lonjakan berakhir (detik ke-300), p95 kembali ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik.
+**9 detik** setelah lonjakan berakhir (detik ke-300): sejak saat itu p95 (jendela 10 detik) ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik.
 

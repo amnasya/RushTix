@@ -51,5 +51,7 @@ dropped_iterations (permintaan yang tidak sempat dikirim k6): **494000**
 | 650 | 2600 | 2373.5 ms | 10000.2 ms | 3.83% | 267.8 | 92218 |
 | 700 | 2800 | 2363.2 ms | 9252.5 ms | 0.23% | 280.4 | 99101 |
 
-**C = 300 order/s** (laju beli tertinggi dengan p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%)
+**C = tidak ada (anak tangga pertama sudah gagal)** (anak tangga terakhir sebelum kegagalan pertama yang memenuhi: p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%, dropped ≤ 1% dari request yang direncanakan)
+
+> **Peringatan:** ada anak tangga yang lolos SETELAH anak tangga yang gagal. Ini tidak wajar untuk beban yang naik terus dan biasanya tanda gangguan lingkungan. Hasil run ini perlu dicurigai.
 

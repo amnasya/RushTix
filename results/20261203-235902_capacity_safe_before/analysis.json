@@ -72,8 +72,10 @@
       "errorRate": 0.13248542660307366,
       "successPerSec": 6.283333333333333,
       "dropped": 1279,
+      "offered": 15000,
       "hasData": true
     }
   ],
-  "capacity": null
+  "capacity": null,
+  "capacityPassedAfterFailure": false
 }

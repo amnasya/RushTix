@@ -75,3 +75,43 @@ test('tanpa cache (cacheMs 0) selalu membaca data terbaru', async (t) => {
   const res = await request(ctx.app).get('/api/concerts/1');
   assert.equal(res.body.categories[0].remaining, 95);
 });
+
+test('cache single-flight: 20 request bersamaan saat cache kosong hanya memuat dari DB sekali', async (t) => {
+  const { createAvailabilityService } = require('../src/availability');
+  const ctx = await testContext();
+  t.after(() => ctx.close());
+  await reset(ctx.app, { quotaPerCategory: 100 });
+  let queries = 0;
+  const countingPool = { query: (...args) => { queries += 1; return ctx.pool.query(...args); } };
+  const service = createAvailabilityService(countingPool, { cacheMs: 60000 });
+  const results = await Promise.all(Array.from({ length: 20 }, () => service.get(1)));
+  assert.ok(results.every((r) => r.categories[0].remaining === 100));
+  assert.equal(queries, 2); // 1 kali muat = 2 query (konser + kategori)
+});
+
+test('cache: hasil muat yang dimulai sebelum clear() tidak disimpan sebagai data terbaru', async (t) => {
+  const { createAvailabilityService } = require('../src/availability');
+  const ctx = await testContext();
+  t.after(() => ctx.close());
+  await reset(ctx.app, { quotaPerCategory: 100 });
+  const service = createAvailabilityService(ctx.pool, { cacheMs: 60000 });
+  const inFlight = service.get(1); // muat dimulai...
+  service.clear(); // ...lalu reset terjadi sebelum muat selesai
+  await inFlight;
+  await ctx.pool.query('UPDATE ticket_categories SET sold = 5');
+  const fresh = await service.get(1);
+  assert.equal(fresh.categories[0].remaining, 95);
+});
+
+test('cache: kegagalan muat tidak disimpan di cache', async (t) => {
+  const { createAvailabilityService } = require('../src/availability');
+  const ctx = await testContext();
+  t.after(() => ctx.close());
+  await reset(ctx.app, { quotaPerCategory: 100 });
+  let fail = true;
+  const flakyPool = { query: (...args) => (fail ? Promise.reject(new Error('db down')) : ctx.pool.query(...args)) };
+  const service = createAvailabilityService(flakyPool, { cacheMs: 60000 });
+  await assert.rejects(service.get(1), /db down/);
+  fail = false;
+  assert.equal((await service.get(1)).categories[0].remaining, 100);
+});

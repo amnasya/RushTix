@@ -103,8 +103,9 @@ Contoh: `$B = 'results\20261203-220000_load_safe'`.
 - **SLO**: p95 cek kuota < 500 ms, p95 beli < 1000 ms, error (5xx + timeout) < 1%.
   403 (belum dibuka) dan 409 (kuota habis / sudah membeli) **bukan error**.
 - **C**: laju beli (order/detik) tertinggi yang masih memenuhi SLO di uji capacity, dengan cek kuota berjalan 4× laju beli.
-- **Recovery time**: detik dari akhir lonjakan sampai p95 (jendela 10 detik) ≤ maks(1,2 × baseline, baseline + 50 ms)
-  dan error < 1%, bertahan 30 detik berturut-turut.
+- **Recovery time**: detik dari akhir lonjakan sampai latensi kembali normal: p95 (jendela 10 detik) ≤ maks(1,2 × baseline,
+  baseline + 50 ms) dan error < 1%, bertahan 30 detik berturut-turut. Lebar jendela 10 detik tidak ikut dihitung.
+- **C** dipilih dari anak tangga terakhir yang lolos **sebelum kegagalan pertama** (dropped juga harus ≤ 1%).
 
 ## Batasan pengujian
 

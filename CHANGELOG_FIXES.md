@@ -3,6 +3,20 @@
 Catatan perbaikan bug (terbaru → terlama). Cari dulu di sini sebelum memperbaiki bug baru:
 `grep -n -i "<gejala|komponen>" CHANGELOG_FIXES.md`
 
+### Fix #4 — Temuan review akhir: C bisa salah pilih, recovery kelebihan 10 detik, cache tanpa single-flight
+
+| | |
+|---|---|
+| Tanggal | 2026-12-04 |
+| File | `scripts/lib/analysis.js` (`capacityFromStairs`, `recoveryTimeSec`), `scripts/analyze.js`, `app/src/availability.js` |
+| Masalah | (a) `capacityFromStairs` memilih anak tangga lolos **tertinggi** walaupun ada yang gagal sebelumnya dan mengabaikan *dropped*. Run `235951_capacity_safe_tuned2` (50/s gagal 4,2 dtk, 250/300 lolos) tertulis "C = 300". (b) Recovery = akhir jendela sehat pertama, sehingga lebar jendela 10 dtk ikut terhitung (test rencana: latensi normal di detik 60, tertulis 30 bukan 20). (c) Cache cek kuota: 20 request serentak saat cache kosong memicu **40 query** (20× muat). Muat yang dimulai sebelum reset menyimpan data lama setelah `clear()`. |
+| Akar | (a) Pemilihan maksimum tanpa urutan. (b) Konvensi jendela trailing `[t−10, t)` tanpa koreksi. (c) Cache menyimpan nilai, bukan promise, dan `cache.set` setelah `await` tanpa memeriksa apakah sudah di-`clear()`. |
+| Fix | (a) C = anak tangga terakhir sebelum kegagalan pertama; gagal juga bila dropped > 1% request yang direncanakan; laporan memberi peringatan bila ada yang lolos setelah gagal. (b) Recovery = `max(0, awalStreak − 10 − akhirLonjakan)`. (c) Cache menyimpan promise (single-flight), entri gagal dihapus, dan hasil muat lama tidak disimpan bila entrinya sudah di-`clear()`. |
+| Verifikasi | Test baru/diubah RED → GREEN: `capacityFromStairs: anak tangga yang lolos SETELAH…`, `…dropped > 1%…`, `recovery: pulih 20 dtk…` (30→20), `recovery: error…` (60→50), `recovery: semua endpoint…` (60→50), `cache single-flight…` (40 query → 2), `cache: hasil muat … sebelum clear()…` (100 → 95). Suite app 40/40, test murni 21/21. Analisis ulang semua run: C pagi tetap 250/300/300; `tuned2` jadi "tidak ada" + peringatan; recovery turun 10 dtk (stress 28→18, spike 19/79/160→9/69/150, 4× C 95→85). |
+| Pelajaran | Metrik turunan yang dijadikan jawaban penelitian (C, recovery) harus diuji dengan pola data "tidak ideal" (gagal lalu lolos), bukan hanya kurva monoton. |
+| Log Keyword | `capacityFromStairs`, `passedAfterFailure`, `recoveryTimeSec`, `windowSec`, `single-flight`, `availability cache` |
+| Deploy | Lokal. Hasil analisis semua run sudah diperbarui. Fix cache baru berpengaruh pada run berikutnya (Run 8 ulang). |
+
 ### Fix #3 — Hasil "sesudah tuning" tidak sah: volume PostgreSQL yang sudah lambat membuat commit tertahan, bukan efek cache
 
 | | |

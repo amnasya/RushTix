@@ -72,6 +72,7 @@
       "errorRate": 0,
       "successPerSec": 48.166666666666664,
       "dropped": 300,
+      "offered": 15000,
       "hasData": true
     },
     {
@@ -82,6 +83,7 @@
       "errorRate": 0.1289156081905709,
       "successPerSec": 53.96666666666667,
       "dropped": 7881,
+      "offered": 30000,
       "hasData": true
     },
     {
@@ -92,6 +94,7 @@
       "errorRate": 0.0012362606486996785,
       "successPerSec": 147.63333333333333,
       "dropped": 520,
+      "offered": 45000,
       "hasData": true
     },
     {
@@ -102,6 +105,7 @@
       "errorRate": 0.03205049888006516,
       "successPerSec": 157.11666666666667,
       "dropped": 8897,
+      "offered": 60000,
       "hasData": true
     },
     {
@@ -112,6 +116,7 @@
       "errorRate": 0,
       "successPerSec": 250.01666666666668,
       "dropped": 0,
+      "offered": 75000,
       "hasData": true
     },
     {
@@ -122,6 +127,7 @@
       "errorRate": 0,
       "successPerSec": 290.1166666666667,
       "dropped": 1537,
+      "offered": 90000,
       "hasData": true
     },
     {
@@ -132,6 +138,7 @@
       "errorRate": 0.039279542735610795,
       "successPerSec": 227.96666666666667,
       "dropped": 30258,
+      "offered": 105000,
       "hasData": true
     },
     {
@@ -142,6 +149,7 @@
       "errorRate": 0.04541988260849471,
       "successPerSec": 249.28333333333333,
       "dropped": 32560,
+      "offered": 120000,
       "hasData": true
     },
     {
@@ -152,6 +160,7 @@
       "errorRate": 0,
       "successPerSec": 364.68333333333334,
       "dropped": 27085,
+      "offered": 135000,
       "hasData": true
     },
     {
@@ -162,6 +171,7 @@
       "errorRate": 0,
       "successPerSec": 365.18333333333334,
       "dropped": 31716,
+      "offered": 150000,
       "hasData": true
     },
     {
@@ -172,6 +182,7 @@
       "errorRate": 0.008969970830733953,
       "successPerSec": 266.51666666666665,
       "dropped": 47062,
+      "offered": 165000,
       "hasData": true
     },
     {
@@ -182,6 +193,7 @@
       "errorRate": 0,
       "successPerSec": 382,
       "dropped": 54805,
+      "offered": 180000,
       "hasData": true
     },
     {
@@ -192,6 +204,7 @@
       "errorRate": 0.038304062581285346,
       "successPerSec": 267.78333333333336,
       "dropped": 92218,
+      "offered": 195000,
       "hasData": true
     },
     {
@@ -202,8 +215,10 @@
       "errorRate": 0.0023161074747104866,
       "successPerSec": 280.43333333333334,
       "dropped": 99101,
+      "offered": 210000,
       "hasData": true
     }
   ],
-  "capacity": 300
+  "capacity": null,
+  "capacityPassedAfterFailure": true
 }

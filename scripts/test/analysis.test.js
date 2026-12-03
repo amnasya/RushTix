@@ -29,12 +29,12 @@ test('windowStats: rps, p95, error rate, sukses per detik', () => {
   assert.equal(all.count, 5);
 });
 
-test('recovery: pulih 30 dtk setelah spike berakhir', () => {
+test('recovery: pulih 20 dtk setelah spike berakhir', () => {
   const s = [];
   for (let t = 0; t < 60; t++) s.push(mk(t + 0.5, 'availability', 2000)); // lambat sampai detik 60
   for (let t = 60; t < 200; t++) s.push(mk(t + 0.5, 'availability', 40)); // normal sejak detik 60
-  // spike berakhir di 40; jendela 10 dtk bersih penuh pertama di t=70 → 70-40 = 30
-  assert.equal(recoveryTimeSec(s, { spikeEndSec: 40, baselineP95: BASE }), 30);
+  // spike berakhir di 40; latensi normal sejak detik 60 → recovery 20 (bukan 30: lebar jendela tidak ikut dihitung)
+  assert.equal(recoveryTimeSec(s, { spikeEndSec: 40, baselineP95: BASE }), 20);
 });
 
 test('recovery: langsung normal → 0', () => {
@@ -53,7 +53,8 @@ test('recovery: error > 1% menunda pemulihan', () => {
     s.push(mk(t + 0.1, 'availability', 40));
     if (t < 100) s.push(mk(t + 0.2, 'availability', 40, 503));
   }
-  assert.equal(recoveryTimeSec(s, { spikeEndSec: 50, baselineP95: BASE }), 60);
+  // error berhenti setelah detik 100 → recovery 50
+  assert.equal(recoveryTimeSec(s, { spikeEndSec: 50, baselineP95: BASE }), 50);
 });
 
 test('recovery: semua endpoint harus normal', () => {
@@ -62,8 +63,8 @@ test('recovery: semua endpoint harus normal', () => {
     s.push(mk(t + 0.5, 'availability', 40));
     s.push(mk(t + 0.6, 'order', t < 100 ? 5000 : 80));
   }
-  // order normal sejak 100 → jendela bersih pertama t=110 → 110-50 = 60
-  assert.equal(recoveryTimeSec(s, { spikeEndSec: 50, baselineP95: BASE }), 60);
+  // order normal sejak detik 100 → recovery 50
+  assert.equal(recoveryTimeSec(s, { spikeEndSec: 50, baselineP95: BASE }), 50);
 });
 
 test('capacityFromStairs: anak tangga tertinggi yang memenuhi SLO', () => {
@@ -72,8 +73,25 @@ test('capacityFromStairs: anak tangga tertinggi yang memenuhi SLO', () => {
     { orderRate: 100, p95Availability: 300, p95Order: 800, errorRate: 0.002 },
     { orderRate: 150, p95Availability: 900, p95Order: 2500, errorRate: 0.04 },
   ];
-  assert.equal(capacityFromStairs(rows), 100);
-  assert.equal(capacityFromStairs([{ orderRate: 50, p95Availability: 600, p95Order: 90, errorRate: 0 }]), null);
+  assert.deepEqual(capacityFromStairs(rows), { capacity: 100, passedAfterFailure: false });
+  assert.deepEqual(capacityFromStairs([{ orderRate: 50, p95Availability: 600, p95Order: 90, errorRate: 0 }]),
+    { capacity: null, passedAfterFailure: false });
+});
+
+test('capacityFromStairs: anak tangga yang lolos SETELAH ada yang gagal tidak dihitung', () => {
+  const rows = [
+    { orderRate: 50, p95Availability: 40, p95Order: 4000, errorRate: 0 },
+    { orderRate: 100, p95Availability: 40, p95Order: 90, errorRate: 0 },
+  ];
+  assert.deepEqual(capacityFromStairs(rows), { capacity: null, passedAfterFailure: true });
+});
+
+test('capacityFromStairs: dropped > 1% dari request yang direncanakan dianggap gagal', () => {
+  const rows = [
+    { orderRate: 50, p95Availability: 40, p95Order: 90, errorRate: 0, dropped: 10, offered: 15000 },
+    { orderRate: 100, p95Availability: 40, p95Order: 90, errorRate: 0, dropped: 900, offered: 30000 },
+  ];
+  assert.deepEqual(capacityFromStairs(rows), { capacity: 50, passedAfterFailure: false });
 });
 
 test('k6Saturation butuh 3 sampel berturut-turut', () => {

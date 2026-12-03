@@ -27,14 +27,30 @@ function createAvailabilityService(pool, { cacheMs = 0 } = {}) {
     };
   }
 
+  // Cache menyimpan PROMISE (single-flight): request yang datang saat data sedang dimuat menunggu muat yang sama,
+  // bukan memicu query baru. Entri yang gagal dibuang; muat yang dimulai sebelum clear() tidak disimpan.
   return {
-    async get(concertId) {
+    get(concertId) {
       if (cacheMs <= 0) return load(concertId);
       const hit = cache.get(concertId);
-      if (hit && hit.expiresAt > Date.now()) return hit.value;
-      const value = await load(concertId);
-      cache.set(concertId, { value, expiresAt: Date.now() + cacheMs });
-      return value;
+      if (hit && (hit.pending || hit.expiresAt > Date.now())) return hit.promise;
+
+      const entry = { pending: true, expiresAt: 0 };
+      entry.promise = load(concertId).then(
+        (value) => {
+          if (cache.get(concertId) === entry) {
+            entry.pending = false;
+            entry.expiresAt = Date.now() + cacheMs;
+          }
+          return value;
+        },
+        (err) => {
+          if (cache.get(concertId) === entry) cache.delete(concertId);
+          throw err;
+        },
+      );
+      cache.set(concertId, entry);
+      return entry.promise;
     },
     clear() {
       cache.clear();

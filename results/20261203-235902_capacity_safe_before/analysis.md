@@ -38,5 +38,5 @@ dropped_iterations (permintaan yang tidak sempat dikirim k6): **1565**
 |---|---|---|---|---|---|---|
 | 50 | 200 | 9998.4 ms | 9998.2 ms | 13.25% | 6.3 | 1279 |
 
-**C = tidak ada anak tangga yang memenuhi SLO** (laju beli tertinggi dengan p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%)
+**C = tidak ada (anak tangga pertama sudah gagal)** (anak tangga terakhir sebelum kegagalan pertama yang memenuhi: p95 cek kuota < 500 ms, p95 beli < 1000 ms, error < 1%, dropped ≤ 1% dari request yang direncanakan)
 
