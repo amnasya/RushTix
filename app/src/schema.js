@@ -70,11 +70,19 @@ async function resetDatabase(pool, mode, options) {
       [users],
     );
 
+    // Jam buka dihitung SETELAH seed (clock_timestamp, bukan now() = awal transaksi), agar seed
+    // ratusan ribu user tidak membuat penjualan dibuka lebih awal dari yang direncanakan skenario k6.
+    const opens = await client.query(
+      `UPDATE concerts SET sale_opens_at = clock_timestamp() + make_interval(secs => $2)
+       WHERE id = $1 RETURNING sale_opens_at`,
+      [concertId, saleOpensInSeconds],
+    );
+
     await client.query('COMMIT');
     return {
       concertId,
       categoryIds,
-      saleOpensAt: concert.rows[0].sale_opens_at.toISOString(),
+      saleOpensAt: opens.rows[0].sale_opens_at.toISOString(),
       mode,
       users,
     };

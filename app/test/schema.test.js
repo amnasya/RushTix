@@ -63,3 +63,10 @@ test('opsi tidak valid ditolak', () => {
   assert.throws(() => validateResetOptions({ quotaPerCategory: 0 }), { name: 'ValidationError' });
   assert.throws(() => validateResetOptions({ saleOpensInSeconds: 90000 }), { name: 'ValidationError' });
 });
+
+test('sale_opens_at dihitung setelah seed selesai (seed besar tidak memajukan jam buka)', async () => {
+  const r = await resetDatabase(ctx.pool, 'safe', validateResetOptions({ users: 400000, saleOpensInSeconds: 5 }));
+  const db = await ctx.pool.query('SELECT extract(epoch FROM ($1::timestamptz - clock_timestamp())) AS sisa', [r.saleOpensAt]);
+  const sisa = Number(db.rows[0].sisa);
+  assert.ok(sisa > 4.5, `penjualan dibuka ${sisa.toFixed(2)} detik lagi, seharusnya ±5`);
+});

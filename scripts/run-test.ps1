@@ -40,7 +40,7 @@ $env:PURCHASE_MODE = $Mode
 $env:DB_POOL_SIZE = "$PoolSize"
 $env:AVAILABILITY_CACHE_MS = "$CacheMs"
 Write-Host "==> Menyiapkan stack (mode=$Mode, pool=$PoolSize, cacheMs=$CacheMs)"
-cmd /c "docker compose up -d 2>&1" | Out-Null
+cmd /c "docker compose up -d --build 2>&1" | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'docker compose up gagal. Pastikan Docker Desktop berjalan.' }
 
 $deadline = (Get-Date).AddSeconds(60)
