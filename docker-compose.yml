@@ -72,5 +72,21 @@ services:
       - prometheus
     restart: unless-stopped
 
+  k6:
+    image: grafana/k6
+    profiles: [test]
+    cpus: 6
+    volumes:
+      - ./tests/k6:/scripts:ro
+      - ./results:/results
+    environment:
+      K6_PROMETHEUS_RW_SERVER_URL: http://prometheus:9090/api/v1/write
+      K6_PROMETHEUS_RW_TREND_AS_NATIVE_HISTOGRAM: "true"
+      K6_PROMETHEUS_RW_PUSH_INTERVAL: 5s
+      K6_CSV_TIME_FORMAT: unix_milli
+    depends_on:
+      - app
+      - prometheus
+
 volumes:
   db-data:
