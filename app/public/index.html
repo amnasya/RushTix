@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RushTix — Tiket Konser</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Rush<span>Tix</span></div>
+    <div class="mode" id="mode" title="Mode pembelian server"></div>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <p class="eyebrow">Penjualan tiket</p>
+      <h1 id="concert-name">Memuat konser…</h1>
+      <p class="meta"><span id="concert-venue"></span> · <span id="concert-date"></span></p>
+
+      <div class="countdown" id="countdown-box">
+        <p class="countdown-label" id="countdown-label">Penjualan dibuka dalam</p>
+        <p class="countdown-value" id="countdown">--:--:--</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="cat-title">
+      <h2 id="cat-title">Kategori tiket</h2>
+      <div class="categories" id="categories"></div>
+      <p class="hint">Sisa kursi diperbarui otomatis setiap 2 detik.</p>
+    </section>
+
+    <section class="buy" aria-labelledby="buy-title">
+      <h2 id="buy-title">Beli tiket</h2>
+      <form id="buy-form">
+        <label>Email terdaftar
+          <input type="email" id="email" required autocomplete="off">
+        </label>
+        <label>Kategori
+          <select id="category" required></select>
+        </label>
+        <button type="submit" id="buy-button" disabled>Beli sekarang</button>
+      </form>
+      <p class="result" id="result" role="status" aria-live="polite"></p>
+      <p class="hint">Akun uji: <code>user00001@rushtix.test</code> s.d. <code>user01000@rushtix.test</code>. Satu akun hanya bisa membeli satu tiket per konser.</p>
+    </section>
+  </main>
+
+  <footer class="footer">RushTix · aplikasi simulasi untuk performance testing (konser fiktif)</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

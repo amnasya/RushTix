@@ -1,3 +1,4 @@
+const path = require('node:path');
 const express = require('express');
 const { resetDatabase, validateResetOptions } = require('./schema');
 const { purchase, validateOrderRequest, MESSAGES } = require('./purchase');
@@ -15,6 +16,7 @@ function createApp({ config, pool, availability, metrics } = {}) {
       res.send(await metrics.registry.metrics());
     });
   }
+  app.use(express.static(path.join(__dirname, '..', 'public')));
   app.use(express.json());
 
   app.get('/api/health', async (req, res) => {

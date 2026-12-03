@@ -23,3 +23,12 @@ test('GET /api/health → 503 bila DB tidak terjangkau', async (t) => {
   assert.equal(res.status, 503);
   assert.equal(res.body.code, 'DB_UNAVAILABLE');
 });
+
+test('GET / → halaman web RushTix', async (t) => {
+  const ctx = await testContext();
+  t.after(() => ctx.close());
+  const res = await request(ctx.app).get('/');
+  assert.equal(res.status, 200);
+  assert.match(res.headers['content-type'], /text\/html/);
+  assert.match(res.text, /RushTix/);
+});
