@@ -100,3 +100,17 @@ test('renderMarkdown memuat judul dan tabel endpoint', () => {
   assert.match(md, /# Analisis r1/);
   assert.match(md, /\| availability \|/);
 });
+
+test('recovery: noise beberapa ms di atas 1,2× baseline kecil tidak dianggap belum pulih', () => {
+  // baseline order 12 ms; 1,2× = 14,4 ms. Jendela berisi 16 ms (selisih 4 ms) masih dianggap normal
+  // karena toleransi absolut minimum 50 ms.
+  const s = [];
+  for (let t = 0; t < 100; t++) s.push(mk(t + 0.5, 'order', t % 20 === 0 ? 16 : 9, 201));
+  assert.equal(recoveryTimeSec(s, { spikeEndSec: 10, baselineP95: { order: 12 } }), 0);
+});
+
+test('recovery: degradasi nyata (p95 jauh di atas baseline + 50 ms) tetap terdeteksi', () => {
+  const s = [];
+  for (let t = 0; t < 100; t++) s.push(mk(t + 0.5, 'order', 70, 201));
+  assert.equal(recoveryTimeSec(s, { spikeEndSec: 10, baselineP95: { order: 12 } }), null);
+});

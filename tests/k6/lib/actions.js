@@ -4,6 +4,7 @@ import { check } from 'k6';
 import { BASE_URL, REQUEST_TIMEOUT } from './config.js';
 import { classifyOrder } from './classify.js';
 import { COUNTER_BY_CLASS, serverErrors, timeouts } from './metrics.js';
+import { userEmail } from './plan.js';
 
 // 403 SALE_NOT_OPEN dan 409 SOLD_OUT/ALREADY_PURCHASED adalah perilaku bisnis yang benar,
 // jadi tidak dihitung di http_req_failed. Yang tersisa hanya error sesungguhnya.
@@ -54,4 +55,16 @@ export function buyTicket(email, categoryId) {
 // Nomor user unik per pembelian: offset scenario + nomor iterasi global scenario (mulai 1).
 export function uniqueUserIndex(offset) {
   return offset + exec.scenario.iterationInTest + 1;
+}
+
+// Satu pembelian oleh user unik; kategori bergilir agar beban tersebar ke semua kategori.
+export function buyAsUniqueUser(data, offset = 0) {
+  const index = uniqueUserIndex(offset);
+  const categoryId = data.categoryIds[index % data.categoryIds.length];
+  return buyTicket(userEmail(index), categoryId);
+}
+
+// Jumlah user yang perlu di-seed: rencana pembelian + 20% cadangan.
+export function usersFor(plannedOrders) {
+  return Math.min(2000000, Math.ceil(plannedOrders * 1.2) + 100);
 }

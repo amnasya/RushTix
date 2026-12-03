@@ -36,10 +36,11 @@ function windowStats(samples, { fromSec, toSec, endpoint } = {}) {
 }
 
 // Waktu (detik) dari spikeEndSec sampai sistem dianggap pulih: untuk setiap endpoint yang punya sampel
-// di jendela [t - windowSec, t), p95 <= factor × baseline endpoint dan errorRate <= maxErrorRate,
-// bertahan sustainSec detik berturut-turut. null bila tidak pulih sebelum data habis.
+// di jendela [t - windowSec, t), p95 <= max(factor × baseline, baseline + minToleranceMs) dan
+// errorRate <= maxErrorRate, bertahan sustainSec detik berturut-turut. null bila tidak pulih sebelum data habis.
+// minToleranceMs mencegah "tidak pulih" palsu saat baseline hanya beberapa ms (selisih 4 ms = noise, bukan degradasi).
 function recoveryTimeSec(samples, {
-  spikeEndSec, baselineP95, factor = 1.2, maxErrorRate = 0.01, windowSec = 10, sustainSec = 30,
+  spikeEndSec, baselineP95, factor = 1.2, minToleranceMs = 50, maxErrorRate = 0.01, windowSec = 10, sustainSec = 30,
 }) {
   if (samples.length === 0) return null;
   const buckets = new Map(); // detik → sampel
@@ -64,7 +65,10 @@ function recoveryTimeSec(samples, {
       const errorRate = list.filter((s) => isError(s.status)).length / list.length;
       if (errorRate > maxErrorRate) return false;
       const baseline = baselineP95[endpoint];
-      if (baseline !== undefined && percentile(list.map((s) => s.durationMs), 95) > factor * baseline) return false;
+      if (baseline !== undefined && baseline !== null) {
+        const limit = Math.max(factor * baseline, baseline + minToleranceMs);
+        if (percentile(list.map((s) => s.durationMs), 95) > limit) return false;
+      }
     }
     return true;
   }
@@ -187,8 +191,8 @@ function renderMarkdown(r) {
   if (r.recovery !== undefined) {
     out.push('## Recovery time', '');
     if (r.recovery === 'no-baseline') out.push('Baseline tidak diberikan (`--baseline <folder run load>`), recovery time tidak dihitung.');
-    else if (r.recovery === null) out.push('**Tidak pulih** sampai data berakhir (p95 ≤ 1,2× baseline dan error < 1% selama 30 detik tidak tercapai).');
-    else out.push(`**${r.recovery} detik** setelah lonjakan berakhir (detik ke-${r.spikeEndSec}), p95 kembali ≤ 1,2× baseline dan error < 1%, bertahan 30 detik.`);
+    else if (r.recovery === null) out.push('**Tidak pulih** sampai data berakhir (p95 ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1% selama 30 detik tidak tercapai).');
+    else out.push(`**${r.recovery} detik** setelah lonjakan berakhir (detik ke-${r.spikeEndSec}), p95 kembali ≤ maks(1,2× baseline, baseline + 50 ms) dan error < 1%, bertahan 30 detik.`);
     out.push('');
   }
 

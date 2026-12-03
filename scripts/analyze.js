@@ -98,7 +98,7 @@ async function main() {
   // Statistik keseluruhan (load: tanpa warm-up)
   const warmup = meta.test === 'load' ? (meta.params && meta.params.warmupSec) || 0 : 0;
   report.excludedWarmupSec = warmup || undefined;
-  report.endpoints = statsPerEndpoint(samples, warmup, durationSec + 1);
+  report.endpoints = statsPerEndpoint(samples, warmup, durationSec + 1e-9);
 
   // Counter custom dari summary k6
   report.counters = {};

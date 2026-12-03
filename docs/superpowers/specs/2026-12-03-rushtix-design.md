@@ -267,7 +267,7 @@ Hasil yang diharapkan di mode `safe`: 100 berhasil, sisanya 409, 0 error server,
 
 ### 7.5 Definisi recovery time
 Waktu dari akhir fase lonjakan (fase 3 `spike.js`, atau akhir fase tahan `stress.js`) sampai
-**p95 jendela 10 detik ≤ 1,2 × p95 baseline (`load.js`)** dan **error < 1%**, bertahan
+**p95 jendela 10 detik ≤ maks(1,2 × p95 baseline (`load.js`), p95 baseline + 50 ms)** dan **error < 1%**, bertahan
 **30 detik berturut-turut**. Dihitung oleh `scripts/analyze.js` dari data mentah k6.
 
 ## 8. Menjalankan dan menyimpan hasil

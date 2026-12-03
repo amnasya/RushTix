@@ -3,10 +3,13 @@
   Menjalankan satu skenario k6 terhadap RushTix dan menyimpan seluruh hasilnya ke results/<runId>/.
 
 .EXAMPLE
-  powershell -File scripts/run-test.ps1 -Test smoke
-  powershell -File scripts/run-test.ps1 -Test load
-  powershell -File scripts/run-test.ps1 -Test spike -K6Env @{C=300} -Baseline results/20261203-150000_load_safe
-  powershell -File scripts/run-test.ps1 -Test quota -Mode naive
+  # Jalankan dari PowerShell di folder project (sekali per jendela PowerShell):
+  Set-ExecutionPolicy -Scope Process Bypass
+  .\scripts\run-test.ps1 -Test smoke
+  .\scripts\run-test.ps1 -Test load
+  .\scripts\run-test.ps1 -Test spike -K6Env @{C=300} -Baseline results\20261203-150000_load_safe
+  .\scripts\run-test.ps1 -Test quota -Mode naive
+  # Catatan: -K6Env @{...} tidak bisa dipakai lewat "powershell -File"; gunakan cara di atas.
 #>
 param(
   [Parameter(Mandatory = $true)]
