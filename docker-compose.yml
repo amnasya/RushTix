@@ -1,0 +1,40 @@
+name: rushtix
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: rushtix
+      POSTGRES_PASSWORD: rushtix
+      POSTGRES_DB: rushtix
+    ports:
+      - "5433:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rushtix -d rushtix"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    cpus: 2
+    mem_limit: 1g
+    volumes:
+      - db-data:/var/lib/postgresql/data
+
+  app:
+    build: ./app
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://rushtix:rushtix@db:5432/rushtix
+      PURCHASE_MODE: ${PURCHASE_MODE:-safe}
+      DB_POOL_SIZE: ${DB_POOL_SIZE:-10}
+      AVAILABILITY_CACHE_MS: ${AVAILABILITY_CACHE_MS:-0}
+      ADMIN_ENABLED: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+    cpus: 1
+    mem_limit: 512m
+    restart: unless-stopped
+
+volumes:
+  db-data:
