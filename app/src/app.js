@@ -8,6 +8,13 @@ function sendError(res, status, code, message) {
 
 function createApp({ config, pool, availability, metrics } = {}) {
   const app = express();
+  if (metrics) {
+    app.use(metrics.httpMiddleware);
+    app.get('/metrics', async (req, res) => {
+      res.set('Content-Type', metrics.registry.contentType);
+      res.send(await metrics.registry.metrics());
+    });
+  }
   app.use(express.json());
 
   app.get('/api/health', async (req, res) => {
