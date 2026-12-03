@@ -1,0 +1,35 @@
+{
+  "test": "stress",
+  "params": {
+    "C": 300,
+    "AVAIL_RATIO": 4,
+    "TIME_SCALE": 1
+  },
+  "phases": [
+    {
+      "name": "naik",
+      "startSec": 0,
+      "endSec": 240
+    },
+    {
+      "name": "tahan",
+      "startSec": 240,
+      "endSec": 540
+    },
+    {
+      "name": "turun",
+      "startSec": 540,
+      "endSec": 570
+    },
+    {
+      "name": "pemulihan",
+      "startSec": 570,
+      "endSec": 870
+    }
+  ],
+  "spikeEndSec": 540,
+  "plannedIterations": {
+    "availability": 822600,
+    "order": 205650
+  }
+}

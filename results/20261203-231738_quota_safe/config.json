@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-231738_quota_safe",
+    "test":  "quota",
+    "mode":  "safe",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T16:17:38.3547524Z",
+    "finishedAt":  "2026-12-03T16:17:56.3013752Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

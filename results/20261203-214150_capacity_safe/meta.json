@@ -1,0 +1,78 @@
+{
+  "test": "capacity",
+  "params": {
+    "START": 50,
+    "STEP": 50,
+    "STEPS": 10,
+    "RAMP": 10,
+    "HOLD": 60,
+    "AVAIL_RATIO": 4
+  },
+  "phases": [],
+  "stairs": [
+    {
+      "orderRate": 50,
+      "availRate": 200,
+      "startSec": 10,
+      "endSec": 70
+    },
+    {
+      "orderRate": 100,
+      "availRate": 400,
+      "startSec": 80,
+      "endSec": 140
+    },
+    {
+      "orderRate": 150,
+      "availRate": 600,
+      "startSec": 150,
+      "endSec": 210
+    },
+    {
+      "orderRate": 200,
+      "availRate": 800,
+      "startSec": 220,
+      "endSec": 280
+    },
+    {
+      "orderRate": 250,
+      "availRate": 1000,
+      "startSec": 290,
+      "endSec": 350
+    },
+    {
+      "orderRate": 300,
+      "availRate": 1200,
+      "startSec": 360,
+      "endSec": 420
+    },
+    {
+      "orderRate": 350,
+      "availRate": 1400,
+      "startSec": 430,
+      "endSec": 490
+    },
+    {
+      "orderRate": 400,
+      "availRate": 1600,
+      "startSec": 500,
+      "endSec": 560
+    },
+    {
+      "orderRate": 450,
+      "availRate": 1800,
+      "startSec": 570,
+      "endSec": 630
+    },
+    {
+      "orderRate": 500,
+      "availRate": 2000,
+      "startSec": 640,
+      "endSec": 700
+    }
+  ],
+  "plannedIterations": {
+    "availability": 760000,
+    "order": 190000
+  }
+}

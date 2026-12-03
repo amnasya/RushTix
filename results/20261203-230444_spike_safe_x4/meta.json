@@ -1,0 +1,44 @@
+{
+  "test": "spike",
+  "params": {
+    "C": 300,
+    "PEAK_MULT": 4,
+    "PEAK": 1200,
+    "NORMAL_AVAIL": 20,
+    "NORMAL_ORDER": 5,
+    "PREOPEN_AVAIL": 1500,
+    "EARLY_ORDER": 10,
+    "NORMAL_SEC": 120,
+    "PREOPEN_SEC": 120,
+    "OPEN_RAMP_SEC": 10,
+    "OPEN_HOLD_SEC": 50,
+    "RECOVERY_SEC": 300
+  },
+  "phases": [
+    {
+      "name": "normal",
+      "startSec": 0,
+      "endSec": 120
+    },
+    {
+      "name": "pra_buka",
+      "startSec": 120,
+      "endSec": 240
+    },
+    {
+      "name": "buka",
+      "startSec": 240,
+      "endSec": 300
+    },
+    {
+      "name": "pemulihan",
+      "startSec": 300,
+      "endSec": 605
+    }
+  ],
+  "spikeEndSec": 300,
+  "plannedIterations": {
+    "availability": 260000,
+    "order": 71703
+  }
+}

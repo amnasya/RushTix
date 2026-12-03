@@ -1,0 +1,73 @@
+{
+  "runId": "20261203-235041_load_safe_diagnocache",
+  "test": "load",
+  "mode": "safe",
+  "config": {
+    "runId": "20261203-235041_load_safe_diagnocache",
+    "test": "load",
+    "mode": "safe",
+    "label": "diagnocache",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "k6Env": {
+      "DURATION": 60,
+      "ORDER_RATE": 50,
+      "WARMUP": 5,
+      "AVAIL_RATE": 200
+    },
+    "baseline": "",
+    "k6ExitCode": 0,
+    "startedAt": "2026-12-03T16:50:41.9769123Z",
+    "finishedAt": "2026-12-03T16:51:45.9540761Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": false
+  },
+  "durationSec": 59.979,
+  "excludedWarmupSec": 5,
+  "endpoints": {
+    "availability": {
+      "count": 10972,
+      "rps": 199.56710743739308,
+      "p50": 1.866253,
+      "p95": 3.728202,
+      "p99": 106.382021,
+      "errorRate": 0,
+      "successPerSec": 199.56710743739308
+    },
+    "order": {
+      "count": 2739,
+      "rps": 49.819021807420675,
+      "p50": 9.287321,
+      "p95": 123.108689,
+      "p99": 307.988292,
+      "errorRate": 0,
+      "successPerSec": 49.819021807420675
+    }
+  },
+  "counters": {
+    "orders_success": 2990,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 0,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 36,
+  "offered": {
+    "availability": 12000,
+    "order": 3000
+  },
+  "served": {
+    "availability": 11976,
+    "order": 2990
+  },
+  "saturation": {
+    "maxCpuPct": 29.53,
+    "saturated": false
+  },
+  "baselineP95": {
+    "availability": 3.728202,
+    "order": 123.108689
+  }
+}

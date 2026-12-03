@@ -3,6 +3,20 @@
 Catatan perbaikan bug (terbaru → terlama). Cari dulu di sini sebelum memperbaiki bug baru:
 `grep -n -i "<gejala|komponen>" CHANGELOG_FIXES.md`
 
+### Fix #3 — Hasil "sesudah tuning" tidak sah: volume PostgreSQL yang sudah lambat membuat commit tertahan, bukan efek cache
+
+| | |
+|---|---|
+| Tanggal | 2026-12-03 |
+| File | `scripts/run-test.ps1` (switch baru `-FreshDb`), metodologi eksperimen |
+| Masalah | Run 8 pertama (`-CacheMs 1000`) tampak katastrofik: capacity tuned p95 beli ±10 detik bahkan di 50 order/s (C tidak terdefinisi), spike tuned 3.164 timeout. Sebelumnya (tanpa cache) 50 order/s hanya 4,5 ms. |
+| Akar | Bukan cache. Uji A/B/A pada beban sama (50 beli + 200 cek/s, 60 dtk): cache=1000 → p95 10 dtk / 25% error; cache=0 → 123 ms; cache=1000 lagi → 115 ms / 0 error. Setelah **volume database RushTix dibuat ulang**, cache=0 → **11,1 ms**. Setelah ±35 run berat (±11 GB tulisan, puluhan drop/seed ratusan ribu user), volume PostgreSQL masuk kondisi commit lambat: koneksi menunggu `Lock: transactionid` di belakang commit yang menunggu `WALWrite`/`WALSync`, dan reset tertahan >15 dtk di `DataFileImmediateSync`. CPU aplikasi hanya 0,2–0,7 core. Di host yang sama juga berjalan cluster kind `task-tracker-control-plane` dan `studmate-postgres` (project lain) sebagai sumber noise I/O. |
+| Fix | Runner punya `-FreshDb` (hapus hanya volume `rushtix_db-data` sebelum run, dicatat di `config.json`). Perbandingan sebelum/sesudah diulang berpasangan, keduanya dengan `-FreshDb`. Run 8 pertama ditandai **TIDAK SAH**. |
+| Verifikasi | Cache sebagai penyebab: **terbantah** (A/B/A, folder `*_diagcache`, `*_diagnocache`, `*_diagcache2`). **Koreksi diagnosis:** volume baru saja **tidak cukup**. Run 8 ulang dengan `-FreshDb`: capacity tanpa cache (`20261203-235902_capacity_safe_before`) tetap macet di anak tangga pertama (p95 10 dtk pada 50 order/s), dan capacity dengan cache loncat-loncat (8 ms ↔ 10 dtk). pgbench saat RushTix **tidak diuji**: 1.400–2.600 commit/dtk turun ke **200–440 commit/dtk selama ±25 dtk** (stddev latensi sampai 45 ms). Akar sebenarnya: **I/O disk VM Docker yang macet secara intermiten**, dengan dugaan kuat dari cluster kind `task-tracker-control-plane` di host yang sama (belum terbukti). Status: **PENDING**, menunggu keputusan pemilik project untuk menghentikan container lain lalu mengulang run yang sensitif latensi. |
+| Pelajaran | Pada perbandingan sebelum/sesudah, kondisi awal lingkungan harus sama. Satu run yang hasilnya ekstrem harus diulang dengan satu variabel berubah sebelum disimpulkan. Ukur juga kesehatan lingkungan **tanpa beban uji** (pgbench idle); diagnosis pertama ("volume lambat") ternyata hanya kebetulan waktu. |
+| Log Keyword | `FreshDb`, `cache`, `tuning`, `WALSync`, `transactionid`, `run 8`, `tidak sah` |
+| Deploy | Lokal (runner). |
+
 ### Fix #2 — Penjualan dibuka lebih awal dari rencana: `sale_opens_at` dihitung dari awal transaksi reset
 
 | | |

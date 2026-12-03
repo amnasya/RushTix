@@ -63,7 +63,11 @@ Set-ExecutionPolicy -Scope Process Bypass        # sekali per jendela PowerShell
 
 Parameter runner: `-Test <smoke|load|capacity|stress|spike|quota|soak>`, `-Mode <safe|naive>` (default safe),
 `-Label <teks>`, `-PoolSize <n>` (default 10), `-CacheMs <n>` (default 0), `-K6Env @{KUNCI=nilai}`,
-`-Baseline <folder hasil load>` (dibutuhkan stress/spike untuk recovery time).
+`-Baseline <folder hasil load>` (dibutuhkan stress/spike untuk recovery time),
+`-FreshDb` (buat ulang volume database sebelum run agar kondisi awal setiap run sama; **disarankan untuk semua run**).
+
+> **Lingkungan harus tenang.** Hentikan container project lain di Docker Desktop selama pengujian. Disk VM Docker yang
+> dipakai bersama terbukti bisa macet sesaat dan mengacaukan hasil (lihat `CHANGELOG_FIXES.md` Fix #3).
 
 ### Urutan eksperimen (spec §9)
 

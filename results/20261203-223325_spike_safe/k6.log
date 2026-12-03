@@ -1,0 +1,3087 @@
+ Container rushtix-prometheus-1 Running 
+ Container rushtix-db-1 Running 
+ Container rushtix-app-1 Running 
+ Container rushtix-db-1 Waiting 
+ Container rushtix-db-1 Healthy 
+ Container rushtix-k6 Creating 
+ Container rushtix-k6 Created 
+time="2026-12-03T15:33:28Z" level=warning msg="Legacy env var detected, use --features or K6_FEATURES instead" env=K6_PROMETHEUS_RW_TREND_AS_NATIVE_HISTOGRAM feature=native-histograms lifecycle=deprecated_alias source=env_legacy_alias
+time="2026-12-03T15:33:28Z" level=info msg="Experimental feature enabled" feature=native-histograms lifecycle=experimental
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+time="2026-12-03T15:33:28Z" level=warning msg="experimental-prometheus-rw output has been deprecated and is planned for removal in k6 v3. We recommend using opentelemetry for all your metrics output."
+
+     execution: local
+        script: /scripts/spike.js
+        output: csv (/results/20261203-223325_spike_safe/raw.csv.gz), Prometheus remote write (http://prometheus:9090/api/v1/write)
+
+     scenarios: (100.00%) 3 scenarios, 2000 max VUs, 10m35s max duration (incl. graceful stop):
+              * cek_kuota: Up to 1500.00 iterations/s for 10m5s over 5 stages (maxVUs: 150-975, exec: availability, gracefulStop: 30s)
+              * beli_dini: 10.00 iterations/s for 1m59s (maxVUs: 10-50, exec: earlyOrder, startTime: 2m0s, gracefulStop: 30s)
+              * beli_buka: Up to 900.00 iterations/s for 6m5s over 4 stages (maxVUs: 90-975, exec: openOrder, startTime: 4m0s, gracefulStop: 30s)
+
+
+Run         [ 100% ] setup()
+cek_kuota   [   0% ]
+beli_dini   [   0% ]
+beli_buka   [   0% ]
+
+running (00m01.9s), 0000/0250 VUs, 13 complete and 0 interrupted iterations
+cek_kuota   [   0% ] 000/150 VUs  00m00.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m59.3s        
+beli_buka • [   0% ] waiting      3m59.3s        
+
+running (00m02.9s), 0000/0250 VUs, 33 complete and 0 interrupted iterations
+cek_kuota   [   0% ] 000/150 VUs  00m01.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m58.3s        
+beli_buka • [   0% ] waiting      3m58.3s        
+
+running (00m03.9s), 0000/0250 VUs, 53 complete and 0 interrupted iterations
+cek_kuota   [   0% ] 000/150 VUs  00m02.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m57.3s        
+beli_buka • [   0% ] waiting      3m57.3s        
+
+running (00m04.9s), 0000/0250 VUs, 73 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m03.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m56.3s        
+beli_buka • [   0% ] waiting      3m56.3s        
+
+running (00m05.9s), 0000/0250 VUs, 93 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m04.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m55.3s        
+beli_buka • [   0% ] waiting      3m55.3s        
+
+running (00m06.9s), 0000/0250 VUs, 113 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m05.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m54.3s        
+beli_buka • [   0% ] waiting      3m54.3s        
+
+running (00m07.9s), 0000/0250 VUs, 133 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m06.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m53.3s        
+beli_buka • [   0% ] waiting      3m53.3s        
+
+running (00m08.9s), 0000/0250 VUs, 153 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m07.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m52.3s        
+beli_buka • [   0% ] waiting      3m52.3s        
+
+running (00m09.9s), 0000/0250 VUs, 173 complete and 0 interrupted iterations
+cek_kuota   [   1% ] 000/150 VUs  00m08.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m51.3s        
+beli_buka • [   0% ] waiting      3m51.3s        
+
+running (00m10.9s), 0000/0250 VUs, 193 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m09.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m50.3s        
+beli_buka • [   0% ] waiting      3m50.3s        
+
+running (00m11.9s), 0000/0250 VUs, 213 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m10.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m49.3s        
+beli_buka • [   0% ] waiting      3m49.3s        
+
+running (00m12.9s), 0000/0250 VUs, 233 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m11.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m48.3s        
+beli_buka • [   0% ] waiting      3m48.3s        
+
+running (00m13.9s), 0000/0250 VUs, 253 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m12.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m47.3s        
+beli_buka • [   0% ] waiting      3m47.3s        
+
+running (00m14.9s), 0000/0250 VUs, 273 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m13.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m46.3s        
+beli_buka • [   0% ] waiting      3m46.3s        
+
+running (00m15.9s), 0000/0250 VUs, 293 complete and 0 interrupted iterations
+cek_kuota   [   2% ] 000/150 VUs  00m14.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m45.3s        
+beli_buka • [   0% ] waiting      3m45.3s        
+
+running (00m16.9s), 0000/0250 VUs, 313 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m15.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m44.3s        
+beli_buka • [   0% ] waiting      3m44.3s        
+
+running (00m17.9s), 0000/0250 VUs, 333 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m16.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m43.3s        
+beli_buka • [   0% ] waiting      3m43.3s        
+
+running (00m18.9s), 0000/0250 VUs, 353 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m17.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m42.3s        
+beli_buka • [   0% ] waiting      3m42.3s        
+
+running (00m19.9s), 0000/0250 VUs, 373 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m18.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m41.3s        
+beli_buka • [   0% ] waiting      3m41.3s        
+
+running (00m20.9s), 0000/0250 VUs, 393 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m19.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m40.3s        
+beli_buka • [   0% ] waiting      3m40.3s        
+
+running (00m21.9s), 0000/0250 VUs, 413 complete and 0 interrupted iterations
+cek_kuota   [   3% ] 000/150 VUs  00m20.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m39.3s        
+beli_buka • [   0% ] waiting      3m39.3s        
+
+running (00m22.9s), 0000/0250 VUs, 433 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m21.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m38.3s        
+beli_buka • [   0% ] waiting      3m38.3s        
+
+running (00m23.9s), 0000/0250 VUs, 453 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m22.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m37.3s        
+beli_buka • [   0% ] waiting      3m37.3s        
+
+running (00m24.9s), 0000/0250 VUs, 473 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m23.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m36.3s        
+beli_buka • [   0% ] waiting      3m36.3s        
+
+running (00m25.9s), 0000/0250 VUs, 493 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m24.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m35.3s        
+beli_buka • [   0% ] waiting      3m35.3s        
+
+running (00m26.9s), 0000/0250 VUs, 513 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m25.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m34.3s        
+beli_buka • [   0% ] waiting      3m34.3s        
+
+running (00m27.9s), 0000/0250 VUs, 533 complete and 0 interrupted iterations
+cek_kuota   [   4% ] 000/150 VUs  00m26.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m33.3s        
+beli_buka • [   0% ] waiting      3m33.3s        
+
+running (00m28.9s), 0000/0250 VUs, 553 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m27.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m32.3s        
+beli_buka • [   0% ] waiting      3m32.3s        
+
+running (00m29.9s), 0000/0250 VUs, 573 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m28.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m31.3s        
+beli_buka • [   0% ] waiting      3m31.3s        
+
+running (00m30.9s), 0000/0250 VUs, 593 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m29.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m30.3s        
+beli_buka • [   0% ] waiting      3m30.3s        
+
+running (00m31.9s), 0000/0250 VUs, 613 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m30.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m29.3s        
+beli_buka • [   0% ] waiting      3m29.3s        
+
+running (00m32.9s), 0000/0250 VUs, 633 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m31.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m28.3s        
+beli_buka • [   0% ] waiting      3m28.3s        
+
+running (00m33.9s), 0000/0250 VUs, 653 complete and 0 interrupted iterations
+cek_kuota   [   5% ] 000/150 VUs  00m32.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m27.3s        
+beli_buka • [   0% ] waiting      3m27.3s        
+
+running (00m34.9s), 0000/0250 VUs, 673 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m33.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m26.3s        
+beli_buka • [   0% ] waiting      3m26.3s        
+
+running (00m35.9s), 0000/0250 VUs, 693 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m34.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m25.3s        
+beli_buka • [   0% ] waiting      3m25.3s        
+
+running (00m36.9s), 0000/0250 VUs, 713 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m35.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m24.3s        
+beli_buka • [   0% ] waiting      3m24.3s        
+
+running (00m37.9s), 0000/0250 VUs, 733 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m36.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m23.3s        
+beli_buka • [   0% ] waiting      3m23.3s        
+
+running (00m38.9s), 0000/0250 VUs, 753 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m37.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m22.3s        
+beli_buka • [   0% ] waiting      3m22.3s        
+
+running (00m39.9s), 0000/0250 VUs, 773 complete and 0 interrupted iterations
+cek_kuota   [   6% ] 000/150 VUs  00m38.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m21.3s        
+beli_buka • [   0% ] waiting      3m21.3s        
+
+running (00m40.9s), 0000/0250 VUs, 793 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m39.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m20.3s        
+beli_buka • [   0% ] waiting      3m20.3s        
+
+running (00m41.9s), 0000/0250 VUs, 813 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m40.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m19.3s        
+beli_buka • [   0% ] waiting      3m19.3s        
+
+running (00m42.9s), 0000/0250 VUs, 833 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m41.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m18.3s        
+beli_buka • [   0% ] waiting      3m18.3s        
+
+running (00m43.9s), 0000/0250 VUs, 853 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m42.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m17.3s        
+beli_buka • [   0% ] waiting      3m17.3s        
+
+running (00m44.9s), 0000/0250 VUs, 873 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m43.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m16.3s        
+beli_buka • [   0% ] waiting      3m16.3s        
+
+running (00m45.9s), 0000/0250 VUs, 893 complete and 0 interrupted iterations
+cek_kuota   [   7% ] 000/150 VUs  00m44.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m15.3s        
+beli_buka • [   0% ] waiting      3m15.3s        
+
+running (00m46.9s), 0000/0250 VUs, 913 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m45.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m14.3s        
+beli_buka • [   0% ] waiting      3m14.3s        
+
+running (00m47.9s), 0000/0250 VUs, 933 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m46.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m13.3s        
+beli_buka • [   0% ] waiting      3m13.3s        
+
+running (00m48.9s), 0000/0250 VUs, 953 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m47.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m12.3s        
+beli_buka • [   0% ] waiting      3m12.3s        
+
+running (00m49.9s), 0000/0250 VUs, 973 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m48.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m11.3s        
+beli_buka • [   0% ] waiting      3m11.3s        
+
+running (00m50.9s), 0000/0250 VUs, 993 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m49.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m10.3s        
+beli_buka • [   0% ] waiting      3m10.3s        
+
+running (00m51.9s), 0000/0250 VUs, 1013 complete and 0 interrupted iterations
+cek_kuota   [   8% ] 000/150 VUs  00m50.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m09.3s        
+beli_buka • [   0% ] waiting      3m09.3s        
+
+running (00m52.9s), 0000/0250 VUs, 1033 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m51.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m08.3s        
+beli_buka • [   0% ] waiting      3m08.3s        
+
+running (00m53.9s), 0000/0250 VUs, 1053 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m52.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m07.3s        
+beli_buka • [   0% ] waiting      3m07.3s        
+
+running (00m54.9s), 0000/0250 VUs, 1073 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m53.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m06.3s        
+beli_buka • [   0% ] waiting      3m06.3s        
+
+running (00m55.9s), 0000/0250 VUs, 1093 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m54.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m05.3s        
+beli_buka • [   0% ] waiting      3m05.3s        
+
+running (00m56.9s), 0000/0250 VUs, 1113 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m55.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m04.3s        
+beli_buka • [   0% ] waiting      3m04.3s        
+
+running (00m57.9s), 0000/0250 VUs, 1133 complete and 0 interrupted iterations
+cek_kuota   [   9% ] 000/150 VUs  00m56.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m03.3s        
+beli_buka • [   0% ] waiting      3m03.3s        
+
+running (00m58.9s), 0000/0250 VUs, 1153 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  00m57.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m02.3s        
+beli_buka • [   0% ] waiting      3m02.3s        
+
+running (00m59.9s), 0000/0250 VUs, 1173 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  00m58.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m01.3s        
+beli_buka • [   0% ] waiting      3m01.3s        
+
+running (01m00.9s), 0000/0250 VUs, 1193 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  00m59.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      1m00.3s        
+beli_buka • [   0% ] waiting      3m00.3s        
+
+running (01m01.9s), 0000/0250 VUs, 1213 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  01m00.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m59.3s        
+beli_buka • [   0% ] waiting      2m59.3s        
+
+running (01m02.9s), 0000/0250 VUs, 1233 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  01m01.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m58.3s        
+beli_buka • [   0% ] waiting      2m58.3s        
+
+running (01m03.9s), 0000/0250 VUs, 1253 complete and 0 interrupted iterations
+cek_kuota   [  10% ] 000/150 VUs  01m02.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m57.3s        
+beli_buka • [   0% ] waiting      2m57.3s        
+
+running (01m04.9s), 0000/0250 VUs, 1273 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m03.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m56.3s        
+beli_buka • [   0% ] waiting      2m56.3s        
+
+running (01m05.9s), 0000/0250 VUs, 1293 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m04.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m55.3s        
+beli_buka • [   0% ] waiting      2m55.3s        
+
+running (01m06.9s), 0000/0250 VUs, 1313 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m05.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m54.3s        
+beli_buka • [   0% ] waiting      2m54.3s        
+
+running (01m07.9s), 0000/0250 VUs, 1333 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m06.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m53.3s        
+beli_buka • [   0% ] waiting      2m53.3s        
+
+running (01m08.9s), 0000/0250 VUs, 1353 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m07.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m52.3s        
+beli_buka • [   0% ] waiting      2m52.3s        
+
+running (01m09.9s), 0000/0250 VUs, 1373 complete and 0 interrupted iterations
+cek_kuota   [  11% ] 000/150 VUs  01m08.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m51.3s        
+beli_buka • [   0% ] waiting      2m51.3s        
+
+running (01m10.9s), 0000/0250 VUs, 1393 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m09.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m50.3s        
+beli_buka • [   0% ] waiting      2m50.3s        
+
+running (01m11.9s), 0000/0250 VUs, 1413 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m10.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m49.3s        
+beli_buka • [   0% ] waiting      2m49.3s        
+
+running (01m12.9s), 0000/0250 VUs, 1433 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m11.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m48.3s        
+beli_buka • [   0% ] waiting      2m48.3s        
+
+running (01m13.9s), 0000/0250 VUs, 1453 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m12.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m47.3s        
+beli_buka • [   0% ] waiting      2m47.3s        
+
+running (01m14.9s), 0000/0250 VUs, 1473 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m13.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m46.3s        
+beli_buka • [   0% ] waiting      2m46.3s        
+
+running (01m15.9s), 0000/0250 VUs, 1493 complete and 0 interrupted iterations
+cek_kuota   [  12% ] 000/150 VUs  01m14.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m45.3s        
+beli_buka • [   0% ] waiting      2m45.3s        
+
+running (01m16.9s), 0000/0250 VUs, 1513 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m15.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m44.3s        
+beli_buka • [   0% ] waiting      2m44.3s        
+
+running (01m17.9s), 0000/0250 VUs, 1533 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m16.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m43.3s        
+beli_buka • [   0% ] waiting      2m43.3s        
+
+running (01m18.9s), 0000/0250 VUs, 1553 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m17.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m42.3s        
+beli_buka • [   0% ] waiting      2m42.3s        
+
+running (01m19.9s), 0000/0250 VUs, 1573 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m18.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m41.3s        
+beli_buka • [   0% ] waiting      2m41.3s        
+
+running (01m20.9s), 0000/0250 VUs, 1593 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m19.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m40.3s        
+beli_buka • [   0% ] waiting      2m40.3s        
+
+running (01m21.9s), 0000/0250 VUs, 1613 complete and 0 interrupted iterations
+cek_kuota   [  13% ] 000/150 VUs  01m20.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m39.3s        
+beli_buka • [   0% ] waiting      2m39.3s        
+
+running (01m22.9s), 0000/0250 VUs, 1633 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m21.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m38.3s        
+beli_buka • [   0% ] waiting      2m38.3s        
+
+running (01m23.9s), 0000/0250 VUs, 1653 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m22.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m37.3s        
+beli_buka • [   0% ] waiting      2m37.3s        
+
+running (01m24.9s), 0000/0250 VUs, 1673 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m23.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m36.3s        
+beli_buka • [   0% ] waiting      2m36.3s        
+
+running (01m25.9s), 0000/0250 VUs, 1693 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m24.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m35.3s        
+beli_buka • [   0% ] waiting      2m35.3s        
+
+running (01m26.9s), 0000/0250 VUs, 1713 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m25.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m34.3s        
+beli_buka • [   0% ] waiting      2m34.3s        
+
+running (01m27.9s), 0000/0250 VUs, 1733 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m26.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m33.3s        
+beli_buka • [   0% ] waiting      2m33.3s        
+
+running (01m28.9s), 0000/0250 VUs, 1753 complete and 0 interrupted iterations
+cek_kuota   [  14% ] 000/150 VUs  01m27.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m32.3s        
+beli_buka • [   0% ] waiting      2m32.3s        
+
+running (01m29.9s), 0000/0250 VUs, 1773 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m28.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m31.3s        
+beli_buka • [   0% ] waiting      2m31.3s        
+
+running (01m30.9s), 0000/0250 VUs, 1793 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m29.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m30.3s        
+beli_buka • [   0% ] waiting      2m30.3s        
+
+running (01m31.9s), 0000/0250 VUs, 1813 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m30.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m29.3s        
+beli_buka • [   0% ] waiting      2m29.3s        
+
+running (01m32.9s), 0000/0250 VUs, 1833 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m31.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m28.3s        
+beli_buka • [   0% ] waiting      2m28.3s        
+
+running (01m33.9s), 0000/0250 VUs, 1853 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m32.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m27.3s        
+beli_buka • [   0% ] waiting      2m27.3s        
+
+running (01m34.9s), 0000/0250 VUs, 1873 complete and 0 interrupted iterations
+cek_kuota   [  15% ] 000/150 VUs  01m33.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m26.3s        
+beli_buka • [   0% ] waiting      2m26.3s        
+
+running (01m35.9s), 0000/0250 VUs, 1893 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m34.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m25.3s        
+beli_buka • [   0% ] waiting      2m25.3s        
+
+running (01m36.9s), 0000/0250 VUs, 1913 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m35.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m24.3s        
+beli_buka • [   0% ] waiting      2m24.3s        
+
+running (01m37.9s), 0000/0250 VUs, 1933 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m36.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m23.3s        
+beli_buka • [   0% ] waiting      2m23.3s        
+
+running (01m38.9s), 0000/0250 VUs, 1953 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m37.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m22.3s        
+beli_buka • [   0% ] waiting      2m22.3s        
+
+running (01m39.9s), 0000/0250 VUs, 1973 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m38.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m21.3s        
+beli_buka • [   0% ] waiting      2m21.3s        
+
+running (01m40.9s), 0000/0250 VUs, 1993 complete and 0 interrupted iterations
+cek_kuota   [  16% ] 000/150 VUs  01m39.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m20.3s        
+beli_buka • [   0% ] waiting      2m20.3s        
+
+running (01m41.9s), 0000/0250 VUs, 2013 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m40.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m19.3s        
+beli_buka • [   0% ] waiting      2m19.3s        
+
+running (01m42.9s), 0000/0250 VUs, 2033 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m41.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m18.3s        
+beli_buka • [   0% ] waiting      2m18.3s        
+
+running (01m43.9s), 0000/0250 VUs, 2053 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m42.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m17.3s        
+beli_buka • [   0% ] waiting      2m17.3s        
+
+running (01m44.9s), 0000/0250 VUs, 2073 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m43.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m16.3s        
+beli_buka • [   0% ] waiting      2m16.3s        
+
+running (01m45.9s), 0000/0250 VUs, 2093 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m44.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m15.3s        
+beli_buka • [   0% ] waiting      2m15.3s        
+
+running (01m46.9s), 0000/0250 VUs, 2113 complete and 0 interrupted iterations
+cek_kuota   [  17% ] 000/150 VUs  01m45.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m14.3s        
+beli_buka • [   0% ] waiting      2m14.3s        
+
+running (01m47.9s), 0000/0250 VUs, 2133 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m46.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m13.3s        
+beli_buka • [   0% ] waiting      2m13.3s        
+
+running (01m48.9s), 0000/0250 VUs, 2153 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m47.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m12.3s        
+beli_buka • [   0% ] waiting      2m12.3s        
+
+running (01m49.9s), 0000/0250 VUs, 2173 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m48.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m11.3s        
+beli_buka • [   0% ] waiting      2m11.3s        
+
+running (01m50.9s), 0000/0250 VUs, 2193 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m49.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m10.3s        
+beli_buka • [   0% ] waiting      2m10.3s        
+
+running (01m51.9s), 0000/0250 VUs, 2213 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m50.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m09.3s        
+beli_buka • [   0% ] waiting      2m09.3s        
+
+running (01m52.9s), 0000/0250 VUs, 2233 complete and 0 interrupted iterations
+cek_kuota   [  18% ] 000/150 VUs  01m51.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m08.3s        
+beli_buka • [   0% ] waiting      2m08.3s        
+
+running (01m53.9s), 0000/0250 VUs, 2253 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m52.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m07.3s        
+beli_buka • [   0% ] waiting      2m07.3s        
+
+running (01m54.9s), 0000/0250 VUs, 2273 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m53.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m06.3s        
+beli_buka • [   0% ] waiting      2m06.3s        
+
+running (01m55.9s), 0000/0250 VUs, 2293 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m54.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m05.3s        
+beli_buka • [   0% ] waiting      2m05.3s        
+
+running (01m56.9s), 0000/0250 VUs, 2313 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m55.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m04.3s        
+beli_buka • [   0% ] waiting      2m04.3s        
+
+running (01m57.9s), 0000/0250 VUs, 2333 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m56.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m03.3s        
+beli_buka • [   0% ] waiting      2m03.3s        
+
+running (01m58.9s), 0000/0250 VUs, 2353 complete and 0 interrupted iterations
+cek_kuota   [  19% ] 000/150 VUs  01m57.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m02.3s        
+beli_buka • [   0% ] waiting      2m02.3s        
+
+running (01m59.9s), 0000/0250 VUs, 2373 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 000/150 VUs  01m58.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m01.3s        
+beli_buka • [   0% ] waiting      2m01.3s        
+
+running (02m00.9s), 0000/0250 VUs, 2393 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 000/150 VUs  01m59.7s/10m5s  0020.00 iters/s
+beli_dini • [   0% ] waiting      0m00.3s        
+beli_buka • [   0% ] waiting      2m00.3s        
+
+running (02m01.9s), 0000/0250 VUs, 2432 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 000/150 VUs  02m00.7s/10m5s  0054.00 iters/s
+beli_dini   [   1% ] 00/10 VUs    0m00.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m59.3s        
+
+running (02m02.9s), 0001/0250 VUs, 2521 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 001/150 VUs  02m01.7s/10m5s  0103.97 iters/s
+beli_dini   [   1% ] 00/10 VUs    0m01.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m58.3s        
+
+running (02m03.9s), 0000/0250 VUs, 2660 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 000/150 VUs  02m02.7s/10m5s  0153.10 iters/s
+beli_dini   [   2% ] 00/10 VUs    0m02.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m57.3s        
+
+running (02m04.9s), 0001/0250 VUs, 2847 complete and 0 interrupted iterations
+cek_kuota   [  20% ] 001/150 VUs  02m03.7s/10m5s  0202.49 iters/s
+beli_dini   [   3% ] 00/10 VUs    0m03.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m56.3s        
+
+running (02m05.9s), 0001/0250 VUs, 3084 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 001/150 VUs  02m04.7s/10m5s  0251.79 iters/s
+beli_dini   [   4% ] 00/10 VUs    0m04.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m55.3s        
+
+running (02m06.9s), 0001/0250 VUs, 3370 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 001/150 VUs  02m05.7s/10m5s  0301.05 iters/s
+beli_dini   [   5% ] 00/10 VUs    0m05.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m54.3s        
+
+running (02m07.9s), 0001/0250 VUs, 3706 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 001/150 VUs  02m06.7s/10m5s  0350.42 iters/s
+beli_dini   [   6% ] 00/10 VUs    0m06.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m53.3s        
+
+running (02m08.9s), 0001/0250 VUs, 4091 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 001/150 VUs  02m07.7s/10m5s  0399.74 iters/s
+beli_dini   [   6% ] 00/10 VUs    0m07.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m52.3s        
+
+running (02m09.9s), 0001/0250 VUs, 4526 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 001/150 VUs  02m08.7s/10m5s  0449.14 iters/s
+beli_dini   [   7% ] 00/10 VUs    0m08.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m51.3s        
+
+running (02m10.9s), 0002/0250 VUs, 5008 complete and 0 interrupted iterations
+cek_kuota   [  21% ] 002/150 VUs  02m09.7s/10m5s  0498.40 iters/s
+beli_dini   [   8% ] 00/10 VUs    0m09.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m50.3s        
+
+running (02m11.9s), 0001/0250 VUs, 5542 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 001/150 VUs  02m10.7s/10m5s  0547.72 iters/s
+beli_dini   [   9% ] 00/10 VUs    0m10.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m49.3s        
+
+running (02m12.9s), 0001/0250 VUs, 6125 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 001/150 VUs  02m11.7s/10m5s  0597.11 iters/s
+beli_dini   [  10% ] 00/10 VUs    0m11.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m48.3s        
+
+running (02m13.9s), 0001/0250 VUs, 6756 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 001/150 VUs  02m12.7s/10m5s  0646.38 iters/s
+beli_dini   [  11% ] 00/10 VUs    0m12.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m47.3s        
+
+running (02m14.9s), 0003/0250 VUs, 7436 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 003/150 VUs  02m13.7s/10m5s  0695.78 iters/s
+beli_dini   [  12% ] 00/10 VUs    0m13.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m46.3s        
+
+running (02m15.9s), 0002/0250 VUs, 8167 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 002/150 VUs  02m14.7s/10m5s  0745.09 iters/s
+beli_dini   [  12% ] 00/10 VUs    0m14.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m45.3s        
+
+running (02m16.9s), 0004/0250 VUs, 8945 complete and 0 interrupted iterations
+cek_kuota   [  22% ] 004/150 VUs  02m15.7s/10m5s  0794.44 iters/s
+beli_dini   [  13% ] 00/10 VUs    0m15.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m44.3s        
+
+running (02m17.9s), 0002/0250 VUs, 9776 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 002/150 VUs  02m16.7s/10m5s  0843.76 iters/s
+beli_dini   [  14% ] 00/10 VUs    0m16.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m43.3s        
+
+running (02m18.9s), 0004/0250 VUs, 10652 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 004/150 VUs  02m17.7s/10m5s  0893.07 iters/s
+beli_dini   [  15% ] 00/10 VUs    0m17.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m42.3s        
+
+running (02m19.9s), 0089/0254 VUs, 11482 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 089/154 VUs  02m18.7s/10m5s  0942.42 iters/s
+beli_dini   [  16% ] 00/10 VUs    0m18.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m41.3s        
+
+running (02m20.9s), 0008/0254 VUs, 12540 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 008/154 VUs  02m19.7s/10m5s  0991.75 iters/s
+beli_dini   [  17% ] 00/10 VUs    0m19.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m40.3s        
+
+running (02m21.9s), 0152/0282 VUs, 13353 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 152/182 VUs  02m20.7s/10m5s  1041.06 iters/s
+beli_dini   [  17% ] 00/10 VUs    0m20.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m39.3s        
+
+running (02m22.9s), 0199/0359 VUs, 14215 complete and 0 interrupted iterations
+cek_kuota   [  23% ] 199/259 VUs  02m21.7s/10m5s  1090.41 iters/s
+beli_dini   [  18% ] 00/10 VUs    0m21.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m38.3s        
+
+running (02m23.9s), 0003/0359 VUs, 15536 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 002/259 VUs  02m22.7s/10m5s  1139.74 iters/s
+beli_dini   [  19% ] 00/10 VUs    0m22.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m37.3s        
+
+running (02m24.9s), 0007/0359 VUs, 16706 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 007/259 VUs  02m23.7s/10m5s  1189.05 iters/s
+beli_dini   [  20% ] 00/10 VUs    0m23.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m36.3s        
+
+running (02m25.9s), 0001/0359 VUs, 17936 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 001/259 VUs  02m24.7s/10m5s  1238.40 iters/s
+beli_dini   [  21% ] 00/10 VUs    0m24.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m35.3s        
+
+running (02m26.9s), 0083/0359 VUs, 19127 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 083/259 VUs  02m25.7s/10m5s  1287.73 iters/s
+beli_dini   [  22% ] 00/10 VUs    0m25.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m34.3s        
+
+running (02m27.9s), 0131/0359 VUs, 20402 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 131/259 VUs  02m26.7s/10m5s  1337.08 iters/s
+beli_dini   [  22% ] 00/10 VUs    0m26.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m33.3s        
+
+running (02m28.9s), 0001/0384 VUs, 21835 complete and 0 interrupted iterations
+cek_kuota   [  24% ] 001/284 VUs  02m27.7s/10m5s  1386.36 iters/s
+beli_dini   [  23% ] 00/10 VUs    0m27.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m32.3s        
+
+running (02m29.9s), 0001/0384 VUs, 23256 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 001/284 VUs  02m28.7s/10m5s  1435.69 iters/s
+beli_dini   [  24% ] 00/10 VUs    0m28.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m31.3s        
+
+running (02m30.9s), 0002/0384 VUs, 24727 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 002/284 VUs  02m29.7s/10m5s  1485.08 iters/s
+beli_dini   [  25% ] 00/10 VUs    0m29.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m30.3s        
+
+running (02m31.9s), 0003/0384 VUs, 26234 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 003/284 VUs  02m30.7s/10m5s  1500.00 iters/s
+beli_dini   [  26% ] 00/10 VUs    0m30.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m29.3s        
+
+running (02m32.9s), 0000/0384 VUs, 27746 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 001/284 VUs  02m31.7s/10m5s  1500.00 iters/s
+beli_dini   [  27% ] 00/10 VUs    0m31.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m28.3s        
+
+running (02m33.9s), 0003/0384 VUs, 29254 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 003/284 VUs  02m32.7s/10m5s  1500.00 iters/s
+beli_dini   [  27% ] 00/10 VUs    0m32.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m27.3s        
+
+running (02m34.9s), 0003/0384 VUs, 30765 complete and 0 interrupted iterations
+cek_kuota   [  25% ] 003/284 VUs  02m33.7s/10m5s  1500.00 iters/s
+beli_dini   [  28% ] 00/10 VUs    0m33.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m26.3s        
+
+running (02m35.9s), 0049/0384 VUs, 32228 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 049/284 VUs  02m34.7s/10m5s  1500.00 iters/s
+beli_dini   [  29% ] 00/10 VUs    0m34.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m25.3s        
+
+running (02m36.9s), 0036/0384 VUs, 33751 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 036/284 VUs  02m35.7s/10m5s  1500.00 iters/s
+beli_dini   [  30% ] 00/10 VUs    0m35.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m24.3s        
+
+running (02m37.9s), 0004/0384 VUs, 35293 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 004/284 VUs  02m36.7s/10m5s  1500.00 iters/s
+beli_dini   [  31% ] 00/10 VUs    0m36.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m23.3s        
+
+running (02m38.9s), 0002/0384 VUs, 36805 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 002/284 VUs  02m37.7s/10m5s  1500.00 iters/s
+beli_dini   [  32% ] 00/10 VUs    0m37.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m22.3s        
+
+running (02m39.9s), 0002/0384 VUs, 38314 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 002/284 VUs  02m38.7s/10m5s  1500.00 iters/s
+beli_dini   [  33% ] 00/10 VUs    0m38.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m21.3s        
+
+running (02m40.9s), 0007/0384 VUs, 39820 complete and 0 interrupted iterations
+cek_kuota   [  26% ] 007/284 VUs  02m39.7s/10m5s  1500.00 iters/s
+beli_dini   [  33% ] 00/10 VUs    0m39.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m20.3s        
+
+running (02m41.9s), 0007/0384 VUs, 41329 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 007/284 VUs  02m40.7s/10m5s  1500.00 iters/s
+beli_dini   [  34% ] 00/10 VUs    0m40.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m19.3s        
+
+running (02m42.9s), 0003/0384 VUs, 42843 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 003/284 VUs  02m41.7s/10m5s  1500.00 iters/s
+beli_dini   [  35% ] 00/10 VUs    0m41.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m18.3s        
+
+running (02m43.9s), 0003/0384 VUs, 44354 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 003/284 VUs  02m42.7s/10m5s  1500.00 iters/s
+beli_dini   [  36% ] 00/10 VUs    0m42.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m17.3s        
+
+running (02m44.9s), 0291/0398 VUs, 45548 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 290/298 VUs  02m43.7s/10m5s  1500.00 iters/s
+beli_dini   [  37% ] 01/10 VUs    0m43.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m16.3s        
+
+running (02m45.9s), 0440/0540 VUs, 46577 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 439/440 VUs  02m44.7s/10m5s  1500.00 iters/s
+beli_dini   [  38% ] 01/10 VUs    0m44.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m15.3s        
+
+running (02m46.9s), 0139/0602 VUs, 48211 complete and 0 interrupted iterations
+cek_kuota   [  27% ] 139/502 VUs  02m45.7s/10m5s  1500.00 iters/s
+beli_dini   [  38% ] 00/10 VUs    0m45.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m14.3s        
+
+running (02m47.9s), 0002/0602 VUs, 49859 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 002/502 VUs  02m46.7s/10m5s  1500.00 iters/s
+beli_dini   [  39% ] 00/10 VUs    0m46.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m13.3s        
+
+running (02m48.9s), 0380/0602 VUs, 50990 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 379/502 VUs  02m47.7s/10m5s  1500.00 iters/s
+beli_dini   [  40% ] 01/10 VUs    0m47.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m12.3s        
+
+running (02m49.9s), 0573/0678 VUs, 52030 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 571/578 VUs  02m48.7s/10m5s  1500.00 iters/s
+beli_dini   [  41% ] 02/10 VUs    0m48.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m11.3s        
+
+running (02m50.9s), 0740/0836 VUs, 52885 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 736/736 VUs  02m49.7s/10m5s  1500.00 iters/s
+beli_dini   [  42% ] 04/10 VUs    0m49.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m10.3s        
+
+running (02m51.9s), 0873/0976 VUs, 53642 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 869/876 VUs  02m50.7s/10m5s  1500.00 iters/s
+beli_dini   [  43% ] 04/10 VUs    0m50.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m09.3s        
+time="2026-12-03T15:36:20Z" level=warning msg="Insufficient VUs, reached 975 active VUs and cannot initialize more" executor=ramping-arrival-rate scenario=cek_kuota
+
+running (02m52.9s), 0980/1075 VUs, 54320 complete and 0 interrupted iterations
+cek_kuota   [  28% ] 975/975 VUs  02m51.7s/10m5s  1500.00 iters/s
+beli_dini   [  43% ] 05/10 VUs    0m51.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m08.3s        
+
+running (02m53.9s), 0979/1075 VUs, 55157 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 974/975 VUs  02m52.7s/10m5s  1500.00 iters/s
+beli_dini   [  44% ] 05/10 VUs    0m52.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m07.3s        
+
+running (02m54.9s), 0790/1075 VUs, 56289 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 789/975 VUs  02m53.7s/10m5s  1500.00 iters/s
+beli_dini   [  45% ] 01/10 VUs    0m53.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m06.3s        
+
+running (02m55.9s), 0929/1075 VUs, 57659 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 926/975 VUs  02m54.7s/10m5s  1500.00 iters/s
+beli_dini   [  46% ] 03/10 VUs    0m54.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m05.3s        
+
+running (02m56.9s), 0621/1075 VUs, 59352 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 620/975 VUs  02m55.7s/10m5s  1500.00 iters/s
+beli_dini   [  47% ] 01/10 VUs    0m55.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m04.3s        
+
+running (02m57.9s), 0668/1075 VUs, 60815 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 666/975 VUs  02m56.7s/10m5s  1500.00 iters/s
+beli_dini   [  48% ] 02/10 VUs    0m56.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m03.3s        
+
+running (02m58.9s), 0449/1075 VUs, 62543 complete and 0 interrupted iterations
+cek_kuota   [  29% ] 448/975 VUs  02m57.7s/10m5s  1500.00 iters/s
+beli_dini   [  48% ] 01/10 VUs    0m57.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m02.3s        
+
+running (02m59.9s), 0973/1075 VUs, 63310 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 970/975 VUs  02m58.7s/10m5s  1500.00 iters/s
+beli_dini   [  49% ] 03/10 VUs    0m58.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m01.3s        
+
+running (03m00.9s), 0953/1075 VUs, 64487 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 949/975 VUs  02m59.7s/10m5s  1500.00 iters/s
+beli_dini   [  50% ] 04/10 VUs    0m59.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      1m00.3s        
+
+running (03m01.9s), 0789/1075 VUs, 65984 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 787/975 VUs  03m00.7s/10m5s  1500.00 iters/s
+beli_dini   [  51% ] 02/10 VUs    1m00.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m59.3s        
+
+running (03m02.9s), 0972/1075 VUs, 67209 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 970/975 VUs  03m01.7s/10m5s  1500.00 iters/s
+beli_dini   [  52% ] 03/10 VUs    1m01.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m58.3s        
+
+running (03m03.9s), 0590/1075 VUs, 69037 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 589/975 VUs  03m02.7s/10m5s  1500.00 iters/s
+beli_dini   [  53% ] 01/10 VUs    1m02.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m57.3s        
+
+running (03m04.9s), 0142/1075 VUs, 70996 complete and 0 interrupted iterations
+cek_kuota   [  30% ] 142/975 VUs  03m03.7s/10m5s  1500.00 iters/s
+beli_dini   [  54% ] 00/10 VUs    1m03.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m56.3s        
+
+running (03m05.9s), 0002/1075 VUs, 72645 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 002/975 VUs  03m04.7s/10m5s  1500.00 iters/s
+beli_dini   [  54% ] 00/10 VUs    1m04.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m55.3s        
+
+running (03m06.9s), 0138/1075 VUs, 74019 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 138/975 VUs  03m05.7s/10m5s  1500.00 iters/s
+beli_dini   [  55% ] 00/10 VUs    1m05.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m54.3s        
+
+running (03m07.9s), 0223/1075 VUs, 75445 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 223/975 VUs  03m06.7s/10m5s  1500.00 iters/s
+beli_dini   [  56% ] 00/10 VUs    1m06.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m53.3s        
+
+running (03m08.9s), 0980/1075 VUs, 76061 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 975/975 VUs  03m07.7s/10m5s  1500.00 iters/s
+beli_dini   [  57% ] 05/10 VUs    1m07.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m52.3s        
+
+running (03m09.9s), 0863/1075 VUs, 77327 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 862/975 VUs  03m08.7s/10m5s  1500.00 iters/s
+beli_dini   [  58% ] 01/10 VUs    1m08.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m51.3s        
+
+running (03m10.9s), 0168/1075 VUs, 79531 complete and 0 interrupted iterations
+cek_kuota   [  31% ] 168/975 VUs  03m09.7s/10m5s  1500.00 iters/s
+beli_dini   [  59% ] 00/10 VUs    1m09.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m50.3s        
+
+running (03m11.9s), 0004/1075 VUs, 81206 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 004/975 VUs  03m10.7s/10m5s  1500.00 iters/s
+beli_dini   [  59% ] 00/10 VUs    1m10.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m49.3s        
+
+running (03m12.9s), 0002/1075 VUs, 82718 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 002/975 VUs  03m11.7s/10m5s  1500.00 iters/s
+beli_dini   [  60% ] 00/10 VUs    1m11.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m48.3s        
+
+running (03m13.9s), 0154/1075 VUs, 84075 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 154/975 VUs  03m12.7s/10m5s  1500.00 iters/s
+beli_dini   [  61% ] 00/10 VUs    1m12.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m47.3s        
+
+running (03m14.9s), 0826/1075 VUs, 84914 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 823/975 VUs  03m13.7s/10m5s  1500.00 iters/s
+beli_dini   [  62% ] 03/10 VUs    1m13.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m46.3s        
+
+running (03m15.9s), 0731/1075 VUs, 86387 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 729/975 VUs  03m14.7s/10m5s  1500.00 iters/s
+beli_dini   [  63% ] 02/10 VUs    1m14.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m45.3s        
+
+running (03m16.9s), 0909/1075 VUs, 87698 complete and 0 interrupted iterations
+cek_kuota   [  32% ] 906/975 VUs  03m15.7s/10m5s  1500.00 iters/s
+beli_dini   [  64% ] 03/10 VUs    1m15.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m44.3s        
+
+running (03m17.9s), 0276/1075 VUs, 89840 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 276/975 VUs  03m16.7s/10m5s  1500.00 iters/s
+beli_dini   [  64% ] 00/10 VUs    1m16.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m43.3s        
+
+running (03m18.9s), 0057/1075 VUs, 91570 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 057/975 VUs  03m17.7s/10m5s  1500.00 iters/s
+beli_dini   [  65% ] 00/10 VUs    1m17.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m42.3s        
+
+running (03m19.9s), 0009/1075 VUs, 93128 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 009/975 VUs  03m18.7s/10m5s  1500.00 iters/s
+beli_dini   [  66% ] 00/10 VUs    1m18.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m41.3s        
+
+running (03m20.9s), 0858/1075 VUs, 93789 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 855/975 VUs  03m19.7s/10m5s  1500.00 iters/s
+beli_dini   [  67% ] 03/10 VUs    1m19.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m40.3s        
+
+running (03m21.9s), 0981/1075 VUs, 94388 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 974/975 VUs  03m20.7s/10m5s  1500.00 iters/s
+beli_dini   [  68% ] 07/10 VUs    1m20.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m39.3s        
+
+running (03m22.9s), 0982/1075 VUs, 95053 complete and 0 interrupted iterations
+cek_kuota   [  33% ] 975/975 VUs  03m21.7s/10m5s  1500.00 iters/s
+beli_dini   [  69% ] 07/10 VUs    1m21.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m38.3s        
+
+running (03m23.9s), 0981/1075 VUs, 95775 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 974/975 VUs  03m22.7s/10m5s  1500.00 iters/s
+beli_dini   [  69% ] 07/10 VUs    1m22.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m37.3s        
+
+running (03m24.9s), 0978/1075 VUs, 96764 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 974/975 VUs  03m23.7s/10m5s  1500.00 iters/s
+beli_dini   [  70% ] 04/10 VUs    1m23.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m36.3s        
+
+running (03m25.9s), 0805/1075 VUs, 98220 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 803/975 VUs  03m24.7s/10m5s  1500.00 iters/s
+beli_dini   [  71% ] 02/10 VUs    1m24.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m35.3s        
+
+running (03m26.9s), 0695/1075 VUs, 99840 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 694/975 VUs  03m25.7s/10m5s  1500.00 iters/s
+beli_dini   [  72% ] 01/10 VUs    1m25.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m34.3s        
+
+running (03m27.9s), 0503/1075 VUs, 101542 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 501/975 VUs  03m26.7s/10m5s  1500.00 iters/s
+beli_dini   [  73% ] 02/10 VUs    1m26.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m33.3s        
+
+running (03m28.9s), 0515/1075 VUs, 103040 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 513/975 VUs  03m27.7s/10m5s  1500.00 iters/s
+beli_dini   [  74% ] 02/10 VUs    1m27.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m32.3s        
+
+running (03m29.9s), 0972/1075 VUs, 104093 complete and 0 interrupted iterations
+cek_kuota   [  34% ] 969/975 VUs  03m28.7s/10m5s  1500.00 iters/s
+beli_dini   [  75% ] 03/10 VUs    1m28.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m31.3s        
+
+running (03m30.9s), 0937/1075 VUs, 105194 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 934/975 VUs  03m29.7s/10m5s  1500.00 iters/s
+beli_dini   [  75% ] 03/10 VUs    1m29.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m30.3s        
+
+running (03m31.9s), 0967/1075 VUs, 106303 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 963/975 VUs  03m30.7s/10m5s  1500.00 iters/s
+beli_dini   [  76% ] 04/10 VUs    1m30.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m29.3s        
+
+running (03m32.9s), 0658/1075 VUs, 108022 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 656/975 VUs  03m31.7s/10m5s  1500.00 iters/s
+beli_dini   [  77% ] 02/10 VUs    1m31.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m28.3s        
+
+running (03m33.9s), 0145/1075 VUs, 110044 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 145/975 VUs  03m32.7s/10m5s  1500.00 iters/s
+beli_dini   [  78% ] 00/10 VUs    1m32.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m27.3s        
+
+running (03m34.9s), 0000/1075 VUs, 111699 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 000/975 VUs  03m33.7s/10m5s  1500.00 iters/s
+beli_dini   [  79% ] 00/10 VUs    1m33.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m26.3s        
+
+running (03m35.9s), 0001/1075 VUs, 113208 complete and 0 interrupted iterations
+cek_kuota   [  35% ] 001/975 VUs  03m34.7s/10m5s  1500.00 iters/s
+beli_dini   [  80% ] 00/10 VUs    1m34.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m25.3s        
+
+running (03m36.9s), 0002/1075 VUs, 114718 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 001/975 VUs  03m35.7s/10m5s  1500.00 iters/s
+beli_dini   [  80% ] 00/10 VUs    1m35.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m24.3s        
+
+running (03m37.9s), 0005/1075 VUs, 116224 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 005/975 VUs  03m36.7s/10m5s  1500.00 iters/s
+beli_dini   [  81% ] 00/10 VUs    1m36.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m23.3s        
+
+running (03m38.9s), 0002/1075 VUs, 117736 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 002/975 VUs  03m37.7s/10m5s  1500.00 iters/s
+beli_dini   [  82% ] 00/10 VUs    1m37.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m22.3s        
+
+running (03m39.9s), 0114/1075 VUs, 119135 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 115/975 VUs  03m38.7s/10m5s  1500.00 iters/s
+beli_dini   [  83% ] 00/10 VUs    1m38.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m21.3s        
+
+running (03m40.9s), 0632/1075 VUs, 120128 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 630/975 VUs  03m39.7s/10m5s  1500.00 iters/s
+beli_dini   [  84% ] 02/10 VUs    1m39.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m20.3s        
+
+running (03m41.9s), 0957/1075 VUs, 121312 complete and 0 interrupted iterations
+cek_kuota   [  36% ] 955/975 VUs  03m40.7s/10m5s  1500.00 iters/s
+beli_dini   [  85% ] 02/10 VUs    1m40.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m19.3s        
+
+running (03m42.9s), 0979/1075 VUs, 122159 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 974/975 VUs  03m41.7s/10m5s  1500.00 iters/s
+beli_dini   [  85% ] 05/10 VUs    1m41.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m18.3s        
+
+running (03m43.9s), 0679/1075 VUs, 123599 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 678/975 VUs  03m42.7s/10m5s  1500.00 iters/s
+beli_dini   [  86% ] 01/10 VUs    1m42.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m17.3s        
+
+running (03m44.9s), 0351/1075 VUs, 125436 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 350/975 VUs  03m43.7s/10m5s  1500.00 iters/s
+beli_dini   [  87% ] 01/10 VUs    1m43.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m16.3s        
+
+running (03m45.9s), 0000/1075 VUs, 127297 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 000/975 VUs  03m44.7s/10m5s  1500.00 iters/s
+beli_dini   [  88% ] 00/10 VUs    1m44.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m15.3s        
+
+running (03m46.9s), 0010/1075 VUs, 128799 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 010/975 VUs  03m45.7s/10m5s  1500.00 iters/s
+beli_dini   [  89% ] 00/10 VUs    1m45.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m14.3s        
+
+running (03m47.9s), 0001/1075 VUs, 130317 complete and 0 interrupted iterations
+cek_kuota   [  37% ] 001/975 VUs  03m46.7s/10m5s  1500.00 iters/s
+beli_dini   [  90% ] 00/10 VUs    1m46.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m13.3s        
+
+running (03m48.9s), 0003/1075 VUs, 131824 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 003/975 VUs  03m47.7s/10m5s  1500.00 iters/s
+beli_dini   [  91% ] 00/10 VUs    1m47.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m12.3s        
+
+running (03m49.9s), 0001/1075 VUs, 133336 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 001/975 VUs  03m48.7s/10m5s  1500.00 iters/s
+beli_dini   [  91% ] 00/10 VUs    1m48.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m11.3s        
+
+running (03m50.9s), 0002/1075 VUs, 134844 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 002/975 VUs  03m49.7s/10m5s  1500.00 iters/s
+beli_dini   [  92% ] 00/10 VUs    1m49.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m10.3s        
+
+running (03m51.9s), 0002/1075 VUs, 136355 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 002/975 VUs  03m50.7s/10m5s  1500.00 iters/s
+beli_dini   [  93% ] 00/10 VUs    1m50.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m09.3s        
+
+running (03m52.9s), 0005/1075 VUs, 137862 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 005/975 VUs  03m51.7s/10m5s  1500.00 iters/s
+beli_dini   [  94% ] 00/10 VUs    1m51.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m08.3s        
+
+running (03m53.9s), 0006/1075 VUs, 139371 complete and 0 interrupted iterations
+cek_kuota   [  38% ] 006/975 VUs  03m52.7s/10m5s  1500.00 iters/s
+beli_dini   [  95% ] 00/10 VUs    1m52.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m07.3s        
+
+running (03m54.9s), 0431/1075 VUs, 140456 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 430/975 VUs  03m53.7s/10m5s  1500.00 iters/s
+beli_dini   [  96% ] 01/10 VUs    1m53.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m06.3s        
+
+running (03m55.9s), 0961/1075 VUs, 141348 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 958/975 VUs  03m54.7s/10m5s  1500.00 iters/s
+beli_dini   [  96% ] 03/10 VUs    1m54.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m05.3s        
+
+running (03m56.9s), 0957/1075 VUs, 142489 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 953/975 VUs  03m55.7s/10m5s  1500.00 iters/s
+beli_dini   [  97% ] 04/10 VUs    1m55.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m04.3s        
+
+running (03m57.9s), 0742/1075 VUs, 143824 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 740/975 VUs  03m56.7s/10m5s  1500.00 iters/s
+beli_dini   [  98% ] 02/10 VUs    1m56.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m03.3s        
+
+running (03m58.9s), 0979/1075 VUs, 145089 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 975/975 VUs  03m57.7s/10m5s  1500.00 iters/s
+beli_dini   [  99% ] 04/10 VUs    1m57.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m02.3s        
+
+running (03m59.9s), 0811/1075 VUs, 146404 complete and 0 interrupted iterations
+cek_kuota   [  39% ] 810/975 VUs  03m58.7s/10m5s  1500.00 iters/s
+beli_dini   [ 100% ] 01/10 VUs    1m58.7s/1m59s   10.00 iters/s
+beli_buka • [   0% ] waiting      0m01.3s        
+
+running (04m00.9s), 0002/1075 VUs, 148715 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 002/975 VUs  03m59.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka • [   0% ] waiting      0m00.3s        
+
+running (04m01.9s), 0002/1075 VUs, 150237 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 002/975 VUs  04m00.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   0% ] 000/090 VUs  0m00.7s/6m5s    062.21 iters/s
+
+running (04m02.9s), 0001/1075 VUs, 151846 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 001/975 VUs  04m01.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   0% ] 000/090 VUs  0m01.7s/6m5s    152.68 iters/s
+
+running (04m03.9s), 0555/1075 VUs, 152990 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 481/975 VUs  04m02.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   1% ] 074/090 VUs  0m02.7s/6m5s    242.80 iters/s
+
+running (04m04.9s), 1108/1144 VUs, 154099 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 950/975 VUs  04m03.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   1% ] 158/159 VUs  0m03.7s/6m5s    332.85 iters/s
+
+running (04m05.9s), 1259/1269 VUs, 154525 complete and 0 interrupted iterations
+cek_kuota   [  40% ] 975/975 VUs  04m04.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   1% ] 284/284 VUs  0m04.7s/6m5s    422.88 iters/s
+
+running (04m06.9s), 1414/1426 VUs, 155129 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 973/975 VUs  04m05.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   2% ] 441/441 VUs  0m05.7s/6m5s    512.90 iters/s
+
+running (04m07.9s), 1543/1554 VUs, 156027 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 975/975 VUs  04m06.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   2% ] 568/569 VUs  0m06.7s/6m5s    602.92 iters/s
+
+running (04m08.9s), 1645/1655 VUs, 157195 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 975/975 VUs  04m07.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   2% ] 670/670 VUs  0m07.7s/6m5s    692.80 iters/s
+
+running (04m09.9s), 1753/1764 VUs, 157685 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 974/975 VUs  04m08.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   2% ] 779/779 VUs  0m08.7s/6m5s    782.94 iters/s
+
+running (04m10.9s), 1926/1937 VUs, 158577 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 974/975 VUs  04m09.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   3% ] 952/952 VUs  0m09.7s/6m5s    872.84 iters/s
+time="2026-12-03T15:37:39Z" level=warning msg="Insufficient VUs, reached 975 active VUs and cannot initialize more" executor=ramping-arrival-rate scenario=beli_buka
+
+running (04m11.9s), 1949/1960 VUs, 159538 complete and 0 interrupted iterations
+cek_kuota   [  41% ] 974/975 VUs  04m10.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   3% ] 975/975 VUs  0m10.7s/6m5s    900.00 iters/s
+
+running (04m12.9s), 1949/1960 VUs, 160145 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 974/975 VUs  04m11.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   3% ] 975/975 VUs  0m11.7s/6m5s    900.00 iters/s
+
+running (04m13.9s), 1949/1960 VUs, 160814 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 975/975 VUs  04m12.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   3% ] 974/975 VUs  0m12.7s/6m5s    900.00 iters/s
+
+running (04m14.9s), 1948/1960 VUs, 161538 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 973/975 VUs  04m13.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   4% ] 975/975 VUs  0m13.7s/6m5s    900.00 iters/s
+
+running (04m15.9s), 1948/1960 VUs, 162408 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 974/975 VUs  04m14.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   4% ] 974/975 VUs  0m14.7s/6m5s    900.00 iters/s
+
+running (04m16.9s), 1950/1960 VUs, 163151 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 975/975 VUs  04m15.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   4% ] 975/975 VUs  0m15.7s/6m5s    900.00 iters/s
+
+running (04m17.9s), 1950/1960 VUs, 163905 complete and 0 interrupted iterations
+cek_kuota   [  42% ] 975/975 VUs  04m16.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   5% ] 975/975 VUs  0m16.7s/6m5s    900.00 iters/s
+
+running (04m18.9s), 1950/1960 VUs, 164557 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m17.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   5% ] 975/975 VUs  0m17.7s/6m5s    900.00 iters/s
+
+running (04m19.9s), 1950/1960 VUs, 165021 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m18.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   5% ] 975/975 VUs  0m18.7s/6m5s    900.00 iters/s
+
+running (04m20.9s), 1950/1960 VUs, 165787 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m19.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   5% ] 975/975 VUs  0m19.7s/6m5s    900.00 iters/s
+
+running (04m21.9s), 1950/1960 VUs, 166224 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m20.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   6% ] 975/975 VUs  0m20.7s/6m5s    900.00 iters/s
+
+running (04m22.9s), 1950/1960 VUs, 166948 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m21.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   6% ] 975/975 VUs  0m21.7s/6m5s    900.00 iters/s
+
+running (04m23.9s), 1949/1960 VUs, 167906 complete and 0 interrupted iterations
+cek_kuota   [  43% ] 975/975 VUs  04m22.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   6% ] 974/975 VUs  0m22.7s/6m5s    900.00 iters/s
+
+running (04m24.9s), 1950/1960 VUs, 168607 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 975/975 VUs  04m23.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   6% ] 975/975 VUs  0m23.7s/6m5s    900.00 iters/s
+
+running (04m25.9s), 1950/1960 VUs, 169726 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 975/975 VUs  04m24.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   7% ] 975/975 VUs  0m24.7s/6m5s    900.00 iters/s
+
+running (04m26.9s), 1948/1960 VUs, 170711 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 974/975 VUs  04m25.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   7% ] 974/975 VUs  0m25.7s/6m5s    900.00 iters/s
+
+running (04m27.9s), 1950/1960 VUs, 171720 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 975/975 VUs  04m26.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   7% ] 975/975 VUs  0m26.7s/6m5s    900.00 iters/s
+
+running (04m28.9s), 1945/1960 VUs, 172793 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 975/975 VUs  04m27.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   8% ] 970/975 VUs  0m27.7s/6m5s    900.00 iters/s
+
+running (04m29.9s), 1950/1960 VUs, 173847 complete and 0 interrupted iterations
+cek_kuota   [  44% ] 975/975 VUs  04m28.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   8% ] 975/975 VUs  0m28.7s/6m5s    900.00 iters/s
+
+running (04m30.9s), 1949/1960 VUs, 174877 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 975/975 VUs  04m29.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   8% ] 974/975 VUs  0m29.7s/6m5s    900.00 iters/s
+
+running (04m31.9s), 1950/1960 VUs, 176037 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 975/975 VUs  04m30.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   8% ] 975/975 VUs  0m30.7s/6m5s    900.00 iters/s
+
+running (04m32.9s), 1949/1960 VUs, 176813 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 975/975 VUs  04m31.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   9% ] 974/975 VUs  0m31.7s/6m5s    900.00 iters/s
+
+running (04m33.9s), 1948/1960 VUs, 177745 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 975/975 VUs  04m32.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   9% ] 973/975 VUs  0m32.7s/6m5s    900.00 iters/s
+
+running (04m34.9s), 1927/1960 VUs, 178917 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 974/975 VUs  04m33.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [   9% ] 953/975 VUs  0m33.7s/6m5s    900.00 iters/s
+
+running (04m35.9s), 1948/1960 VUs, 179950 complete and 0 interrupted iterations
+cek_kuota   [  45% ] 974/975 VUs  04m34.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  10% ] 974/975 VUs  0m34.7s/6m5s    900.00 iters/s
+
+running (04m36.9s), 1950/1960 VUs, 180883 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 975/975 VUs  04m35.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  10% ] 975/975 VUs  0m35.7s/6m5s    900.00 iters/s
+
+running (04m37.9s), 1950/1960 VUs, 182214 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 975/975 VUs  04m36.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  10% ] 975/975 VUs  0m36.7s/6m5s    900.00 iters/s
+
+running (04m38.9s), 1942/1960 VUs, 183208 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 971/975 VUs  04m37.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  10% ] 971/975 VUs  0m37.7s/6m5s    900.00 iters/s
+
+running (04m39.9s), 1946/1960 VUs, 184606 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 975/975 VUs  04m38.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  11% ] 971/975 VUs  0m38.7s/6m5s    900.00 iters/s
+
+running (04m40.9s), 1949/1960 VUs, 185967 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 975/975 VUs  04m39.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  11% ] 974/975 VUs  0m39.7s/6m5s    900.00 iters/s
+
+running (04m41.9s), 1934/1960 VUs, 187189 complete and 0 interrupted iterations
+cek_kuota   [  46% ] 973/975 VUs  04m40.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  11% ] 961/975 VUs  0m40.7s/6m5s    900.00 iters/s
+
+running (04m42.9s), 1940/1960 VUs, 188555 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 975/975 VUs  04m41.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  11% ] 965/975 VUs  0m41.7s/6m5s    900.00 iters/s
+
+running (04m43.9s), 1950/1960 VUs, 189708 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 975/975 VUs  04m42.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  12% ] 975/975 VUs  0m42.7s/6m5s    900.00 iters/s
+
+running (04m44.9s), 1950/1960 VUs, 190950 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 975/975 VUs  04m43.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  12% ] 975/975 VUs  0m43.7s/6m5s    900.00 iters/s
+
+running (04m45.9s), 1946/1960 VUs, 192359 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 975/975 VUs  04m44.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  12% ] 972/975 VUs  0m44.7s/6m5s    900.00 iters/s
+
+running (04m46.9s), 1948/1960 VUs, 193466 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 975/975 VUs  04m45.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  13% ] 973/975 VUs  0m45.7s/6m5s    900.00 iters/s
+
+running (04m47.9s), 1941/1960 VUs, 194526 complete and 0 interrupted iterations
+cek_kuota   [  47% ] 974/975 VUs  04m46.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  13% ] 967/975 VUs  0m46.7s/6m5s    900.00 iters/s
+
+running (04m48.9s), 1950/1960 VUs, 195608 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 975/975 VUs  04m47.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  13% ] 975/975 VUs  0m47.7s/6m5s    900.00 iters/s
+
+running (04m49.9s), 1925/1960 VUs, 196875 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 975/975 VUs  04m48.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  13% ] 950/975 VUs  0m48.7s/6m5s    900.00 iters/s
+
+running (04m50.9s), 1949/1960 VUs, 198054 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 975/975 VUs  04m49.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  14% ] 974/975 VUs  0m49.7s/6m5s    900.00 iters/s
+
+running (04m51.9s), 1950/1960 VUs, 199366 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 975/975 VUs  04m50.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  14% ] 975/975 VUs  0m50.7s/6m5s    900.00 iters/s
+
+running (04m52.9s), 1944/1960 VUs, 200706 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 975/975 VUs  04m51.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  14% ] 969/975 VUs  0m51.7s/6m5s    900.00 iters/s
+
+running (04m53.9s), 1948/1960 VUs, 201979 complete and 0 interrupted iterations
+cek_kuota   [  48% ] 974/975 VUs  04m52.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  14% ] 974/975 VUs  0m52.7s/6m5s    900.00 iters/s
+
+running (04m54.9s), 1946/1960 VUs, 203245 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 971/975 VUs  04m53.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  15% ] 975/975 VUs  0m53.7s/6m5s    900.00 iters/s
+
+running (04m55.9s), 1949/1960 VUs, 204037 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 975/975 VUs  04m54.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  15% ] 974/975 VUs  0m54.7s/6m5s    900.00 iters/s
+
+running (04m56.9s), 1950/1960 VUs, 205398 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 975/975 VUs  04m55.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  15% ] 975/975 VUs  0m55.7s/6m5s    900.00 iters/s
+
+running (04m57.9s), 1942/1960 VUs, 206685 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 974/975 VUs  04m56.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  16% ] 968/975 VUs  0m56.7s/6m5s    900.00 iters/s
+
+running (04m58.9s), 1949/1960 VUs, 207834 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 975/975 VUs  04m57.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  16% ] 974/975 VUs  0m57.7s/6m5s    900.00 iters/s
+
+running (04m59.9s), 1949/1960 VUs, 208910 complete and 0 interrupted iterations
+cek_kuota   [  49% ] 975/975 VUs  04m58.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  16% ] 974/975 VUs  0m58.7s/6m5s    900.00 iters/s
+
+running (05m00.9s), 1949/1960 VUs, 209903 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 975/975 VUs  04m59.7s/10m5s  1500.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  16% ] 974/975 VUs  0m59.7s/6m5s    900.00 iters/s
+
+running (05m01.9s), 1950/1960 VUs, 211009 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 975/975 VUs  05m00.7s/10m5s  1293.71 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  17% ] 975/975 VUs  1m00.7s/6m5s    775.08 iters/s
+
+running (05m02.9s), 1913/1960 VUs, 212001 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 975/975 VUs  05m01.7s/10m5s  0997.92 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  17% ] 938/975 VUs  1m01.7s/6m5s    595.95 iters/s
+
+running (05m03.9s), 1675/1960 VUs, 213393 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 955/975 VUs  05m02.7s/10m5s  0701.47 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  17% ] 720/975 VUs  1m02.7s/6m5s    417.15 iters/s
+
+running (05m04.9s), 1034/1960 VUs, 214892 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 634/975 VUs  05m03.7s/10m5s  0405.81 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  17% ] 400/975 VUs  1m03.7s/6m5s    237.88 iters/s
+
+running (05m05.9s), 0312/1960 VUs, 216020 complete and 0 interrupted iterations
+cek_kuota   [  50% ] 195/975 VUs  05m04.7s/10m5s  0109.28 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  18% ] 117/975 VUs  1m04.7s/6m5s    060.02 iters/s
+
+running (05m06.9s), 0000/1960 VUs, 216378 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m05.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  18% ] 000/975 VUs  1m05.7s/6m5s    005.00 iters/s
+
+running (05m07.9s), 0000/1960 VUs, 216403 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m06.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  18% ] 000/975 VUs  1m06.7s/6m5s    005.00 iters/s
+
+running (05m08.9s), 0000/1960 VUs, 216428 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m07.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  19% ] 000/975 VUs  1m07.7s/6m5s    005.00 iters/s
+
+running (05m09.9s), 0000/1960 VUs, 216453 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m08.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  19% ] 000/975 VUs  1m08.7s/6m5s    005.00 iters/s
+
+running (05m10.9s), 0000/1960 VUs, 216478 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m09.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  19% ] 000/975 VUs  1m09.7s/6m5s    005.00 iters/s
+
+running (05m11.9s), 0000/1960 VUs, 216503 complete and 0 interrupted iterations
+cek_kuota   [  51% ] 000/975 VUs  05m10.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  19% ] 000/975 VUs  1m10.7s/6m5s    005.00 iters/s
+
+running (05m12.9s), 0000/1960 VUs, 216528 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m11.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  20% ] 000/975 VUs  1m11.7s/6m5s    005.00 iters/s
+
+running (05m13.9s), 0000/1960 VUs, 216553 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m12.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  20% ] 000/975 VUs  1m12.7s/6m5s    005.00 iters/s
+
+running (05m14.9s), 0000/1960 VUs, 216578 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m13.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  20% ] 000/975 VUs  1m13.7s/6m5s    005.00 iters/s
+
+running (05m15.9s), 0000/1960 VUs, 216603 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m14.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  20% ] 000/975 VUs  1m14.7s/6m5s    005.00 iters/s
+
+running (05m16.9s), 0000/1960 VUs, 216628 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m15.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  21% ] 000/975 VUs  1m15.7s/6m5s    005.00 iters/s
+
+running (05m17.9s), 0000/1960 VUs, 216653 complete and 0 interrupted iterations
+cek_kuota   [  52% ] 000/975 VUs  05m16.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  21% ] 000/975 VUs  1m16.7s/6m5s    005.00 iters/s
+
+running (05m18.9s), 0000/1960 VUs, 216678 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m17.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  21% ] 000/975 VUs  1m17.7s/6m5s    005.00 iters/s
+
+running (05m19.9s), 0000/1960 VUs, 216703 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m18.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  22% ] 000/975 VUs  1m18.7s/6m5s    005.00 iters/s
+
+running (05m20.9s), 0000/1960 VUs, 216728 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m19.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  22% ] 000/975 VUs  1m19.7s/6m5s    005.00 iters/s
+
+running (05m21.9s), 0000/1960 VUs, 216753 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m20.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  22% ] 000/975 VUs  1m20.7s/6m5s    005.00 iters/s
+
+running (05m22.9s), 0000/1960 VUs, 216778 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m21.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  22% ] 000/975 VUs  1m21.7s/6m5s    005.00 iters/s
+
+running (05m23.9s), 0000/1960 VUs, 216803 complete and 0 interrupted iterations
+cek_kuota   [  53% ] 000/975 VUs  05m22.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  23% ] 000/975 VUs  1m22.7s/6m5s    005.00 iters/s
+
+running (05m24.9s), 0000/1960 VUs, 216828 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m23.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  23% ] 000/975 VUs  1m23.7s/6m5s    005.00 iters/s
+
+running (05m25.9s), 0000/1960 VUs, 216853 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m24.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  23% ] 000/975 VUs  1m24.7s/6m5s    005.00 iters/s
+
+running (05m26.9s), 0000/1960 VUs, 216878 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m25.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  23% ] 000/975 VUs  1m25.7s/6m5s    005.00 iters/s
+
+running (05m27.9s), 0000/1960 VUs, 216903 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m26.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  24% ] 000/975 VUs  1m26.7s/6m5s    005.00 iters/s
+
+running (05m28.9s), 0000/1960 VUs, 216928 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m27.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  24% ] 000/975 VUs  1m27.7s/6m5s    005.00 iters/s
+
+running (05m29.9s), 0000/1960 VUs, 216953 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m28.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  24% ] 000/975 VUs  1m28.7s/6m5s    005.00 iters/s
+
+running (05m30.9s), 0000/1960 VUs, 216978 complete and 0 interrupted iterations
+cek_kuota   [  54% ] 000/975 VUs  05m29.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  25% ] 000/975 VUs  1m29.7s/6m5s    005.00 iters/s
+
+running (05m31.9s), 0000/1960 VUs, 217003 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m30.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  25% ] 000/975 VUs  1m30.7s/6m5s    005.00 iters/s
+
+running (05m32.9s), 0000/1960 VUs, 217028 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m31.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  25% ] 000/975 VUs  1m31.7s/6m5s    005.00 iters/s
+
+running (05m33.9s), 0000/1960 VUs, 217053 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m32.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  25% ] 000/975 VUs  1m32.7s/6m5s    005.00 iters/s
+
+running (05m34.9s), 0000/1960 VUs, 217078 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m33.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  26% ] 000/975 VUs  1m33.7s/6m5s    005.00 iters/s
+
+running (05m35.9s), 0000/1960 VUs, 217103 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m34.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  26% ] 000/975 VUs  1m34.7s/6m5s    005.00 iters/s
+
+running (05m36.9s), 0000/1960 VUs, 217128 complete and 0 interrupted iterations
+cek_kuota   [  55% ] 000/975 VUs  05m35.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  26% ] 000/975 VUs  1m35.7s/6m5s    005.00 iters/s
+
+running (05m37.9s), 0000/1960 VUs, 217153 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m36.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  26% ] 000/975 VUs  1m36.7s/6m5s    005.00 iters/s
+
+running (05m38.9s), 0000/1960 VUs, 217178 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m37.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  27% ] 000/975 VUs  1m37.7s/6m5s    005.00 iters/s
+
+running (05m39.9s), 0000/1960 VUs, 217203 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m38.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  27% ] 000/975 VUs  1m38.7s/6m5s    005.00 iters/s
+
+running (05m40.9s), 0000/1960 VUs, 217228 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m39.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  27% ] 000/975 VUs  1m39.7s/6m5s    005.00 iters/s
+
+running (05m41.9s), 0000/1960 VUs, 217253 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m40.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  28% ] 000/975 VUs  1m40.7s/6m5s    005.00 iters/s
+
+running (05m42.9s), 0000/1960 VUs, 217278 complete and 0 interrupted iterations
+cek_kuota   [  56% ] 000/975 VUs  05m41.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  28% ] 000/975 VUs  1m41.7s/6m5s    005.00 iters/s
+
+running (05m43.9s), 0000/1960 VUs, 217303 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m42.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  28% ] 000/975 VUs  1m42.7s/6m5s    005.00 iters/s
+
+running (05m44.9s), 0000/1960 VUs, 217328 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m43.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  28% ] 000/975 VUs  1m43.7s/6m5s    005.00 iters/s
+
+running (05m45.9s), 0000/1960 VUs, 217353 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m44.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  29% ] 000/975 VUs  1m44.7s/6m5s    005.00 iters/s
+
+running (05m46.9s), 0000/1960 VUs, 217378 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m45.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  29% ] 000/975 VUs  1m45.7s/6m5s    005.00 iters/s
+
+running (05m47.9s), 0000/1960 VUs, 217403 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m46.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  29% ] 000/975 VUs  1m46.7s/6m5s    005.00 iters/s
+
+running (05m48.9s), 0000/1960 VUs, 217428 complete and 0 interrupted iterations
+cek_kuota   [  57% ] 000/975 VUs  05m47.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  30% ] 000/975 VUs  1m47.7s/6m5s    005.00 iters/s
+
+running (05m49.9s), 0000/1960 VUs, 217453 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m48.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  30% ] 000/975 VUs  1m48.7s/6m5s    005.00 iters/s
+
+running (05m50.9s), 0000/1960 VUs, 217478 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m49.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  30% ] 000/975 VUs  1m49.7s/6m5s    005.00 iters/s
+
+running (05m51.9s), 0000/1960 VUs, 217503 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m50.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  30% ] 000/975 VUs  1m50.7s/6m5s    005.00 iters/s
+
+running (05m52.9s), 0000/1960 VUs, 217528 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m51.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  31% ] 000/975 VUs  1m51.7s/6m5s    005.00 iters/s
+
+running (05m53.9s), 0000/1960 VUs, 217553 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m52.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  31% ] 000/975 VUs  1m52.7s/6m5s    005.00 iters/s
+
+running (05m54.9s), 0000/1960 VUs, 217578 complete and 0 interrupted iterations
+cek_kuota   [  58% ] 000/975 VUs  05m53.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  31% ] 000/975 VUs  1m53.7s/6m5s    005.00 iters/s
+
+running (05m55.9s), 0000/1960 VUs, 217603 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m54.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  31% ] 000/975 VUs  1m54.7s/6m5s    005.00 iters/s
+
+running (05m56.9s), 0000/1960 VUs, 217628 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m55.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  32% ] 000/975 VUs  1m55.7s/6m5s    005.00 iters/s
+
+running (05m57.9s), 0000/1960 VUs, 217653 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m56.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  32% ] 000/975 VUs  1m56.7s/6m5s    005.00 iters/s
+
+running (05m58.9s), 0000/1960 VUs, 217678 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m57.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  32% ] 000/975 VUs  1m57.7s/6m5s    005.00 iters/s
+
+running (05m59.9s), 0000/1960 VUs, 217703 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m58.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  33% ] 000/975 VUs  1m58.7s/6m5s    005.00 iters/s
+
+running (06m00.9s), 0000/1960 VUs, 217728 complete and 0 interrupted iterations
+cek_kuota   [  59% ] 000/975 VUs  05m59.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  33% ] 000/975 VUs  1m59.7s/6m5s    005.00 iters/s
+
+running (06m01.9s), 0000/1960 VUs, 217753 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m00.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  33% ] 000/975 VUs  2m00.7s/6m5s    005.00 iters/s
+
+running (06m02.9s), 0000/1960 VUs, 217778 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m01.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  33% ] 000/975 VUs  2m01.7s/6m5s    005.00 iters/s
+
+running (06m03.9s), 0000/1960 VUs, 217803 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m02.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  34% ] 000/975 VUs  2m02.7s/6m5s    005.00 iters/s
+
+running (06m04.9s), 0000/1960 VUs, 217828 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m03.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  34% ] 000/975 VUs  2m03.7s/6m5s    005.00 iters/s
+
+running (06m05.9s), 0000/1960 VUs, 217853 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m04.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  34% ] 000/975 VUs  2m04.7s/6m5s    005.00 iters/s
+
+running (06m06.9s), 0000/1960 VUs, 217878 complete and 0 interrupted iterations
+cek_kuota   [  60% ] 000/975 VUs  06m05.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  34% ] 000/975 VUs  2m05.7s/6m5s    005.00 iters/s
+
+running (06m07.9s), 0000/1960 VUs, 217903 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m06.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  35% ] 000/975 VUs  2m06.7s/6m5s    005.00 iters/s
+
+running (06m08.9s), 0000/1960 VUs, 217928 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m07.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  35% ] 000/975 VUs  2m07.7s/6m5s    005.00 iters/s
+
+running (06m09.9s), 0000/1960 VUs, 217953 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m08.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  35% ] 000/975 VUs  2m08.7s/6m5s    005.00 iters/s
+
+running (06m10.9s), 0000/1960 VUs, 217978 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m09.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  36% ] 000/975 VUs  2m09.7s/6m5s    005.00 iters/s
+
+running (06m11.9s), 0000/1960 VUs, 218003 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m10.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  36% ] 000/975 VUs  2m10.7s/6m5s    005.00 iters/s
+
+running (06m12.9s), 0000/1960 VUs, 218028 complete and 0 interrupted iterations
+cek_kuota   [  61% ] 000/975 VUs  06m11.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  36% ] 000/975 VUs  2m11.7s/6m5s    005.00 iters/s
+
+running (06m13.9s), 0000/1960 VUs, 218053 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m12.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  36% ] 000/975 VUs  2m12.7s/6m5s    005.00 iters/s
+
+running (06m14.9s), 0000/1960 VUs, 218078 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m13.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  37% ] 000/975 VUs  2m13.7s/6m5s    005.00 iters/s
+
+running (06m15.9s), 0000/1960 VUs, 218103 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m14.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  37% ] 000/975 VUs  2m14.7s/6m5s    005.00 iters/s
+
+running (06m16.9s), 0000/1960 VUs, 218128 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m15.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  37% ] 000/975 VUs  2m15.7s/6m5s    005.00 iters/s
+
+running (06m17.9s), 0000/1960 VUs, 218153 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m16.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  37% ] 000/975 VUs  2m16.7s/6m5s    005.00 iters/s
+
+running (06m18.9s), 0000/1960 VUs, 218178 complete and 0 interrupted iterations
+cek_kuota   [  62% ] 000/975 VUs  06m17.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  38% ] 000/975 VUs  2m17.7s/6m5s    005.00 iters/s
+
+running (06m19.9s), 0000/1960 VUs, 218203 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m18.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  38% ] 000/975 VUs  2m18.7s/6m5s    005.00 iters/s
+
+running (06m20.9s), 0000/1960 VUs, 218228 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m19.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  38% ] 000/975 VUs  2m19.7s/6m5s    005.00 iters/s
+
+running (06m21.9s), 0000/1960 VUs, 218253 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m20.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  39% ] 000/975 VUs  2m20.7s/6m5s    005.00 iters/s
+
+running (06m22.9s), 0000/1960 VUs, 218278 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m21.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  39% ] 000/975 VUs  2m21.7s/6m5s    005.00 iters/s
+
+running (06m23.9s), 0000/1960 VUs, 218303 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m22.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  39% ] 000/975 VUs  2m22.7s/6m5s    005.00 iters/s
+
+running (06m24.9s), 0000/1960 VUs, 218328 complete and 0 interrupted iterations
+cek_kuota   [  63% ] 000/975 VUs  06m23.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  39% ] 000/975 VUs  2m23.7s/6m5s    005.00 iters/s
+
+running (06m25.9s), 0000/1960 VUs, 218353 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m24.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  40% ] 000/975 VUs  2m24.7s/6m5s    005.00 iters/s
+
+running (06m26.9s), 0000/1960 VUs, 218378 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m25.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  40% ] 000/975 VUs  2m25.7s/6m5s    005.00 iters/s
+
+running (06m27.9s), 0000/1960 VUs, 218403 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m26.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  40% ] 000/975 VUs  2m26.7s/6m5s    005.00 iters/s
+
+running (06m28.9s), 0000/1960 VUs, 218428 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m27.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  40% ] 000/975 VUs  2m27.7s/6m5s    005.00 iters/s
+
+running (06m29.9s), 0000/1960 VUs, 218453 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m28.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  41% ] 000/975 VUs  2m28.7s/6m5s    005.00 iters/s
+
+running (06m30.9s), 0000/1960 VUs, 218478 complete and 0 interrupted iterations
+cek_kuota   [  64% ] 000/975 VUs  06m29.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  41% ] 000/975 VUs  2m29.7s/6m5s    005.00 iters/s
+
+running (06m31.9s), 0000/1960 VUs, 218503 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m30.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  41% ] 000/975 VUs  2m30.7s/6m5s    005.00 iters/s
+
+running (06m32.9s), 0000/1960 VUs, 218528 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m31.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  42% ] 000/975 VUs  2m31.7s/6m5s    005.00 iters/s
+
+running (06m33.9s), 0000/1960 VUs, 218553 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m32.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  42% ] 000/975 VUs  2m32.7s/6m5s    005.00 iters/s
+
+running (06m34.9s), 0000/1960 VUs, 218578 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m33.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  42% ] 000/975 VUs  2m33.7s/6m5s    005.00 iters/s
+
+running (06m35.9s), 0000/1960 VUs, 218603 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m34.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  42% ] 000/975 VUs  2m34.7s/6m5s    005.00 iters/s
+
+running (06m36.9s), 0000/1960 VUs, 218628 complete and 0 interrupted iterations
+cek_kuota   [  65% ] 000/975 VUs  06m35.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  43% ] 000/975 VUs  2m35.7s/6m5s    005.00 iters/s
+
+running (06m37.9s), 0000/1960 VUs, 218653 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m36.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  43% ] 000/975 VUs  2m36.7s/6m5s    005.00 iters/s
+
+running (06m38.9s), 0000/1960 VUs, 218678 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m37.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  43% ] 000/975 VUs  2m37.7s/6m5s    005.00 iters/s
+
+running (06m39.9s), 0000/1960 VUs, 218703 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m38.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  43% ] 000/975 VUs  2m38.7s/6m5s    005.00 iters/s
+
+running (06m40.9s), 0000/1960 VUs, 218728 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m39.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  44% ] 000/975 VUs  2m39.7s/6m5s    005.00 iters/s
+
+running (06m41.9s), 0000/1960 VUs, 218753 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m40.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  44% ] 000/975 VUs  2m40.7s/6m5s    005.00 iters/s
+
+running (06m42.9s), 0000/1960 VUs, 218778 complete and 0 interrupted iterations
+cek_kuota   [  66% ] 000/975 VUs  06m41.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  44% ] 000/975 VUs  2m41.7s/6m5s    005.00 iters/s
+
+running (06m43.9s), 0000/1960 VUs, 218803 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m42.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  45% ] 000/975 VUs  2m42.7s/6m5s    005.00 iters/s
+
+running (06m44.9s), 0000/1960 VUs, 218828 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m43.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  45% ] 000/975 VUs  2m43.7s/6m5s    005.00 iters/s
+
+running (06m45.9s), 0000/1960 VUs, 218853 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m44.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  45% ] 000/975 VUs  2m44.7s/6m5s    005.00 iters/s
+
+running (06m46.9s), 0000/1960 VUs, 218878 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m45.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  45% ] 000/975 VUs  2m45.7s/6m5s    005.00 iters/s
+
+running (06m47.9s), 0000/1960 VUs, 218903 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m46.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  46% ] 000/975 VUs  2m46.7s/6m5s    005.00 iters/s
+
+running (06m48.9s), 0000/1960 VUs, 218928 complete and 0 interrupted iterations
+cek_kuota   [  67% ] 000/975 VUs  06m47.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  46% ] 000/975 VUs  2m47.7s/6m5s    005.00 iters/s
+
+running (06m49.9s), 0000/1960 VUs, 218953 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m48.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  46% ] 000/975 VUs  2m48.7s/6m5s    005.00 iters/s
+
+running (06m50.9s), 0000/1960 VUs, 218978 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m49.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  46% ] 000/975 VUs  2m49.7s/6m5s    005.00 iters/s
+
+running (06m51.9s), 0000/1960 VUs, 219003 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m50.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  47% ] 000/975 VUs  2m50.7s/6m5s    005.00 iters/s
+
+running (06m52.9s), 0000/1960 VUs, 219028 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m51.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  47% ] 000/975 VUs  2m51.7s/6m5s    005.00 iters/s
+
+running (06m53.9s), 0000/1960 VUs, 219053 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m52.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  47% ] 000/975 VUs  2m52.7s/6m5s    005.00 iters/s
+
+running (06m54.9s), 0000/1960 VUs, 219078 complete and 0 interrupted iterations
+cek_kuota   [  68% ] 000/975 VUs  06m53.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  48% ] 000/975 VUs  2m53.7s/6m5s    005.00 iters/s
+
+running (06m55.9s), 0000/1960 VUs, 219103 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m54.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  48% ] 000/975 VUs  2m54.7s/6m5s    005.00 iters/s
+
+running (06m56.9s), 0000/1960 VUs, 219128 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m55.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  48% ] 000/975 VUs  2m55.7s/6m5s    005.00 iters/s
+
+running (06m57.9s), 0000/1960 VUs, 219153 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m56.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  48% ] 000/975 VUs  2m56.7s/6m5s    005.00 iters/s
+
+running (06m58.9s), 0000/1960 VUs, 219178 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m57.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  49% ] 000/975 VUs  2m57.7s/6m5s    005.00 iters/s
+
+running (06m59.9s), 0000/1960 VUs, 219203 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m58.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  49% ] 000/975 VUs  2m58.7s/6m5s    005.00 iters/s
+
+running (07m00.9s), 0000/1960 VUs, 219228 complete and 0 interrupted iterations
+cek_kuota   [  69% ] 000/975 VUs  06m59.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  49% ] 000/975 VUs  2m59.7s/6m5s    005.00 iters/s
+
+running (07m01.9s), 0000/1960 VUs, 219253 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m00.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  50% ] 000/975 VUs  3m00.7s/6m5s    005.00 iters/s
+
+running (07m02.9s), 0000/1960 VUs, 219278 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m01.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  50% ] 000/975 VUs  3m01.7s/6m5s    005.00 iters/s
+
+running (07m03.9s), 0000/1960 VUs, 219303 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m02.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  50% ] 000/975 VUs  3m02.7s/6m5s    005.00 iters/s
+
+running (07m04.9s), 0000/1960 VUs, 219328 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m03.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  50% ] 000/975 VUs  3m03.7s/6m5s    005.00 iters/s
+
+running (07m05.9s), 0000/1960 VUs, 219353 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m04.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  51% ] 000/975 VUs  3m04.7s/6m5s    005.00 iters/s
+
+running (07m06.9s), 0000/1960 VUs, 219378 complete and 0 interrupted iterations
+cek_kuota   [  70% ] 000/975 VUs  07m05.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  51% ] 000/975 VUs  3m05.7s/6m5s    005.00 iters/s
+
+running (07m07.9s), 0000/1960 VUs, 219403 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m06.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  51% ] 000/975 VUs  3m06.7s/6m5s    005.00 iters/s
+
+running (07m08.9s), 0000/1960 VUs, 219428 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m07.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  51% ] 000/975 VUs  3m07.7s/6m5s    005.00 iters/s
+
+running (07m09.9s), 0000/1960 VUs, 219453 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m08.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  52% ] 000/975 VUs  3m08.7s/6m5s    005.00 iters/s
+
+running (07m10.9s), 0000/1960 VUs, 219478 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m09.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  52% ] 000/975 VUs  3m09.7s/6m5s    005.00 iters/s
+
+running (07m11.9s), 0000/1960 VUs, 219503 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m10.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  52% ] 000/975 VUs  3m10.7s/6m5s    005.00 iters/s
+
+running (07m12.9s), 0000/1960 VUs, 219528 complete and 0 interrupted iterations
+cek_kuota   [  71% ] 000/975 VUs  07m11.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  53% ] 000/975 VUs  3m11.7s/6m5s    005.00 iters/s
+
+running (07m13.9s), 0000/1960 VUs, 219553 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m12.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  53% ] 000/975 VUs  3m12.7s/6m5s    005.00 iters/s
+
+running (07m14.9s), 0000/1960 VUs, 219578 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m13.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  53% ] 000/975 VUs  3m13.7s/6m5s    005.00 iters/s
+
+running (07m15.9s), 0000/1960 VUs, 219603 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m14.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  53% ] 000/975 VUs  3m14.7s/6m5s    005.00 iters/s
+
+running (07m16.9s), 0000/1960 VUs, 219628 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m15.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  54% ] 000/975 VUs  3m15.7s/6m5s    005.00 iters/s
+
+running (07m17.9s), 0000/1960 VUs, 219653 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m16.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  54% ] 000/975 VUs  3m16.7s/6m5s    005.00 iters/s
+
+running (07m18.9s), 0000/1960 VUs, 219678 complete and 0 interrupted iterations
+cek_kuota   [  72% ] 000/975 VUs  07m17.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  54% ] 000/975 VUs  3m17.7s/6m5s    005.00 iters/s
+
+running (07m19.9s), 0000/1960 VUs, 219703 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m18.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  54% ] 000/975 VUs  3m18.7s/6m5s    005.00 iters/s
+
+running (07m20.9s), 0000/1960 VUs, 219728 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m19.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  55% ] 000/975 VUs  3m19.7s/6m5s    005.00 iters/s
+
+running (07m21.9s), 0000/1960 VUs, 219753 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m20.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  55% ] 000/975 VUs  3m20.7s/6m5s    005.00 iters/s
+
+running (07m22.9s), 0000/1960 VUs, 219778 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m21.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  55% ] 000/975 VUs  3m21.7s/6m5s    005.00 iters/s
+
+running (07m23.9s), 0000/1960 VUs, 219803 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m22.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  56% ] 000/975 VUs  3m22.7s/6m5s    005.00 iters/s
+
+running (07m24.9s), 0000/1960 VUs, 219828 complete and 0 interrupted iterations
+cek_kuota   [  73% ] 000/975 VUs  07m23.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  56% ] 000/975 VUs  3m23.7s/6m5s    005.00 iters/s
+
+running (07m25.9s), 0000/1960 VUs, 219853 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m24.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  56% ] 000/975 VUs  3m24.7s/6m5s    005.00 iters/s
+
+running (07m26.9s), 0000/1960 VUs, 219878 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m25.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  56% ] 000/975 VUs  3m25.7s/6m5s    005.00 iters/s
+
+running (07m27.9s), 0000/1960 VUs, 219903 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m26.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  57% ] 000/975 VUs  3m26.7s/6m5s    005.00 iters/s
+
+running (07m28.9s), 0000/1960 VUs, 219928 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m27.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  57% ] 000/975 VUs  3m27.7s/6m5s    005.00 iters/s
+
+running (07m29.9s), 0000/1960 VUs, 219953 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m28.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  57% ] 000/975 VUs  3m28.7s/6m5s    005.00 iters/s
+
+running (07m30.9s), 0000/1960 VUs, 219978 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m29.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  57% ] 000/975 VUs  3m29.7s/6m5s    005.00 iters/s
+
+running (07m31.9s), 0000/1960 VUs, 220003 complete and 0 interrupted iterations
+cek_kuota   [  74% ] 000/975 VUs  07m30.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  58% ] 000/975 VUs  3m30.7s/6m5s    005.00 iters/s
+
+running (07m32.9s), 0000/1960 VUs, 220028 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m31.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  58% ] 000/975 VUs  3m31.7s/6m5s    005.00 iters/s
+
+running (07m33.9s), 0000/1960 VUs, 220053 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m32.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  58% ] 000/975 VUs  3m32.7s/6m5s    005.00 iters/s
+
+running (07m34.9s), 0000/1960 VUs, 220078 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m33.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  59% ] 000/975 VUs  3m33.7s/6m5s    005.00 iters/s
+
+running (07m35.9s), 0000/1960 VUs, 220103 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m34.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  59% ] 000/975 VUs  3m34.7s/6m5s    005.00 iters/s
+
+running (07m36.9s), 0000/1960 VUs, 220128 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m35.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  59% ] 000/975 VUs  3m35.7s/6m5s    005.00 iters/s
+
+running (07m37.9s), 0000/1960 VUs, 220153 complete and 0 interrupted iterations
+cek_kuota   [  75% ] 000/975 VUs  07m36.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  59% ] 000/975 VUs  3m36.7s/6m5s    005.00 iters/s
+
+running (07m38.9s), 0000/1960 VUs, 220178 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m37.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  60% ] 000/975 VUs  3m37.7s/6m5s    005.00 iters/s
+
+running (07m39.9s), 0000/1960 VUs, 220203 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m38.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  60% ] 000/975 VUs  3m38.7s/6m5s    005.00 iters/s
+
+running (07m40.9s), 0000/1960 VUs, 220228 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m39.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  60% ] 000/975 VUs  3m39.7s/6m5s    005.00 iters/s
+
+running (07m41.9s), 0000/1960 VUs, 220253 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m40.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  60% ] 000/975 VUs  3m40.7s/6m5s    005.00 iters/s
+
+running (07m42.9s), 0000/1960 VUs, 220278 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m41.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  61% ] 000/975 VUs  3m41.7s/6m5s    005.00 iters/s
+
+running (07m43.9s), 0000/1960 VUs, 220303 complete and 0 interrupted iterations
+cek_kuota   [  76% ] 000/975 VUs  07m42.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  61% ] 000/975 VUs  3m42.7s/6m5s    005.00 iters/s
+
+running (07m44.9s), 0000/1960 VUs, 220328 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m43.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  61% ] 000/975 VUs  3m43.7s/6m5s    005.00 iters/s
+
+running (07m45.9s), 0000/1960 VUs, 220353 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m44.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  62% ] 000/975 VUs  3m44.7s/6m5s    005.00 iters/s
+
+running (07m46.9s), 0000/1960 VUs, 220378 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m45.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  62% ] 000/975 VUs  3m45.7s/6m5s    005.00 iters/s
+
+running (07m47.9s), 0001/1960 VUs, 220403 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m46.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  62% ] 001/975 VUs  3m46.7s/6m5s    005.00 iters/s
+
+running (07m48.9s), 0000/1960 VUs, 220428 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m47.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  62% ] 000/975 VUs  3m47.7s/6m5s    005.00 iters/s
+
+running (07m49.9s), 0000/1960 VUs, 220453 complete and 0 interrupted iterations
+cek_kuota   [  77% ] 000/975 VUs  07m48.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  63% ] 000/975 VUs  3m48.7s/6m5s    005.00 iters/s
+
+running (07m50.9s), 0000/1960 VUs, 220478 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m49.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  63% ] 000/975 VUs  3m49.7s/6m5s    005.00 iters/s
+
+running (07m51.9s), 0000/1960 VUs, 220503 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m50.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  63% ] 000/975 VUs  3m50.7s/6m5s    005.00 iters/s
+
+running (07m52.9s), 0000/1960 VUs, 220528 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m51.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  63% ] 000/975 VUs  3m51.7s/6m5s    005.00 iters/s
+
+running (07m53.9s), 0000/1960 VUs, 220553 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m52.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  64% ] 000/975 VUs  3m52.7s/6m5s    005.00 iters/s
+
+running (07m54.9s), 0000/1960 VUs, 220578 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m53.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  64% ] 000/975 VUs  3m53.7s/6m5s    005.00 iters/s
+
+running (07m55.9s), 0000/1960 VUs, 220603 complete and 0 interrupted iterations
+cek_kuota   [  78% ] 000/975 VUs  07m54.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  64% ] 000/975 VUs  3m54.7s/6m5s    005.00 iters/s
+
+running (07m56.9s), 0000/1960 VUs, 220628 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  07m55.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  65% ] 000/975 VUs  3m55.7s/6m5s    005.00 iters/s
+
+running (07m57.9s), 0000/1960 VUs, 220653 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  07m56.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  65% ] 000/975 VUs  3m56.7s/6m5s    005.00 iters/s
+
+running (07m58.9s), 0000/1960 VUs, 220678 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  07m57.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  65% ] 000/975 VUs  3m57.7s/6m5s    005.00 iters/s
+
+running (07m59.9s), 0000/1960 VUs, 220703 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  07m58.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  65% ] 000/975 VUs  3m58.7s/6m5s    005.00 iters/s
+
+running (08m00.9s), 0000/1960 VUs, 220728 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  07m59.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  66% ] 000/975 VUs  3m59.7s/6m5s    005.00 iters/s
+
+running (08m01.9s), 0000/1960 VUs, 220753 complete and 0 interrupted iterations
+cek_kuota   [  79% ] 000/975 VUs  08m00.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  66% ] 000/975 VUs  4m00.7s/6m5s    005.00 iters/s
+
+running (08m02.9s), 0000/1960 VUs, 220778 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m01.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  66% ] 000/975 VUs  4m01.7s/6m5s    005.00 iters/s
+
+running (08m03.9s), 0000/1960 VUs, 220803 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m02.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  66% ] 000/975 VUs  4m02.7s/6m5s    005.00 iters/s
+
+running (08m04.9s), 0000/1960 VUs, 220828 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m03.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  67% ] 000/975 VUs  4m03.7s/6m5s    005.00 iters/s
+
+running (08m05.9s), 0000/1960 VUs, 220853 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m04.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  67% ] 000/975 VUs  4m04.7s/6m5s    005.00 iters/s
+
+running (08m06.9s), 0000/1960 VUs, 220878 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m05.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  67% ] 000/975 VUs  4m05.7s/6m5s    005.00 iters/s
+
+running (08m07.9s), 0000/1960 VUs, 220903 complete and 0 interrupted iterations
+cek_kuota   [  80% ] 000/975 VUs  08m06.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  68% ] 000/975 VUs  4m06.7s/6m5s    005.00 iters/s
+
+running (08m08.9s), 0000/1960 VUs, 220928 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m07.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  68% ] 000/975 VUs  4m07.7s/6m5s    005.00 iters/s
+
+running (08m09.9s), 0000/1960 VUs, 220953 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m08.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  68% ] 000/975 VUs  4m08.7s/6m5s    005.00 iters/s
+
+running (08m10.9s), 0000/1960 VUs, 220978 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m09.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  68% ] 000/975 VUs  4m09.7s/6m5s    005.00 iters/s
+
+running (08m11.9s), 0000/1960 VUs, 221003 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m10.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  69% ] 000/975 VUs  4m10.7s/6m5s    005.00 iters/s
+
+running (08m12.9s), 0000/1960 VUs, 221028 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m11.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  69% ] 000/975 VUs  4m11.7s/6m5s    005.00 iters/s
+
+running (08m13.9s), 0000/1960 VUs, 221053 complete and 0 interrupted iterations
+cek_kuota   [  81% ] 000/975 VUs  08m12.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  69% ] 000/975 VUs  4m12.7s/6m5s    005.00 iters/s
+
+running (08m14.9s), 0000/1960 VUs, 221078 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m13.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  70% ] 000/975 VUs  4m13.7s/6m5s    005.00 iters/s
+
+running (08m15.9s), 0000/1960 VUs, 221103 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m14.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  70% ] 000/975 VUs  4m14.7s/6m5s    005.00 iters/s
+
+running (08m16.9s), 0000/1960 VUs, 221128 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m15.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  70% ] 000/975 VUs  4m15.7s/6m5s    005.00 iters/s
+
+running (08m17.9s), 0000/1960 VUs, 221153 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m16.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  70% ] 000/975 VUs  4m16.7s/6m5s    005.00 iters/s
+
+running (08m18.9s), 0000/1960 VUs, 221178 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m17.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  71% ] 000/975 VUs  4m17.7s/6m5s    005.00 iters/s
+
+running (08m19.9s), 0000/1960 VUs, 221203 complete and 0 interrupted iterations
+cek_kuota   [  82% ] 000/975 VUs  08m18.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  71% ] 000/975 VUs  4m18.7s/6m5s    005.00 iters/s
+
+running (08m20.9s), 0000/1960 VUs, 221228 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m19.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  71% ] 000/975 VUs  4m19.7s/6m5s    005.00 iters/s
+
+running (08m21.9s), 0000/1960 VUs, 221253 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m20.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  71% ] 000/975 VUs  4m20.7s/6m5s    005.00 iters/s
+
+running (08m22.9s), 0000/1960 VUs, 221278 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m21.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  72% ] 000/975 VUs  4m21.7s/6m5s    005.00 iters/s
+
+running (08m23.9s), 0000/1960 VUs, 221303 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m22.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  72% ] 000/975 VUs  4m22.7s/6m5s    005.00 iters/s
+
+running (08m24.9s), 0000/1960 VUs, 221328 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m23.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  72% ] 000/975 VUs  4m23.7s/6m5s    005.00 iters/s
+
+running (08m25.9s), 0000/1960 VUs, 221353 complete and 0 interrupted iterations
+cek_kuota   [  83% ] 000/975 VUs  08m24.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  73% ] 000/975 VUs  4m24.7s/6m5s    005.00 iters/s
+
+running (08m26.9s), 0000/1960 VUs, 221378 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m25.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  73% ] 000/975 VUs  4m25.7s/6m5s    005.00 iters/s
+
+running (08m27.9s), 0000/1960 VUs, 221403 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m26.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  73% ] 000/975 VUs  4m26.7s/6m5s    005.00 iters/s
+
+running (08m28.9s), 0000/1960 VUs, 221428 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m27.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  73% ] 000/975 VUs  4m27.7s/6m5s    005.00 iters/s
+
+running (08m29.9s), 0000/1960 VUs, 221453 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m28.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  74% ] 000/975 VUs  4m28.7s/6m5s    005.00 iters/s
+
+running (08m30.9s), 0000/1960 VUs, 221478 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m29.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  74% ] 000/975 VUs  4m29.7s/6m5s    005.00 iters/s
+
+running (08m31.9s), 0000/1960 VUs, 221503 complete and 0 interrupted iterations
+cek_kuota   [  84% ] 000/975 VUs  08m30.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  74% ] 000/975 VUs  4m30.7s/6m5s    005.00 iters/s
+
+running (08m32.9s), 0000/1960 VUs, 221528 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m31.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  74% ] 000/975 VUs  4m31.7s/6m5s    005.00 iters/s
+
+running (08m33.9s), 0000/1960 VUs, 221553 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m32.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  75% ] 000/975 VUs  4m32.7s/6m5s    005.00 iters/s
+
+running (08m34.9s), 0000/1960 VUs, 221578 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m33.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  75% ] 000/975 VUs  4m33.7s/6m5s    005.00 iters/s
+
+running (08m35.9s), 0000/1960 VUs, 221603 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m34.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  75% ] 000/975 VUs  4m34.7s/6m5s    005.00 iters/s
+
+running (08m36.9s), 0000/1960 VUs, 221628 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m35.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  76% ] 000/975 VUs  4m35.7s/6m5s    005.00 iters/s
+
+running (08m37.9s), 0000/1960 VUs, 221653 complete and 0 interrupted iterations
+cek_kuota   [  85% ] 000/975 VUs  08m36.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  76% ] 000/975 VUs  4m36.7s/6m5s    005.00 iters/s
+
+running (08m38.9s), 0000/1960 VUs, 221678 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m37.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  76% ] 000/975 VUs  4m37.7s/6m5s    005.00 iters/s
+
+running (08m39.9s), 0000/1960 VUs, 221703 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m38.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  76% ] 000/975 VUs  4m38.7s/6m5s    005.00 iters/s
+
+running (08m40.9s), 0000/1960 VUs, 221728 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m39.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  77% ] 000/975 VUs  4m39.7s/6m5s    005.00 iters/s
+
+running (08m41.9s), 0000/1960 VUs, 221753 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m40.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  77% ] 000/975 VUs  4m40.7s/6m5s    005.00 iters/s
+
+running (08m42.9s), 0000/1960 VUs, 221778 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m41.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  77% ] 000/975 VUs  4m41.7s/6m5s    005.00 iters/s
+
+running (08m43.9s), 0000/1960 VUs, 221803 complete and 0 interrupted iterations
+cek_kuota   [  86% ] 000/975 VUs  08m42.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  77% ] 000/975 VUs  4m42.7s/6m5s    005.00 iters/s
+
+running (08m44.9s), 0000/1960 VUs, 221828 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m43.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  78% ] 000/975 VUs  4m43.7s/6m5s    005.00 iters/s
+
+running (08m45.9s), 0000/1960 VUs, 221853 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m44.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  78% ] 000/975 VUs  4m44.7s/6m5s    005.00 iters/s
+
+running (08m46.9s), 0000/1960 VUs, 221878 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m45.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  78% ] 000/975 VUs  4m45.7s/6m5s    005.00 iters/s
+
+running (08m47.9s), 0000/1960 VUs, 221903 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m46.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  79% ] 000/975 VUs  4m46.7s/6m5s    005.00 iters/s
+
+running (08m48.9s), 0000/1960 VUs, 221928 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m47.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  79% ] 000/975 VUs  4m47.7s/6m5s    005.00 iters/s
+
+running (08m49.9s), 0000/1960 VUs, 221953 complete and 0 interrupted iterations
+cek_kuota   [  87% ] 000/975 VUs  08m48.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  79% ] 000/975 VUs  4m48.7s/6m5s    005.00 iters/s
+
+running (08m50.9s), 0000/1960 VUs, 221978 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m49.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  79% ] 000/975 VUs  4m49.7s/6m5s    005.00 iters/s
+
+running (08m51.9s), 0000/1960 VUs, 222003 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m50.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  80% ] 000/975 VUs  4m50.7s/6m5s    005.00 iters/s
+
+running (08m52.9s), 0000/1960 VUs, 222028 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m51.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  80% ] 000/975 VUs  4m51.7s/6m5s    005.00 iters/s
+
+running (08m53.9s), 0000/1960 VUs, 222053 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m52.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  80% ] 000/975 VUs  4m52.7s/6m5s    005.00 iters/s
+
+running (08m54.9s), 0000/1960 VUs, 222078 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m53.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  80% ] 000/975 VUs  4m53.7s/6m5s    005.00 iters/s
+
+running (08m55.9s), 0000/1960 VUs, 222103 complete and 0 interrupted iterations
+cek_kuota   [  88% ] 000/975 VUs  08m54.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  81% ] 000/975 VUs  4m54.7s/6m5s    005.00 iters/s
+
+running (08m56.9s), 0000/1960 VUs, 222128 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  08m55.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  81% ] 000/975 VUs  4m55.7s/6m5s    005.00 iters/s
+
+running (08m57.9s), 0000/1960 VUs, 222153 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  08m56.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  81% ] 000/975 VUs  4m56.7s/6m5s    005.00 iters/s
+
+running (08m58.9s), 0000/1960 VUs, 222178 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  08m57.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  82% ] 000/975 VUs  4m57.7s/6m5s    005.00 iters/s
+
+running (08m59.9s), 0000/1960 VUs, 222203 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  08m58.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  82% ] 000/975 VUs  4m58.7s/6m5s    005.00 iters/s
+
+running (09m00.9s), 0000/1960 VUs, 222228 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  08m59.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  82% ] 000/975 VUs  4m59.7s/6m5s    005.00 iters/s
+
+running (09m01.9s), 0000/1960 VUs, 222253 complete and 0 interrupted iterations
+cek_kuota   [  89% ] 000/975 VUs  09m00.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  82% ] 000/975 VUs  5m00.7s/6m5s    005.00 iters/s
+
+running (09m02.9s), 0000/1960 VUs, 222278 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m01.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  83% ] 000/975 VUs  5m01.7s/6m5s    005.00 iters/s
+
+running (09m03.9s), 0000/1960 VUs, 222303 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m02.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  83% ] 000/975 VUs  5m02.7s/6m5s    005.00 iters/s
+
+running (09m04.9s), 0000/1960 VUs, 222328 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m03.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  83% ] 000/975 VUs  5m03.7s/6m5s    005.00 iters/s
+
+running (09m05.9s), 0000/1960 VUs, 222353 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m04.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  83% ] 000/975 VUs  5m04.7s/6m5s    005.00 iters/s
+
+running (09m06.9s), 0000/1960 VUs, 222378 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m05.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  84% ] 000/975 VUs  5m05.7s/6m5s    005.00 iters/s
+
+running (09m07.9s), 0000/1960 VUs, 222403 complete and 0 interrupted iterations
+cek_kuota   [  90% ] 000/975 VUs  09m06.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  84% ] 000/975 VUs  5m06.7s/6m5s    005.00 iters/s
+
+running (09m08.9s), 0000/1960 VUs, 222428 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m07.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  84% ] 000/975 VUs  5m07.7s/6m5s    005.00 iters/s
+
+running (09m09.9s), 0000/1960 VUs, 222453 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m08.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  85% ] 000/975 VUs  5m08.7s/6m5s    005.00 iters/s
+
+running (09m10.9s), 0000/1960 VUs, 222478 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m09.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  85% ] 000/975 VUs  5m09.7s/6m5s    005.00 iters/s
+
+running (09m11.9s), 0000/1960 VUs, 222503 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m10.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  85% ] 000/975 VUs  5m10.7s/6m5s    005.00 iters/s
+
+running (09m12.9s), 0000/1960 VUs, 222528 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m11.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  85% ] 000/975 VUs  5m11.7s/6m5s    005.00 iters/s
+
+running (09m13.9s), 0000/1960 VUs, 222553 complete and 0 interrupted iterations
+cek_kuota   [  91% ] 000/975 VUs  09m12.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  86% ] 000/975 VUs  5m12.7s/6m5s    005.00 iters/s
+
+running (09m14.9s), 0000/1960 VUs, 222578 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m13.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  86% ] 000/975 VUs  5m13.7s/6m5s    005.00 iters/s
+
+running (09m15.9s), 0000/1960 VUs, 222603 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m14.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  86% ] 000/975 VUs  5m14.7s/6m5s    005.00 iters/s
+
+running (09m16.9s), 0000/1960 VUs, 222628 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m15.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  86% ] 000/975 VUs  5m15.7s/6m5s    005.00 iters/s
+
+running (09m17.9s), 0000/1960 VUs, 222653 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m16.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  87% ] 000/975 VUs  5m16.7s/6m5s    005.00 iters/s
+
+running (09m18.9s), 0000/1960 VUs, 222678 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m17.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  87% ] 000/975 VUs  5m17.7s/6m5s    005.00 iters/s
+
+running (09m19.9s), 0000/1960 VUs, 222703 complete and 0 interrupted iterations
+cek_kuota   [  92% ] 000/975 VUs  09m18.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  87% ] 000/975 VUs  5m18.7s/6m5s    005.00 iters/s
+
+running (09m20.9s), 0000/1960 VUs, 222728 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m19.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  88% ] 000/975 VUs  5m19.7s/6m5s    005.00 iters/s
+
+running (09m21.9s), 0000/1960 VUs, 222753 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m20.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  88% ] 000/975 VUs  5m20.7s/6m5s    005.00 iters/s
+
+running (09m22.9s), 0000/1960 VUs, 222778 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m21.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  88% ] 000/975 VUs  5m21.7s/6m5s    005.00 iters/s
+
+running (09m23.9s), 0000/1960 VUs, 222803 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m22.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  88% ] 000/975 VUs  5m22.7s/6m5s    005.00 iters/s
+
+running (09m24.9s), 0000/1960 VUs, 222828 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m23.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  89% ] 000/975 VUs  5m23.7s/6m5s    005.00 iters/s
+
+running (09m25.9s), 0000/1960 VUs, 222853 complete and 0 interrupted iterations
+cek_kuota   [  93% ] 000/975 VUs  09m24.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  89% ] 000/975 VUs  5m24.7s/6m5s    005.00 iters/s
+
+running (09m26.9s), 0000/1960 VUs, 222878 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m25.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  89% ] 000/975 VUs  5m25.7s/6m5s    005.00 iters/s
+
+running (09m27.9s), 0000/1960 VUs, 222903 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m26.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  90% ] 000/975 VUs  5m26.7s/6m5s    005.00 iters/s
+
+running (09m28.9s), 0000/1960 VUs, 222928 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m27.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  90% ] 000/975 VUs  5m27.7s/6m5s    005.00 iters/s
+
+running (09m29.9s), 0000/1960 VUs, 222953 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m28.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  90% ] 000/975 VUs  5m28.7s/6m5s    005.00 iters/s
+
+running (09m30.9s), 0000/1960 VUs, 222978 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m29.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  90% ] 000/975 VUs  5m29.7s/6m5s    005.00 iters/s
+
+running (09m31.9s), 0000/1960 VUs, 223003 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m30.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  91% ] 000/975 VUs  5m30.7s/6m5s    005.00 iters/s
+
+running (09m32.9s), 0000/1960 VUs, 223028 complete and 0 interrupted iterations
+cek_kuota   [  94% ] 000/975 VUs  09m31.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  91% ] 000/975 VUs  5m31.7s/6m5s    005.00 iters/s
+
+running (09m33.9s), 0000/1960 VUs, 223053 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m32.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  91% ] 000/975 VUs  5m32.7s/6m5s    005.00 iters/s
+
+running (09m34.9s), 0000/1960 VUs, 223078 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m33.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  91% ] 000/975 VUs  5m33.7s/6m5s    005.00 iters/s
+
+running (09m35.9s), 0000/1960 VUs, 223103 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m34.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  92% ] 000/975 VUs  5m34.7s/6m5s    005.00 iters/s
+
+running (09m36.9s), 0000/1960 VUs, 223128 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m35.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  92% ] 000/975 VUs  5m35.7s/6m5s    005.00 iters/s
+
+running (09m37.9s), 0000/1960 VUs, 223153 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m36.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  92% ] 000/975 VUs  5m36.7s/6m5s    005.00 iters/s
+
+running (09m38.9s), 0000/1960 VUs, 223178 complete and 0 interrupted iterations
+cek_kuota   [  95% ] 000/975 VUs  09m37.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  93% ] 000/975 VUs  5m37.7s/6m5s    005.00 iters/s
+
+running (09m39.9s), 0000/1960 VUs, 223203 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m38.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  93% ] 000/975 VUs  5m38.7s/6m5s    005.00 iters/s
+
+running (09m40.9s), 0000/1960 VUs, 223228 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m39.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  93% ] 000/975 VUs  5m39.7s/6m5s    005.00 iters/s
+
+running (09m41.9s), 0000/1960 VUs, 223253 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m40.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  93% ] 000/975 VUs  5m40.7s/6m5s    005.00 iters/s
+
+running (09m42.9s), 0000/1960 VUs, 223278 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m41.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  94% ] 000/975 VUs  5m41.7s/6m5s    005.00 iters/s
+
+running (09m43.9s), 0000/1960 VUs, 223303 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m42.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  94% ] 000/975 VUs  5m42.7s/6m5s    005.00 iters/s
+
+running (09m44.9s), 0000/1960 VUs, 223328 complete and 0 interrupted iterations
+cek_kuota   [  96% ] 000/975 VUs  09m43.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  94% ] 000/975 VUs  5m43.7s/6m5s    005.00 iters/s
+
+running (09m45.9s), 0000/1960 VUs, 223353 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m44.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  94% ] 000/975 VUs  5m44.7s/6m5s    005.00 iters/s
+
+running (09m46.9s), 0000/1960 VUs, 223378 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m45.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  95% ] 000/975 VUs  5m45.7s/6m5s    005.00 iters/s
+
+running (09m47.9s), 0000/1960 VUs, 223403 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m46.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  95% ] 000/975 VUs  5m46.7s/6m5s    005.00 iters/s
+
+running (09m48.9s), 0000/1960 VUs, 223428 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m47.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  95% ] 000/975 VUs  5m47.7s/6m5s    005.00 iters/s
+
+running (09m49.9s), 0000/1960 VUs, 223453 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m48.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  96% ] 000/975 VUs  5m48.7s/6m5s    005.00 iters/s
+
+running (09m50.9s), 0000/1960 VUs, 223478 complete and 0 interrupted iterations
+cek_kuota   [  97% ] 000/975 VUs  09m49.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  96% ] 000/975 VUs  5m49.7s/6m5s    005.00 iters/s
+
+running (09m51.9s), 0000/1960 VUs, 223503 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m50.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  96% ] 000/975 VUs  5m50.7s/6m5s    005.00 iters/s
+
+running (09m52.9s), 0000/1960 VUs, 223528 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m51.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  96% ] 000/975 VUs  5m51.7s/6m5s    005.00 iters/s
+
+running (09m53.9s), 0000/1960 VUs, 223553 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m52.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  97% ] 000/975 VUs  5m52.7s/6m5s    005.00 iters/s
+
+running (09m54.9s), 0000/1960 VUs, 223578 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m53.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  97% ] 000/975 VUs  5m53.7s/6m5s    005.00 iters/s
+
+running (09m55.9s), 0000/1960 VUs, 223603 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m54.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  97% ] 000/975 VUs  5m54.7s/6m5s    005.00 iters/s
+
+running (09m56.9s), 0000/1960 VUs, 223628 complete and 0 interrupted iterations
+cek_kuota   [  98% ] 000/975 VUs  09m55.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  97% ] 000/975 VUs  5m55.7s/6m5s    005.00 iters/s
+
+running (09m57.9s), 0000/1960 VUs, 223653 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  09m56.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  98% ] 000/975 VUs  5m56.7s/6m5s    005.00 iters/s
+
+running (09m58.9s), 0000/1960 VUs, 223678 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  09m57.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  98% ] 000/975 VUs  5m57.7s/6m5s    005.00 iters/s
+
+running (09m59.9s), 0000/1960 VUs, 223703 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  09m58.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  98% ] 000/975 VUs  5m58.7s/6m5s    005.00 iters/s
+
+running (10m00.9s), 0000/1960 VUs, 223728 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  09m59.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  99% ] 000/975 VUs  5m59.7s/6m5s    005.00 iters/s
+
+running (10m01.9s), 0000/1960 VUs, 223753 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  10m00.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  99% ] 000/975 VUs  6m00.7s/6m5s    005.00 iters/s
+
+running (10m02.9s), 0000/1960 VUs, 223778 complete and 0 interrupted iterations
+cek_kuota   [  99% ] 000/975 VUs  10m01.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  99% ] 000/975 VUs  6m01.7s/6m5s    005.00 iters/s
+
+running (10m03.9s), 0000/1960 VUs, 223803 complete and 0 interrupted iterations
+cek_kuota   [ 100% ] 000/975 VUs  10m02.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [  99% ] 000/975 VUs  6m02.7s/6m5s    005.00 iters/s
+
+running (10m04.9s), 0000/1960 VUs, 223828 complete and 0 interrupted iterations
+cek_kuota   [ 100% ] 000/975 VUs  10m03.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [ 100% ] 000/975 VUs  6m03.7s/6m5s    005.00 iters/s
+
+running (10m05.9s), 0000/1960 VUs, 223853 complete and 0 interrupted iterations
+cek_kuota   [ 100% ] 000/975 VUs  10m04.7s/10m5s  0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s           10.00 iters/s
+beli_buka   [ 100% ] 000/975 VUs  6m04.7s/6m5s    005.00 iters/s
+     checks[2m.........................:[0m [36m100.00%[0m [36;2m✓ 190856[0m     [36;2m✗ 0[0m     
+     data_received[2m..................:[0m [36m141 MB[0m  [36;2m232 kB/s[0m
+     data_sent[2m......................:[0m [36m21 MB[0m   [36;2m34 kB/s[0m
+     dropped_iterations[2m.............:[0m [36m90590[0m   [36;2m149.449265/s[0m
+     http_req_blocked[2m...............:[0m avg=[36m26.44µs[0m  min=[36m1.2µs[0m    med=[36m6.04µs[0m   max=[36m24.29ms[0m p(90)=[36m10.52µs[0m  p(95)=[36m193.56µs[0m
+     http_req_connecting[2m............:[0m avg=[36m12.95µs[0m  min=[36m0s[0m       med=[36m0s[0m       max=[36m23.82ms[0m p(90)=[36m0s[0m       p(95)=[36m106.56µs[0m
+     http_req_duration[2m..............:[0m avg=[36m700.63ms[0m min=[36m69.4µs[0m   med=[36m385.45ms[0m max=[36m3.75s[0m   p(90)=[36m1.87s[0m    p(95)=[36m2.15s[0m   
+     [31m✗[0m { endpoint:availability }[2m....:[0m avg=[36m528.36ms[0m min=[36m69.4µs[0m   med=[36m212.65ms[0m max=[36m3.73s[0m   p(90)=[36m1.66s[0m    p(95)=[36m1.9s[0m    
+     [31m✗[0m { endpoint:order }[2m...........:[0m avg=[36m1.69s[0m    min=[36m572.81µs[0m med=[36m1.71s[0m    max=[36m3.75s[0m   p(90)=[36m2.45s[0m    p(95)=[36m2.84s[0m   
+       { expected_response:true }[2m...:[0m avg=[36m700.63ms[0m min=[36m69.4µs[0m   med=[36m385.45ms[0m max=[36m3.75s[0m   p(90)=[36m1.87s[0m    p(95)=[36m2.15s[0m   
+   [32m✓[0m http_req_failed[2m................:[0m [36m0.00%[0m   [36;2m✓ 0[0m          [36;2m✗ 223862[0m
+     http_req_receiving[2m.............:[0m avg=[36m81.57µs[0m  min=[36m7.84µs[0m   med=[36m68.38µs[0m  max=[36m15.22ms[0m p(90)=[36m135.26µs[0m p(95)=[36m166.21µs[0m
+     http_req_sending[2m...............:[0m avg=[36m32.57µs[0m  min=[36m3.79µs[0m   med=[36m22.88µs[0m  max=[36m11.15ms[0m p(90)=[36m60.01µs[0m  p(95)=[36m75.34µs[0m 
+     http_req_tls_handshaking[2m.......:[0m avg=[36m0s[0m       min=[36m0s[0m       med=[36m0s[0m       max=[36m0s[0m      p(90)=[36m0s[0m       p(95)=[36m0s[0m      
+     http_req_waiting[2m...............:[0m avg=[36m700.52ms[0m min=[36m0s[0m       med=[36m385.3ms[0m  max=[36m3.75s[0m   p(90)=[36m1.87s[0m    p(95)=[36m2.15s[0m   
+     http_reqs[2m......................:[0m [36m223862[0m  [36;2m369.312412/s[0m
+     iteration_duration[2m.............:[0m avg=[36m700.89ms[0m min=[36m614.29µs[0m med=[36m385.59ms[0m max=[36m3.75s[0m   p(90)=[36m1.87s[0m    p(95)=[36m2.15s[0m   
+     iterations[2m.....................:[0m [36m223861[0m  [36;2m369.310762/s[0m
+     orders_not_open[2m................:[0m [36m1190[0m    [36;2m1.963182/s[0m
+     orders_success[2m.................:[0m [36m31815[0m   [36;2m52.486239/s[0m
+     vus[2m............................:[0m [36m2[0m       [36;2mmin=0[0m        [36;2mmax=1950[0m
+     vus_max[2m........................:[0m [36m1960[0m    [36;2mmin=250[0m      [36;2mmax=1960[0m
+running (10m06.2s), 0000/1960 VUs, 223861 complete and 0 interrupted iterations
+cek_kuota ✓ [ 100% ] 000/975 VUs  10m5s         0020.00 iters/s
+beli_dini ✓ [ 100% ] 00/10 VUs    1m59s         10.00 iters/s
+beli_buka ✓ [ 100% ] 000/975 VUs  6m04.9s/6m5s  005.00 iters/s
+time="2026-12-03T15:43:35Z" level=error msg="thresholds on metrics 'http_req_duration{endpoint:availability}, http_req_duration{endpoint:order}' have been crossed"
+

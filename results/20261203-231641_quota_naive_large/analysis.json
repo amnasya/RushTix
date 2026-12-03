@@ -1,0 +1,56 @@
+{
+  "runId": "20261203-231641_quota_naive_large",
+  "test": "quota",
+  "mode": "naive",
+  "config": {
+    "runId": "20261203-231641_quota_naive_large",
+    "test": "quota",
+    "mode": "naive",
+    "label": "large",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "k6Env": {
+      "VARIANT": "large"
+    },
+    "baseline": "",
+    "k6ExitCode": 0,
+    "startedAt": "2026-12-03T16:16:41.2921479Z",
+    "finishedAt": "2026-12-03T16:16:51.6996816Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": false
+  },
+  "durationSec": 7.63,
+  "endpoints": {
+    "order": {
+      "count": 4202,
+      "rps": 550.720838722055,
+      "p50": 2337.852667,
+      "p95": 3002.884992,
+      "p99": 3029.430179,
+      "errorRate": 0,
+      "successPerSec": 550.720838722055
+    }
+  },
+  "counters": {
+    "orders_success": 4202,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 0,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 5799,
+  "offered": {
+    "order": 10000
+  },
+  "served": {
+    "availability": 0,
+    "order": 4202
+  },
+  "saturation": {
+    "maxCpuPct": 142.25,
+    "saturated": false
+  },
+  "verify": "== 1. Kuota per kategori (jumlah_order harus <= quota, sold harus = jumlah_order) ==\n kategori_id | kategori | quota | sold | jumlah_order | ok_kuota | ok_sold \n-------------+----------+-------+------+--------------+----------+---------\n           1 | Festival |  1000 |   12 |         4202 | f        | f\n(1 row)\n\n== 2. Pembelian ganda (user dengan lebih dari 1 order untuk konser yang sama) ==\n user_id | concert_id | jumlah \n---------+------------+--------\n(0 rows)\n\n== 3. Ringkasan ==\n total_order | total_kuota | tiket_melebihi_kuota | user_beli_ganda | order_ganda | kategori_sold_tidak_cocok | hasil \n-------------+-------------+----------------------+-----------------+-------------+---------------------------+-------\n        4202 |        1000 |                 3202 |               0 |           0 |                         1 | FAIL\n(1 row)\n\n"
+}

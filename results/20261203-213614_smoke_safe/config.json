@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-213614_smoke_safe",
+    "test":  "smoke",
+    "mode":  "safe",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T14:36:15.0565379Z",
+    "finishedAt":  "2026-12-03T14:36:23.0920723Z",
+    "gitCommit":  "f517c0b",
+    "gitDirty":  true
+}

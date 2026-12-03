@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-231534_quota_naive",
+    "test":  "quota",
+    "mode":  "naive",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T16:15:35.0656828Z",
+    "finishedAt":  "2026-12-03T16:15:54.4260515Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

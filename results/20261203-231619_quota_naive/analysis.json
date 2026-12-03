@@ -1,0 +1,54 @@
+{
+  "runId": "20261203-231619_quota_naive",
+  "test": "quota",
+  "mode": "naive",
+  "config": {
+    "runId": "20261203-231619_quota_naive",
+    "test": "quota",
+    "mode": "naive",
+    "label": "",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "k6Env": {},
+    "baseline": "",
+    "k6ExitCode": 0,
+    "startedAt": "2026-12-03T16:16:19.8302980Z",
+    "finishedAt": "2026-12-03T16:16:38.4721815Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": false
+  },
+  "durationSec": 0.654,
+  "endpoints": {
+    "order": {
+      "count": 550,
+      "rps": 840.9785919862712,
+      "p50": 548.090073,
+      "p95": 840.189654,
+      "p99": 863.632382,
+      "errorRate": 0,
+      "successPerSec": 799.6941883796725
+    }
+  },
+  "counters": {
+    "orders_success": 523,
+    "orders_sold_out": 0,
+    "orders_duplicate": 27,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 0,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 0,
+  "offered": {
+    "order": 550
+  },
+  "served": {
+    "availability": 0,
+    "order": 550
+  },
+  "saturation": {
+    "maxCpuPct": 48.71,
+    "saturated": false
+  },
+  "verify": "== 1. Kuota per kategori (jumlah_order harus <= quota, sold harus = jumlah_order) ==\n kategori_id | kategori | quota | sold | jumlah_order | ok_kuota | ok_sold \n-------------+----------+-------+------+--------------+----------+---------\n           1 | Festival |   100 |    2 |          523 | f        | f\n(1 row)\n\n== 2. Pembelian ganda (user dengan lebih dari 1 order untuk konser yang sama) ==\n user_id | concert_id | jumlah \n---------+------------+--------\n       1 |          1 |      2\n       2 |          1 |      2\n       6 |          1 |      2\n       7 |          1 |      2\n       8 |          1 |      2\n      11 |          1 |      2\n      12 |          1 |      2\n      20 |          1 |      2\n      22 |          1 |      2\n      23 |          1 |      2\n      24 |          1 |      2\n      25 |          1 |      2\n      26 |          1 |      2\n      28 |          1 |      2\n      29 |          1 |      2\n      30 |          1 |      2\n      37 |          1 |      2\n      39 |          1 |      2\n      40 |          1 |      2\n      42 |          1 |      2\n      46 |          1 |      2\n      47 |          1 |      2\n      49 |          1 |      2\n(23 rows)\n\n== 3. Ringkasan ==\n total_order | total_kuota | tiket_melebihi_kuota | user_beli_ganda | order_ganda | kategori_sold_tidak_cocok | hasil \n-------------+-------------+----------------------+-----------------+-------------+---------------------------+-------\n         523 |         100 |                  423 |              23 |          23 |                         1 | FAIL\n(1 row)\n\n"
+}

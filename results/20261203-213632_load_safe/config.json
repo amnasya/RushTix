@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-213632_load_safe",
+    "test":  "load",
+    "mode":  "safe",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T14:36:32.6638616Z",
+    "finishedAt":  "2026-12-03T14:41:35.9761848Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

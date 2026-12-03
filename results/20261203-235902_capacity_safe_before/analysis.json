@@ -1,0 +1,79 @@
+{
+  "runId": "20261203-235902_capacity_safe_before",
+  "test": "capacity",
+  "mode": "safe",
+  "config": {
+    "runId": "20261203-235902_capacity_safe_before",
+    "test": "capacity",
+    "mode": "safe",
+    "label": "before",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "freshDb": true,
+    "k6Env": {
+      "STEPS": 14
+    },
+    "baseline": "",
+    "k6ExitCode": 99,
+    "startedAt": "2026-12-03T16:59:02.3049020Z",
+    "finishedAt": "2026-12-03T16:59:36.7053213Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": true
+  },
+  "durationSec": 20.681,
+  "endpoints": {
+    "availability": {
+      "count": 1898,
+      "rps": 91.77505922867486,
+      "p50": 923.173094,
+      "p95": 9998.227259,
+      "p99": 9998.89931,
+      "errorRate": 0.10273972602739725,
+      "successPerSec": 82.34611478737266
+    },
+    "order": {
+      "count": 533,
+      "rps": 25.77244813955938,
+      "p50": 1489.380302,
+      "p95": 9998.166045,
+      "p99": 9998.737648,
+      "errorRate": 0.10318949343339587,
+      "successPerSec": 23.11300227149978
+    }
+  },
+  "counters": {
+    "orders_success": 478,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 250,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 1565,
+  "offered": {
+    "availability": 1456000,
+    "order": 364000
+  },
+  "served": {
+    "availability": 1703,
+    "order": 478
+  },
+  "saturation": {
+    "maxCpuPct": 157.23,
+    "saturated": false
+  },
+  "stairs": [
+    {
+      "orderRate": 50,
+      "availRate": 200,
+      "p95Availability": 9998.358945,
+      "p95Order": 9998.238052,
+      "errorRate": 0.13248542660307366,
+      "successPerSec": 6.283333333333333,
+      "dropped": 1279,
+      "hasData": true
+    }
+  ],
+  "capacity": null
+}

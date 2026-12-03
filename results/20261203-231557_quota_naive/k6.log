@@ -1,0 +1,95 @@
+ Container rushtix-db-1 Running 
+ Container rushtix-app-1 Running 
+ Container rushtix-prometheus-1 Running 
+ Container rushtix-db-1 Waiting 
+ Container rushtix-db-1 Healthy 
+ Container rushtix-k6 Creating 
+ Container rushtix-k6 Created 
+time="2026-12-03T16:15:59Z" level=warning msg="Legacy env var detected, use --features or K6_FEATURES instead" env=K6_PROMETHEUS_RW_TREND_AS_NATIVE_HISTOGRAM feature=native-histograms lifecycle=deprecated_alias source=env_legacy_alias
+time="2026-12-03T16:15:59Z" level=info msg="Experimental feature enabled" feature=native-histograms lifecycle=experimental
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+time="2026-12-03T16:15:59Z" level=warning msg="experimental-prometheus-rw output has been deprecated and is planned for removal in k6 v3. We recommend using opentelemetry for all your metrics output."
+
+     execution: local
+        script: /scripts/quota.js
+        output: csv (/results/20261203-231557_quota_naive/raw.csv.gz), Prometheus remote write (http://prometheus:9090/api/v1/write)
+
+     scenarios: (100.00%) 1 scenario, 550 max VUs, 2m30s max duration (incl. graceful stop):
+              * serbu: 1 iterations for each of 550 VUs (maxDuration: 2m0s, gracefulStop: 30s)
+
+
+running (0m00.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m00.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m01.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m01.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m02.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m02.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m03.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m03.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m04.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m04.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m05.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m05.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m06.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m06.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m07.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m07.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m08.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m08.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m09.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m09.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m10.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m10.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m11.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m11.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m12.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m12.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m13.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m13.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m14.9s), 550/550 VUs, 0 complete and 0 interrupted iterations
+serbu   [   0% ] 550 VUs  0m14.7s/2m0s  000/550 iters, 1 per VU
+
+running (0m15.9s), 386/550 VUs, 164 complete and 0 interrupted iterations
+serbu   [  30% ] 550 VUs  0m15.7s/2m0s  164/550 iters, 1 per VU
+     data_received[2m..................:[0m [36m158 kB[0m [36;2m9.7 kB/s[0m
+     data_sent[2m......................:[0m [36m97 kB[0m  [36;2m6.0 kB/s[0m
+     http_req_blocked[2m...............:[0m avg=[36m32.76ms[0m  min=[36m41.56µs[0m  med=[36m26.41ms[0m  max=[36m103.75ms[0m p(90)=[36m83.18ms[0m  p(95)=[36m88.53ms[0m 
+     http_req_connecting[2m............:[0m avg=[36m25.93ms[0m  min=[36m26.4µs[0m   med=[36m9.46ms[0m   max=[36m87.6ms[0m   p(90)=[36m79.83ms[0m  p(95)=[36m82.7ms[0m  
+     http_req_duration[2m..............:[0m avg=[36m553.86ms[0m min=[36m133.13ms[0m med=[36m554.11ms[0m max=[36m814.97ms[0m p(90)=[36m781.18ms[0m p(95)=[36m798.25ms[0m
+       { expected_response:true }[2m...:[0m avg=[36m553.86ms[0m min=[36m133.13ms[0m med=[36m554.11ms[0m max=[36m814.97ms[0m p(90)=[36m781.18ms[0m p(95)=[36m798.25ms[0m
+     http_req_failed[2m................:[0m [36m0.00%[0m  [36;2m✓ 0[0m         [36;2m✗ 551[0m  
+     http_req_receiving[2m.............:[0m avg=[36m70.55µs[0m  min=[36m14.03µs[0m  med=[36m59.57µs[0m  max=[36m235.72µs[0m p(90)=[36m113.73µs[0m p(95)=[36m144.17µs[0m
+     http_req_sending[2m...............:[0m avg=[36m1.46ms[0m   min=[36m3.8µs[0m    med=[36m792.93µs[0m max=[36m79.08ms[0m  p(90)=[36m2.33ms[0m   p(95)=[36m2.46ms[0m  
+     http_req_tls_handshaking[2m.......:[0m avg=[36m0s[0m       min=[36m0s[0m       med=[36m0s[0m       max=[36m0s[0m       p(90)=[36m0s[0m       p(95)=[36m0s[0m      
+     http_req_waiting[2m...............:[0m avg=[36m552.33ms[0m min=[36m132.96ms[0m med=[36m552.5ms[0m  max=[36m814.5ms[0m  p(90)=[36m780.52ms[0m p(95)=[36m797.78ms[0m
+     http_reqs[2m......................:[0m [36m551[0m    [36;2m33.927141/s[0m
+     iteration_duration[2m.............:[0m avg=[36m15.83s[0m   min=[36m15.51s[0m   med=[36m15.82s[0m   max=[36m16.1s[0m    p(90)=[36m16.06s[0m   p(95)=[36m16.07s[0m  
+     iterations[2m.....................:[0m [36m550[0m    [36;2m33.865567/s[0m
+     orders_duplicate[2m...............:[0m [36m30[0m     [36;2m1.847213/s[0m
+     orders_success[2m.................:[0m [36m520[0m    [36;2m32.018354/s[0m
+   [32m✓[0m server_errors[2m..................:[0m [36m0[0m      [36;2m0/s[0m
+   [32m✓[0m timeouts[2m.......................:[0m [36m0[0m      [36;2m0/s[0m
+     vus[2m............................:[0m [36m382[0m    [36;2mmin=382[0m     [36;2mmax=550[0m
+     vus_max[2m........................:[0m [36m550[0m    [36;2mmin=550[0m     [36;2mmax=550[0m
+running (0m16.2s), 000/550 VUs, 550 complete and 0 interrupted iterations
+serbu ✓ [ 100% ] 550 VUs  0m16.1s/2m0s  550/550 iters, 1 per VU

@@ -1,0 +1,209 @@
+{
+  "runId": "20261203-235951_capacity_safe_tuned2",
+  "test": "capacity",
+  "mode": "safe",
+  "config": {
+    "runId": "20261203-235951_capacity_safe_tuned2",
+    "test": "capacity",
+    "mode": "safe",
+    "label": "tuned2",
+    "poolSize": 10,
+    "cacheMs": 1000,
+    "freshDb": true,
+    "k6Env": {
+      "STEPS": 14
+    },
+    "baseline": "",
+    "k6ExitCode": 99,
+    "startedAt": "2026-12-03T16:59:51.5647159Z",
+    "finishedAt": "2026-12-03T17:16:35.8598054Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": true
+  },
+  "durationSec": 982.175,
+  "endpoints": {
+    "availability": {
+      "count": 1080721,
+      "rps": 1100.3344617801306,
+      "p50": 8.577557,
+      "p95": 2204.207327,
+      "p99": 7225.375739,
+      "errorRate": 0.007571796976277874,
+      "successPerSec": 1092.0029526295293
+    },
+    "order": {
+      "count": 245262,
+      "rps": 249.71313666072777,
+      "p50": 1932.391346,
+      "p95": 8845.549734,
+      "p99": 10000.454715,
+      "errorRate": 0.03954954293775636,
+      "successPerSec": 239.8370962402425
+    }
+  },
+  "counters": {
+    "orders_success": 235562,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 17883,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 494000,
+  "offered": {
+    "availability": 1456000,
+    "order": 364000
+  },
+  "served": {
+    "availability": 1072538,
+    "order": 235562
+  },
+  "saturation": {
+    "maxCpuPct": 460.12,
+    "saturated": false
+  },
+  "stairs": [
+    {
+      "orderRate": 50,
+      "availRate": 200,
+      "p95Availability": 2.640922,
+      "p95Order": 4240.148527,
+      "errorRate": 0,
+      "successPerSec": 48.166666666666664,
+      "dropped": 300,
+      "hasData": true
+    },
+    {
+      "orderRate": 100,
+      "availRate": 400,
+      "p95Availability": 10000.14435,
+      "p95Order": 10000.663177,
+      "errorRate": 0.1289156081905709,
+      "successPerSec": 53.96666666666667,
+      "dropped": 7881,
+      "hasData": true
+    },
+    {
+      "orderRate": 150,
+      "availRate": 600,
+      "p95Availability": 6.13685,
+      "p95Order": 5020.352554,
+      "errorRate": 0.0012362606486996785,
+      "successPerSec": 147.63333333333333,
+      "dropped": 520,
+      "hasData": true
+    },
+    {
+      "orderRate": 200,
+      "availRate": 800,
+      "p95Availability": 1.849073,
+      "p95Order": 10000.094729,
+      "errorRate": 0.03205049888006516,
+      "successPerSec": 157.11666666666667,
+      "dropped": 8897,
+      "hasData": true
+    },
+    {
+      "orderRate": 250,
+      "availRate": 1000,
+      "p95Availability": 1.550624,
+      "p95Order": 8.169017,
+      "errorRate": 0,
+      "successPerSec": 250.01666666666668,
+      "dropped": 0,
+      "hasData": true
+    },
+    {
+      "orderRate": 300,
+      "availRate": 1200,
+      "p95Availability": 5.275656,
+      "p95Order": 479.250435,
+      "errorRate": 0,
+      "successPerSec": 290.1166666666667,
+      "dropped": 1537,
+      "hasData": true
+    },
+    {
+      "orderRate": 350,
+      "availRate": 1400,
+      "p95Availability": 4038.688033,
+      "p95Order": 9999.389308,
+      "errorRate": 0.039279542735610795,
+      "successPerSec": 227.96666666666667,
+      "dropped": 30258,
+      "hasData": true
+    },
+    {
+      "orderRate": 400,
+      "availRate": 1600,
+      "p95Availability": 1598.22533,
+      "p95Order": 10000.200001,
+      "errorRate": 0.04541988260849471,
+      "successPerSec": 249.28333333333333,
+      "dropped": 32560,
+      "hasData": true
+    },
+    {
+      "orderRate": 450,
+      "availRate": 1800,
+      "p95Availability": 2366.307946,
+      "p95Order": 2994.985664,
+      "errorRate": 0,
+      "successPerSec": 364.68333333333334,
+      "dropped": 27085,
+      "hasData": true
+    },
+    {
+      "orderRate": 500,
+      "availRate": 2000,
+      "p95Availability": 2755.909142,
+      "p95Order": 3949.031416,
+      "errorRate": 0,
+      "successPerSec": 365.18333333333334,
+      "dropped": 31716,
+      "hasData": true
+    },
+    {
+      "orderRate": 550,
+      "availRate": 2200,
+      "p95Availability": 2336.834235,
+      "p95Order": 10000.151263,
+      "errorRate": 0.008969970830733953,
+      "successPerSec": 266.51666666666665,
+      "dropped": 47062,
+      "hasData": true
+    },
+    {
+      "orderRate": 600,
+      "availRate": 2400,
+      "p95Availability": 2112.837777,
+      "p95Order": 3444.41723,
+      "errorRate": 0,
+      "successPerSec": 382,
+      "dropped": 54805,
+      "hasData": true
+    },
+    {
+      "orderRate": 650,
+      "availRate": 2600,
+      "p95Availability": 2373.499761,
+      "p95Order": 10000.22954,
+      "errorRate": 0.038304062581285346,
+      "successPerSec": 267.78333333333336,
+      "dropped": 92218,
+      "hasData": true
+    },
+    {
+      "orderRate": 700,
+      "availRate": 2800,
+      "p95Availability": 2363.217383,
+      "p95Order": 9252.475299,
+      "errorRate": 0.0023161074747104866,
+      "successPerSec": 280.43333333333334,
+      "dropped": 99101,
+      "hasData": true
+    }
+  ],
+  "capacity": 300
+}

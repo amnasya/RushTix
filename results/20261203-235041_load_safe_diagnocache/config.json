@@ -1,0 +1,20 @@
+{
+    "runId":  "20261203-235041_load_safe_diagnocache",
+    "test":  "load",
+    "mode":  "safe",
+    "label":  "diagnocache",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+                  "DURATION":  60,
+                  "ORDER_RATE":  50,
+                  "WARMUP":  5,
+                  "AVAIL_RATE":  200
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T16:50:41.9769123Z",
+    "finishedAt":  "2026-12-03T16:51:45.9540761Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

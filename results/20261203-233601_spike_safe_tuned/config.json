@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-233601_spike_safe_tuned",
+    "test":  "spike",
+    "mode":  "safe",
+    "label":  "tuned",
+    "poolSize":  10,
+    "cacheMs":  1000,
+    "k6Env":  {
+                  "C":  300
+              },
+    "baseline":  "results\\20261203-213632_load_safe",
+    "k6ExitCode":  99,
+    "startedAt":  "2026-12-03T16:36:01.3360046Z",
+    "finishedAt":  "2026-12-03T16:46:14.7742577Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

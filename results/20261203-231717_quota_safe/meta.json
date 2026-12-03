@@ -1,0 +1,14 @@
+{
+  "test": "quota",
+  "params": {
+    "VARIANT": "normal",
+    "SEATS": 100,
+    "BUYERS": 500,
+    "DUP": 50,
+    "OPEN_IN": 15
+  },
+  "phases": [],
+  "plannedIterations": {
+    "order": 550
+  }
+}

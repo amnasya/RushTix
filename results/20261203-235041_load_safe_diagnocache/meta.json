@@ -1,0 +1,14 @@
+{
+  "test": "load",
+  "params": {
+    "AVAIL_RATE": 200,
+    "ORDER_RATE": 50,
+    "DURATION": 60,
+    "warmupSec": 5
+  },
+  "phases": [],
+  "plannedIterations": {
+    "availability": 12000,
+    "order": 3000
+  }
+}

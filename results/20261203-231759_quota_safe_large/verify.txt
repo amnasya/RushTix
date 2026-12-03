@@ -1,0 +1,17 @@
+== 1. Kuota per kategori (jumlah_order harus <= quota, sold harus = jumlah_order) ==
+ kategori_id | kategori | quota | sold | jumlah_order | ok_kuota | ok_sold 
+-------------+----------+-------+------+--------------+----------+---------
+           1 | Festival |  1000 | 1000 |         1000 | t        | t
+(1 row)
+
+== 2. Pembelian ganda (user dengan lebih dari 1 order untuk konser yang sama) ==
+ user_id | concert_id | jumlah 
+---------+------------+--------
+(0 rows)
+
+== 3. Ringkasan ==
+ total_order | total_kuota | tiket_melebihi_kuota | user_beli_ganda | order_ganda | kategori_sold_tidak_cocok | hasil 
+-------------+-------------+----------------------+-----------------+-------------+---------------------------+-------
+        1000 |        1000 |                    0 |               0 |           0 |                         0 | PASS
+(1 row)
+

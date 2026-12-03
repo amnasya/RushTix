@@ -1,0 +1,9 @@
+{
+  "test": "smoke",
+  "params": {},
+  "phases": [],
+  "plannedIterations": {
+    "availability": 1,
+    "order": 3
+  }
+}

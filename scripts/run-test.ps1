@@ -23,7 +23,10 @@ param(
   [int]$PoolSize = 10,
   [int]$CacheMs = 0,
   [hashtable]$K6Env = @{},
-  [string]$Baseline = ''
+  [string]$Baseline = '',
+  # Buat ulang volume database RushTix sebelum run, agar setiap run mulai dari kondisi disk yang sama
+  # (lihat CHANGELOG_FIXES #3). Hanya menghapus volume rushtix_db-data milik project ini.
+  [switch]$FreshDb
 )
 
 $ErrorActionPreference = 'Stop'
@@ -39,7 +42,11 @@ function Write-Utf8File([string]$Path, [string]$Content) {
 $env:PURCHASE_MODE = $Mode
 $env:DB_POOL_SIZE = "$PoolSize"
 $env:AVAILABILITY_CACHE_MS = "$CacheMs"
-Write-Host "==> Menyiapkan stack (mode=$Mode, pool=$PoolSize, cacheMs=$CacheMs)"
+Write-Host "==> Menyiapkan stack (mode=$Mode, pool=$PoolSize, cacheMs=$CacheMs, freshDb=$FreshDb)"
+if ($FreshDb) {
+  cmd /c "docker compose rm -sf app db 2>&1" | Out-Null
+  cmd /c "docker volume rm rushtix_db-data 2>&1" | Out-Null
+}
 cmd /c "docker compose up -d --build 2>&1" | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'docker compose up gagal. Pastikan Docker Desktop berjalan.' }
 
@@ -103,7 +110,7 @@ $gitCommit = (cmd /c "git rev-parse --short HEAD 2>nul")
 $gitDirty = [bool](cmd /c "git status --porcelain -- . "":!results"" 2>nul")
 $config = [ordered]@{
   runId = $runId; test = $Test; mode = $Mode; label = $Label
-  poolSize = $PoolSize; cacheMs = $CacheMs; k6Env = $K6Env; baseline = $Baseline
+  poolSize = $PoolSize; cacheMs = $CacheMs; freshDb = [bool]$FreshDb; k6Env = $K6Env; baseline = $Baseline
   k6ExitCode = $k6ExitCode; startedAt = $startedAt; finishedAt = $finishedAt
   gitCommit = "$gitCommit"; gitDirty = $gitDirty
 }

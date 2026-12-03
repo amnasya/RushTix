@@ -1,0 +1,20 @@
+{
+    "runId":  "20261203-235643_load_safe_diagfresh",
+    "test":  "load",
+    "mode":  "safe",
+    "label":  "diagfresh",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+                  "DURATION":  60,
+                  "ORDER_RATE":  50,
+                  "WARMUP":  5,
+                  "AVAIL_RATE":  200
+              },
+    "baseline":  "",
+    "k6ExitCode":  0,
+    "startedAt":  "2026-12-03T16:56:43.6617650Z",
+    "finishedAt":  "2026-12-03T16:57:46.3407829Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

@@ -1,0 +1,18 @@
+{
+    "runId":  "20261203-235902_capacity_safe_before",
+    "test":  "capacity",
+    "mode":  "safe",
+    "label":  "before",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "freshDb":  true,
+    "k6Env":  {
+                  "STEPS":  14
+              },
+    "baseline":  "",
+    "k6ExitCode":  99,
+    "startedAt":  "2026-12-03T16:59:02.3049020Z",
+    "finishedAt":  "2026-12-03T16:59:36.7053213Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  true
+}

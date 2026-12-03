@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-231837_capacity_safe_tuned",
+    "test":  "capacity",
+    "mode":  "safe",
+    "label":  "tuned",
+    "poolSize":  10,
+    "cacheMs":  1000,
+    "k6Env":  {
+                  "STEPS":  14
+              },
+    "baseline":  "",
+    "k6ExitCode":  99,
+    "startedAt":  "2026-12-03T16:18:38.0594791Z",
+    "finishedAt":  "2026-12-03T16:35:31.8926298Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}

@@ -1,0 +1,67 @@
+ Container rushtix-db-1 Running 
+ Container rushtix-app-1 Running 
+ Container rushtix-prometheus-1 Running 
+ Container rushtix-db-1 Waiting 
+ Container rushtix-db-1 Healthy 
+ Container rushtix-k6 Creating 
+ Container rushtix-k6 Created 
+time="2026-12-03T16:18:00Z" level=warning msg="Legacy env var detected, use --features or K6_FEATURES instead" env=K6_PROMETHEUS_RW_TREND_AS_NATIVE_HISTOGRAM feature=native-histograms lifecycle=deprecated_alias source=env_legacy_alias
+time="2026-12-03T16:18:00Z" level=info msg="Experimental feature enabled" feature=native-histograms lifecycle=experimental
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+time="2026-12-03T16:18:00Z" level=warning msg="experimental-prometheus-rw output has been deprecated and is planned for removal in k6 v3. We recommend using opentelemetry for all your metrics output."
+
+     execution: local
+        script: /scripts/quota.js
+        output: csv (/results/20261203-231759_quota_safe_large/raw.csv.gz), Prometheus remote write (http://prometheus:9090/api/v1/write)
+
+     scenarios: (100.00%) 1 scenario, 2000 max VUs, 35s max duration (incl. graceful stop):
+              * serbu: 2000.00 iterations/s for 5s (maxVUs: 500-2000, gracefulStop: 30s)
+
+
+running (00.9s), 0639/0640 VUs, 326 complete and 0 interrupted iterations
+serbu   [  13% ] 0639/0640 VUs  0.6s/5s  2000.00 iters/s
+
+running (01.9s), 1130/1130 VUs, 800 complete and 0 interrupted iterations
+serbu   [  33% ] 1130/1130 VUs  1.6s/5s  2000.00 iters/s
+
+running (02.9s), 1460/1490 VUs, 1653 complete and 0 interrupted iterations
+serbu   [  53% ] 1460/1490 VUs  2.6s/5s  2000.00 iters/s
+
+running (03.9s), 1780/1791 VUs, 2740 complete and 0 interrupted iterations
+serbu   [  73% ] 1780/1791 VUs  3.6s/5s  2000.00 iters/s
+
+running (04.9s), 1969/1969 VUs, 3992 complete and 0 interrupted iterations
+serbu   [  93% ] 1969/1969 VUs  4.6s/5s  2000.00 iters/s
+time="2026-12-03T16:18:05Z" level=warning msg="Insufficient VUs, reached 2000 active VUs and cannot initialize more" executor=constant-arrival-rate scenario=serbu
+
+running (05.9s), 0607/2000 VUs, 5687 complete and 0 interrupted iterations
+serbu ↓ [ 100% ] 2000/2000 VUs  5s  2000.00 iters/s
+     data_received[2m..................:[0m [36m1.9 MB[0m [36;2m310 kB/s[0m
+     data_sent[2m......................:[0m [36m1.1 MB[0m [36;2m182 kB/s[0m
+     dropped_iterations[2m.............:[0m [36m3708[0m   [36;2m608.99959/s[0m
+     http_req_blocked[2m...............:[0m avg=[36m135.37µs[0m min=[36m1.05µs[0m  med=[36m5.33µs[0m  max=[36m15.52ms[0m  p(90)=[36m250.41µs[0m p(95)=[36m319.55µs[0m
+     http_req_connecting[2m............:[0m avg=[36m104.61µs[0m min=[36m0s[0m      med=[36m0s[0m      max=[36m15.48ms[0m  p(90)=[36m169.81µs[0m p(95)=[36m204.57µs[0m
+     http_req_duration[2m..............:[0m avg=[36m1.21s[0m    min=[36m12.61ms[0m med=[36m1.26s[0m   max=[36m1.56s[0m    p(90)=[36m1.49s[0m    p(95)=[36m1.52s[0m   
+       { expected_response:true }[2m...:[0m avg=[36m1.21s[0m    min=[36m12.61ms[0m med=[36m1.26s[0m   max=[36m1.56s[0m    p(90)=[36m1.49s[0m    p(95)=[36m1.52s[0m   
+     http_req_failed[2m................:[0m [36m0.00%[0m  [36;2m✓ 0[0m           [36;2m✗ 6295[0m  
+     http_req_receiving[2m.............:[0m avg=[36m62.04µs[0m  min=[36m7.4µs[0m   med=[36m54.14µs[0m max=[36m651.75µs[0m p(90)=[36m102.48µs[0m p(95)=[36m126.13µs[0m
+     http_req_sending[2m...............:[0m avg=[36m38.05µs[0m  min=[36m4.56µs[0m  med=[36m26.48µs[0m max=[36m5.06ms[0m   p(90)=[36m63.82µs[0m  p(95)=[36m80.89µs[0m 
+     http_req_tls_handshaking[2m.......:[0m avg=[36m0s[0m       min=[36m0s[0m      med=[36m0s[0m      max=[36m0s[0m       p(90)=[36m0s[0m       p(95)=[36m0s[0m      
+     http_req_waiting[2m...............:[0m avg=[36m1.21s[0m    min=[36m12.48ms[0m med=[36m1.26s[0m   max=[36m1.56s[0m    p(90)=[36m1.49s[0m    p(95)=[36m1.52s[0m   
+     http_reqs[2m......................:[0m [36m6295[0m   [36;2m1033.886844/s[0m
+     iteration_duration[2m.............:[0m avg=[36m1.21s[0m    min=[36m13.05ms[0m med=[36m1.27s[0m   max=[36m1.56s[0m    p(90)=[36m1.49s[0m    p(95)=[36m1.52s[0m   
+     iterations[2m.....................:[0m [36m6294[0m   [36;2m1033.722604/s[0m
+     orders_sold_out[2m................:[0m [36m5294[0m   [36;2m869.483233/s[0m
+     orders_success[2m.................:[0m [36m1000[0m   [36;2m164.239372/s[0m
+   [32m✓[0m server_errors[2m..................:[0m [36m0[0m      [36;2m0/s[0m
+   [32m✓[0m timeouts[2m.......................:[0m [36m0[0m      [36;2m0/s[0m
+     vus[2m............................:[0m [36m600[0m    [36;2mmin=600[0m       [36;2mmax=1969[0m
+     vus_max[2m........................:[0m [36m2000[0m   [36;2mmin=641[0m       [36;2mmax=2000[0m
+running (06.1s), 0000/2000 VUs, 6294 complete and 0 interrupted iterations
+serbu ✓ [ 100% ] 0000/2000 VUs  5s  2000.00 iters/s

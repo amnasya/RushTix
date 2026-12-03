@@ -1,0 +1,1826 @@
+ Container rushtix-db-1 Running 
+ Container rushtix-app-1 Running 
+ Container rushtix-prometheus-1 Running 
+ Container rushtix-db-1 Waiting 
+ Container rushtix-db-1 Healthy 
+ Container rushtix-k6 Creating 
+ Container rushtix-k6 Created 
+time="2026-12-03T16:48:11Z" level=warning msg="Legacy env var detected, use --features or K6_FEATURES instead" env=K6_PROMETHEUS_RW_TREND_AS_NATIVE_HISTOGRAM feature=native-histograms lifecycle=deprecated_alias source=env_legacy_alias
+time="2026-12-03T16:48:11Z" level=info msg="Experimental feature enabled" feature=native-histograms lifecycle=experimental
+
+         /\      Grafana   /ΓÇ╛ΓÇ╛/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ΓÇ╛ΓÇ╛\ 
+  /          \   |   (  |  (ΓÇ╛)  |
+ / __________ \  |_|\_\  \_____/ 
+
+time="2026-12-03T16:48:11Z" level=warning msg="experimental-prometheus-rw output has been deprecated and is planned for removal in k6 v3. We recommend using opentelemetry for all your metrics output."
+
+     execution: local
+        script: /scripts/load.js
+        output: csv (/results/20261203-234808_load_safe_diagcache/raw.csv.gz), Prometheus remote write (http://prometheus:9090/api/v1/write)
+
+     scenarios: (100.00%) 2 scenarios, 2000 max VUs, 1m30s max duration (incl. graceful stop):
+              * beli: 50.00 iterations/s for 1m0s (maxVUs: 10-1000, exec: order, gracefulStop: 30s)
+              * cek_kuota: 200.00 iterations/s for 1m0s (maxVUs: 20-1000, exec: availability, gracefulStop: 30s)
+
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+Run         [ 100% ] setup()
+beli        [   0% ]
+cek_kuota   [   0% ]
+
+running (0m22.9s), 0010/0030 VUs, 39 complete and 0 interrupted iterations
+beli        [   0% ] 0010/0010 VUs  0m00.2s/1m0s  50.00 iters/s
+cek_kuota   [   0% ] 0000/0020 VUs  0m00.2s/1m0s  200.00 iters/s
+
+running (0m23.9s), 0061/0062 VUs, 206 complete and 0 interrupted iterations
+beli        [   2% ] 0034/0035 VUs  0m01.2s/1m0s  50.00 iters/s
+cek_kuota   [   2% ] 0027/0027 VUs  0m01.2s/1m0s  200.00 iters/s
+
+running (0m24.9s), 0168/0168 VUs, 208 complete and 0 interrupted iterations
+beli        [   4% ] 0058/0058 VUs  0m02.2s/1m0s  50.00 iters/s
+cek_kuota   [   4% ] 0110/0110 VUs  0m02.2s/1m0s  200.00 iters/s
+
+running (0m25.9s), 0154/0243 VUs, 345 complete and 0 interrupted iterations
+beli        [   5% ] 0047/0073 VUs  0m03.2s/1m0s  50.00 iters/s
+cek_kuota   [   5% ] 0107/0170 VUs  0m03.2s/1m0s  200.00 iters/s
+
+running (0m26.9s), 0001/0243 VUs, 748 complete and 0 interrupted iterations
+beli        [   7% ] 0001/0073 VUs  0m04.2s/1m0s  50.00 iters/s
+cek_kuota   [   7% ] 0000/0170 VUs  0m04.2s/1m0s  200.00 iters/s
+
+running (0m27.9s), 0000/0243 VUs, 999 complete and 0 interrupted iterations
+beli        [   9% ] 0000/0073 VUs  0m05.2s/1m0s  50.00 iters/s
+cek_kuota   [   9% ] 0000/0170 VUs  0m05.2s/1m0s  200.00 iters/s
+
+running (0m28.9s), 0000/0243 VUs, 1249 complete and 0 interrupted iterations
+beli        [  10% ] 0000/0073 VUs  0m06.2s/1m0s  50.00 iters/s
+cek_kuota   [  10% ] 0000/0170 VUs  0m06.2s/1m0s  200.00 iters/s
+
+running (0m29.9s), 0000/0243 VUs, 1499 complete and 0 interrupted iterations
+beli        [  12% ] 0000/0073 VUs  0m07.2s/1m0s  50.00 iters/s
+cek_kuota   [  12% ] 0000/0170 VUs  0m07.2s/1m0s  200.00 iters/s
+
+running (0m30.9s), 0000/0243 VUs, 1749 complete and 0 interrupted iterations
+beli        [  14% ] 0000/0073 VUs  0m08.2s/1m0s  50.00 iters/s
+cek_kuota   [  14% ] 0000/0170 VUs  0m08.2s/1m0s  200.00 iters/s
+
+running (0m31.9s), 0000/0243 VUs, 1999 complete and 0 interrupted iterations
+beli        [  15% ] 0000/0073 VUs  0m09.2s/1m0s  50.00 iters/s
+cek_kuota   [  15% ] 0000/0170 VUs  0m09.2s/1m0s  200.00 iters/s
+
+running (0m32.9s), 0000/0243 VUs, 2249 complete and 0 interrupted iterations
+beli        [  17% ] 0000/0073 VUs  0m10.2s/1m0s  50.00 iters/s
+cek_kuota   [  17% ] 0000/0170 VUs  0m10.2s/1m0s  200.00 iters/s
+
+running (0m33.9s), 0000/0243 VUs, 2499 complete and 0 interrupted iterations
+beli        [  19% ] 0000/0073 VUs  0m11.2s/1m0s  50.00 iters/s
+cek_kuota   [  19% ] 0000/0170 VUs  0m11.2s/1m0s  200.00 iters/s
+
+running (0m34.9s), 0000/0243 VUs, 2749 complete and 0 interrupted iterations
+beli        [  20% ] 0000/0073 VUs  0m12.2s/1m0s  50.00 iters/s
+cek_kuota   [  20% ] 0000/0170 VUs  0m12.2s/1m0s  200.00 iters/s
+
+running (0m35.9s), 0000/0243 VUs, 2999 complete and 0 interrupted iterations
+beli        [  22% ] 0000/0073 VUs  0m13.2s/1m0s  50.00 iters/s
+cek_kuota   [  22% ] 0000/0170 VUs  0m13.2s/1m0s  200.00 iters/s
+
+running (0m36.9s), 0000/0243 VUs, 3249 complete and 0 interrupted iterations
+beli        [  24% ] 0000/0073 VUs  0m14.2s/1m0s  50.00 iters/s
+cek_kuota   [  24% ] 0000/0170 VUs  0m14.2s/1m0s  200.00 iters/s
+
+running (0m37.9s), 0000/0243 VUs, 3499 complete and 0 interrupted iterations
+beli        [  25% ] 0000/0073 VUs  0m15.2s/1m0s  50.00 iters/s
+cek_kuota   [  25% ] 0000/0170 VUs  0m15.2s/1m0s  200.00 iters/s
+
+running (0m38.9s), 0000/0243 VUs, 3749 complete and 0 interrupted iterations
+beli        [  27% ] 0000/0073 VUs  0m16.2s/1m0s  50.00 iters/s
+cek_kuota   [  27% ] 0000/0170 VUs  0m16.2s/1m0s  200.00 iters/s
+
+running (0m39.9s), 0000/0243 VUs, 3999 complete and 0 interrupted iterations
+beli        [  29% ] 0000/0073 VUs  0m17.2s/1m0s  50.00 iters/s
+cek_kuota   [  29% ] 0000/0170 VUs  0m17.2s/1m0s  200.00 iters/s
+
+running (0m40.9s), 0011/0243 VUs, 4238 complete and 0 interrupted iterations
+beli        [  30% ] 0011/0073 VUs  0m18.2s/1m0s  50.00 iters/s
+cek_kuota   [  30% ] 0000/0170 VUs  0m18.2s/1m0s  200.00 iters/s
+
+running (0m41.9s), 0194/0243 VUs, 4305 complete and 0 interrupted iterations
+beli        [  32% ] 0060/0073 VUs  0m19.2s/1m0s  50.00 iters/s
+cek_kuota   [  32% ] 0134/0170 VUs  0m19.2s/1m0s  200.00 iters/s
+
+running (0m42.9s), 0340/0341 VUs, 4308 complete and 0 interrupted iterations
+beli        [  34% ] 0090/0090 VUs  0m20.2s/1m0s  50.00 iters/s
+cek_kuota   [  34% ] 0250/0251 VUs  0m20.2s/1m0s  200.00 iters/s
+
+running (0m43.9s), 0460/0461 VUs, 4311 complete and 0 interrupted iterations
+beli        [  35% ] 0113/0114 VUs  0m21.2s/1m0s  50.00 iters/s
+cek_kuota   [  35% ] 0347/0347 VUs  0m21.2s/1m0s  200.00 iters/s
+
+running (0m44.9s), 0556/0556 VUs, 4316 complete and 0 interrupted iterations
+beli        [  37% ] 0136/0136 VUs  0m22.2s/1m0s  50.00 iters/s
+cek_kuota   [  37% ] 0420/0420 VUs  0m22.2s/1m0s  200.00 iters/s
+
+running (0m45.9s), 0646/0647 VUs, 4320 complete and 0 interrupted iterations
+beli        [  39% ] 0157/0157 VUs  0m23.2s/1m0s  50.00 iters/s
+cek_kuota   [  39% ] 0489/0490 VUs  0m23.2s/1m0s  200.00 iters/s
+
+running (0m46.9s), 0657/0678 VUs, 4517 complete and 0 interrupted iterations
+beli        [  40% ] 0177/0178 VUs  0m24.2s/1m0s  50.00 iters/s
+cek_kuota   [  40% ] 0480/0500 VUs  0m24.2s/1m0s  200.00 iters/s
+
+running (0m47.9s), 0671/0700 VUs, 4727 complete and 0 interrupted iterations
+beli        [  42% ] 0199/0200 VUs  0m25.2s/1m0s  50.00 iters/s
+cek_kuota   [  42% ] 0472/0500 VUs  0m25.2s/1m0s  200.00 iters/s
+
+running (0m48.9s), 0767/0768 VUs, 4735 complete and 0 interrupted iterations
+beli        [  44% ] 0220/0221 VUs  0m26.2s/1m0s  50.00 iters/s
+cek_kuota   [  44% ] 0547/0547 VUs  0m26.2s/1m0s  200.00 iters/s
+
+running (0m49.9s), 0787/0800 VUs, 4933 complete and 0 interrupted iterations
+beli        [  45% ] 0244/0244 VUs  0m27.2s/1m0s  50.00 iters/s
+cek_kuota   [  45% ] 0543/0556 VUs  0m27.2s/1m0s  200.00 iters/s
+
+running (0m50.9s), 0820/0826 VUs, 5124 complete and 0 interrupted iterations
+beli        [  47% ] 0268/0269 VUs  0m28.2s/1m0s  50.00 iters/s
+cek_kuota   [  47% ] 0552/0557 VUs  0m28.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:02Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m51.9s), 0786/0836 VUs, 5398 complete and 0 interrupted iterations
+beli        [  49% ] 0276/0278 VUs  0m29.2s/1m0s  50.00 iters/s
+cek_kuota   [  49% ] 0510/0558 VUs  0m29.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:03Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m52.9s), 0838/0854 VUs, 5574 complete and 0 interrupted iterations
+beli        [  50% ] 0285/0286 VUs  0m30.2s/1m0s  50.00 iters/s
+cek_kuota   [  50% ] 0553/0568 VUs  0m30.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:04Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m53.9s), 0779/0866 VUs, 5871 complete and 0 interrupted iterations
+beli        [  52% ] 0297/0298 VUs  0m31.2s/1m0s  50.00 iters/s
+cek_kuota   [  52% ] 0482/0568 VUs  0m31.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:05Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m54.9s), 0891/0893 VUs, 5972 complete and 0 interrupted iterations
+beli        [  54% ] 0308/0309 VUs  0m32.2s/1m0s  50.00 iters/s
+cek_kuota   [  54% ] 0583/0584 VUs  0m32.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:06Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m55.9s), 0869/0921 VUs, 6201 complete and 0 interrupted iterations
+beli        [  55% ] 0320/0322 VUs  0m33.2s/1m0s  50.00 iters/s
+cek_kuota   [  55% ] 0549/0599 VUs  0m33.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:07Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (0m56.9s), 0942/0944 VUs, 6336 complete and 0 interrupted iterations
+beli        [  57% ] 0333/0333 VUs  0m34.2s/1m0s  50.00 iters/s
+cek_kuota   [  57% ] 0609/0611 VUs  0m34.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:08Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (0m57.9s), 0960/0962 VUs, 6526 complete and 0 interrupted iterations
+beli        [  59% ] 0345/0346 VUs  0m35.2s/1m0s  50.00 iters/s
+cek_kuota   [  59% ] 0615/0616 VUs  0m35.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:09Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (0m58.9s), 0917/0977 VUs, 6800 complete and 0 interrupted iterations
+beli        [  60% ] 0358/0359 VUs  0m36.2s/1m0s  50.00 iters/s
+cek_kuota   [  60% ] 0559/0618 VUs  0m36.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:10Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (0m59.9s), 0905/0988 VUs, 7050 complete and 0 interrupted iterations
+beli        [  62% ] 0369/0370 VUs  0m37.2s/1m0s  50.00 iters/s
+cek_kuota   [  62% ] 0536/0618 VUs  0m37.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:11Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m00.9s), 0904/1000 VUs, 7289 complete and 0 interrupted iterations
+beli        [  64% ] 0382/0382 VUs  0m38.2s/1m0s  50.00 iters/s
+cek_kuota   [  64% ] 0522/0618 VUs  0m38.2s/1m0s  200.00 iters/s
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:12Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m01.9s), 0116/1004 VUs, 8323 complete and 0 interrupted iterations
+beli        [  65% ] 0116/0386 VUs  0m39.2s/1m0s  50.00 iters/s
+cek_kuota   [  65% ] 0000/0618 VUs  0m39.2s/1m0s  200.00 iters/s
+
+running (1m02.9s), 0000/1004 VUs, 8689 complete and 0 interrupted iterations
+beli        [  67% ] 0000/0386 VUs  0m40.2s/1m0s  50.00 iters/s
+cek_kuota   [  67% ] 0000/0618 VUs  0m40.2s/1m0s  200.00 iters/s
+
+running (1m03.9s), 0000/1004 VUs, 8939 complete and 0 interrupted iterations
+beli        [  69% ] 0000/0386 VUs  0m41.2s/1m0s  50.00 iters/s
+cek_kuota   [  69% ] 0000/0618 VUs  0m41.2s/1m0s  200.00 iters/s
+
+running (1m04.9s), 0000/1004 VUs, 9189 complete and 0 interrupted iterations
+beli        [  70% ] 0000/0386 VUs  0m42.2s/1m0s  50.00 iters/s
+cek_kuota   [  70% ] 0000/0618 VUs  0m42.2s/1m0s  200.00 iters/s
+
+running (1m05.9s), 0000/1004 VUs, 9439 complete and 0 interrupted iterations
+beli        [  72% ] 0000/0386 VUs  0m43.2s/1m0s  50.00 iters/s
+cek_kuota   [  72% ] 0000/0618 VUs  0m43.2s/1m0s  200.00 iters/s
+
+running (1m06.9s), 0000/1004 VUs, 9689 complete and 0 interrupted iterations
+beli        [  74% ] 0000/0386 VUs  0m44.2s/1m0s  50.00 iters/s
+cek_kuota   [  74% ] 0000/0618 VUs  0m44.2s/1m0s  200.00 iters/s
+
+running (1m07.9s), 0000/1004 VUs, 9939 complete and 0 interrupted iterations
+beli        [  75% ] 0000/0386 VUs  0m45.2s/1m0s  50.00 iters/s
+cek_kuota   [  75% ] 0000/0618 VUs  0m45.2s/1m0s  200.00 iters/s
+
+running (1m08.9s), 0000/1004 VUs, 10189 complete and 0 interrupted iterations
+beli        [  77% ] 0000/0386 VUs  0m46.2s/1m0s  50.00 iters/s
+cek_kuota   [  77% ] 0000/0618 VUs  0m46.2s/1m0s  200.00 iters/s
+
+running (1m09.9s), 0000/1004 VUs, 10439 complete and 0 interrupted iterations
+beli        [  79% ] 0000/0386 VUs  0m47.2s/1m0s  50.00 iters/s
+cek_kuota   [  79% ] 0000/0618 VUs  0m47.2s/1m0s  200.00 iters/s
+
+running (1m10.9s), 0000/1004 VUs, 10689 complete and 0 interrupted iterations
+beli        [  80% ] 0000/0386 VUs  0m48.2s/1m0s  50.00 iters/s
+cek_kuota   [  80% ] 0000/0618 VUs  0m48.2s/1m0s  200.00 iters/s
+
+running (1m11.9s), 0000/1004 VUs, 10939 complete and 0 interrupted iterations
+beli        [  82% ] 0000/0386 VUs  0m49.2s/1m0s  50.00 iters/s
+cek_kuota   [  82% ] 0000/0618 VUs  0m49.2s/1m0s  200.00 iters/s
+
+running (1m12.9s), 0000/1004 VUs, 11189 complete and 0 interrupted iterations
+beli        [  84% ] 0000/0386 VUs  0m50.2s/1m0s  50.00 iters/s
+cek_kuota   [  84% ] 0000/0618 VUs  0m50.2s/1m0s  200.00 iters/s
+
+running (1m13.9s), 0001/1004 VUs, 11438 complete and 0 interrupted iterations
+beli        [  85% ] 0000/0386 VUs  0m51.2s/1m0s  50.00 iters/s
+cek_kuota   [  85% ] 0001/0618 VUs  0m51.2s/1m0s  200.00 iters/s
+
+running (1m14.9s), 0000/1004 VUs, 11689 complete and 0 interrupted iterations
+beli        [  87% ] 0000/0386 VUs  0m52.2s/1m0s  50.00 iters/s
+cek_kuota   [  87% ] 0000/0618 VUs  0m52.2s/1m0s  200.00 iters/s
+
+running (1m15.9s), 0019/1004 VUs, 11920 complete and 0 interrupted iterations
+beli        [  89% ] 0015/0386 VUs  0m53.2s/1m0s  50.00 iters/s
+cek_kuota   [  89% ] 0004/0618 VUs  0m53.2s/1m0s  200.00 iters/s
+
+running (1m16.9s), 0265/1004 VUs, 11924 complete and 0 interrupted iterations
+beli        [  90% ] 0061/0386 VUs  0m54.2s/1m0s  50.00 iters/s
+cek_kuota   [  90% ] 0204/0618 VUs  0m54.2s/1m0s  200.00 iters/s
+
+running (1m17.9s), 0311/1004 VUs, 12128 complete and 0 interrupted iterations
+beli        [  92% ] 0108/0386 VUs  0m55.2s/1m0s  50.00 iters/s
+cek_kuota   [  92% ] 0203/0618 VUs  0m55.2s/1m0s  200.00 iters/s
+
+running (1m18.9s), 0366/1004 VUs, 12323 complete and 0 interrupted iterations
+beli        [  94% ] 0158/0386 VUs  0m56.2s/1m0s  50.00 iters/s
+cek_kuota   [  94% ] 0208/0618 VUs  0m56.2s/1m0s  200.00 iters/s
+
+running (1m19.9s), 0414/1004 VUs, 12525 complete and 0 interrupted iterations
+beli        [  95% ] 0203/0386 VUs  0m57.2s/1m0s  50.00 iters/s
+cek_kuota   [  95% ] 0211/0618 VUs  0m57.2s/1m0s  200.00 iters/s
+
+running (1m20.9s), 0476/1004 VUs, 12713 complete and 0 interrupted iterations
+beli        [  97% ] 0253/0386 VUs  0m58.2s/1m0s  50.00 iters/s
+cek_kuota   [  97% ] 0223/0618 VUs  0m58.2s/1m0s  200.00 iters/s
+
+running (1m21.9s), 0570/1004 VUs, 12869 complete and 0 interrupted iterations
+beli        [  99% ] 0302/0386 VUs  0m59.2s/1m0s  50.00 iters/s
+cek_kuota   [  99% ] 0268/0618 VUs  0m59.2s/1m0s  200.00 iters/s
+
+running (1m22.9s), 0600/1004 VUs, 13041 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+
+running (1m23.9s), 0596/1004 VUs, 13045 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+
+running (1m24.9s), 0581/1004 VUs, 13060 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:36Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m25.9s), 0570/1004 VUs, 13071 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:37Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (1m26.9s), 0389/1004 VUs, 13252 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:38Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m27.9s), 0331/1004 VUs, 13310 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:39Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (1m28.9s), 0276/1004 VUs, 13365 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:40Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m29.9s), 0204/1004 VUs, 13437 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:41Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+
+running (1m30.9s), 0141/1004 VUs, 13500 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γåô [ 100% ] 0259/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Get \"http://app:3000/api/concerts/1\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:42Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m31.9s), 0041/1004 VUs, 13600 complete and 0 interrupted iterations
+beli      Γåô [ 100% ] 0341/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γ£ô [ 100% ] 0000/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+time="2026-12-03T16:49:43Z" level=warning msg="Request Failed" error="Post \"http://app:3000/api/orders\": request timeout"
+
+running (1m32.7s), 0000/1004 VUs, 13641 complete and 0 interrupted iterations
+beli      Γ£ô [ 100% ] 0000/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γ£ô [ 100% ] 0000/0618 VUs  1m0s  200.00 iters/s
+     checks[2m.........................:[0m [36m92.86%[0m [36;2mΓ£ô 10258[0m      [36;2mΓ£ù 788[0m   
+     data_received[2m..................:[0m [36m7.6 MB[0m [36;2m82 kB/s[0m
+     data_sent[2m......................:[0m [36m1.3 MB[0m [36;2m14 kB/s[0m
+     dropped_iterations[2m.............:[0m [36m1360[0m   [36;2m14.674356/s[0m
+     http_req_blocked[2m...............:[0m avg=[36m138.34┬╡s[0m min=[36m2.66┬╡s[0m   med=[36m7.1┬╡s[0m    max=[36m103.09ms[0m p(90)=[36m327.44┬╡s[0m p(95)=[36m426.82┬╡s[0m
+     http_req_connecting[2m............:[0m avg=[36m84.07┬╡s[0m  min=[36m0s[0m       med=[36m0s[0m       max=[36m103.01ms[0m p(90)=[36m218.08┬╡s[0m p(95)=[36m271.38┬╡s[0m
+     http_req_duration[2m..............:[0m avg=[36m1.57s[0m    min=[36m99.91┬╡s[0m  med=[36m1.1ms[0m    max=[36m22.66s[0m   p(90)=[36m9.99s[0m    p(95)=[36m9.99s[0m   
+     [31mΓ£ù[0m { endpoint:availability }[2m....:[0m avg=[36m1.15s[0m    min=[36m99.91┬╡s[0m  med=[36m957.56┬╡s[0m max=[36m10.02s[0m   p(90)=[36m7.46s[0m    p(95)=[36m9.99s[0m   
+     [31mΓ£ù[0m { endpoint:order }[2m...........:[0m avg=[36m3.34s[0m    min=[36m2.07ms[0m   med=[36m5.83ms[0m   max=[36m10s[0m      p(90)=[36m9.99s[0m    p(95)=[36m10s[0m     
+       { expected_response:true }[2m...:[0m avg=[36m610.59ms[0m min=[36m99.91┬╡s[0m  med=[36m1.01ms[0m   max=[36m22.66s[0m   p(90)=[36m1.01s[0m    p(95)=[36m6.77s[0m   
+   [31mΓ£ù[0m http_req_failed[2m................:[0m [36m10.26%[0m [36;2mΓ£ô 1401[0m       [36;2mΓ£ù 12241[0m 
+     http_req_receiving[2m.............:[0m avg=[36m99.17┬╡s[0m  min=[36m0s[0m       med=[36m79.93┬╡s[0m  max=[36m11.58ms[0m  p(90)=[36m166.69┬╡s[0m p(95)=[36m197.42┬╡s[0m
+     http_req_sending[2m...............:[0m avg=[36m64.47┬╡s[0m  min=[36m7.96┬╡s[0m   med=[36m34.57┬╡s[0m  max=[36m13.16ms[0m  p(90)=[36m77.56┬╡s[0m  p(95)=[36m98.76┬╡s[0m 
+     http_req_tls_handshaking[2m.......:[0m avg=[36m0s[0m       min=[36m0s[0m       med=[36m0s[0m       max=[36m0s[0m       p(90)=[36m0s[0m       p(95)=[36m0s[0m      
+     http_req_waiting[2m...............:[0m avg=[36m1.57s[0m    min=[36m0s[0m       med=[36m916.96┬╡s[0m max=[36m22.66s[0m   p(90)=[36m9.99s[0m    p(95)=[36m9.99s[0m   
+     http_reqs[2m......................:[0m [36m13642[0m  [36;2m147.196743/s[0m
+     iteration_duration[2m.............:[0m avg=[36m1.57s[0m    min=[36m510.45┬╡s[0m med=[36m1.4ms[0m    max=[36m10.02s[0m   p(90)=[36m10s[0m      p(95)=[36m10s[0m     
+     iterations[2m.....................:[0m [36m13641[0m  [36;2m147.185953/s[0m
+     orders_success[2m.................:[0m [36m1982[0m   [36;2m21.385716/s[0m
+     timeouts[2m.......................:[0m [36m1401[0m   [36;2m15.116745/s[0m
+     vus[2m............................:[0m [36m36[0m     [36;2mmin=0[0m        [36;2mmax=958[0m 
+     vus_max[2m........................:[0m [36m1004[0m   [36;2mmin=30[0m       [36;2mmax=1004[0m
+running (1m32.7s), 0000/1004 VUs, 13641 complete and 0 interrupted iterations
+beli      Γ£ô [ 100% ] 0000/0386 VUs  1m0s  50.00 iters/s
+cek_kuota Γ£ô [ 100% ] 0000/0618 VUs  1m0s  200.00 iters/s
+time="2026-12-03T16:49:44Z" level=error msg="thresholds on metrics 'http_req_duration{endpoint:availability}, http_req_duration{endpoint:order}, http_req_failed' have been crossed"
+

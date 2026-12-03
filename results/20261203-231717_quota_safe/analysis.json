@@ -1,0 +1,54 @@
+{
+  "runId": "20261203-231717_quota_safe",
+  "test": "quota",
+  "mode": "safe",
+  "config": {
+    "runId": "20261203-231717_quota_safe",
+    "test": "quota",
+    "mode": "safe",
+    "label": "",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "k6Env": {},
+    "baseline": "",
+    "k6ExitCode": 0,
+    "startedAt": "2026-12-03T16:17:17.7449080Z",
+    "finishedAt": "2026-12-03T16:17:35.6305417Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": false
+  },
+  "durationSec": 0.319,
+  "endpoints": {
+    "order": {
+      "count": 550,
+      "rps": 1724.1379256296616,
+      "p50": 318.233966,
+      "p95": 414.089703,
+      "p99": 417.117675,
+      "errorRate": 0,
+      "successPerSec": 313.4796228417566
+    }
+  },
+  "counters": {
+    "orders_success": 100,
+    "orders_sold_out": 443,
+    "orders_duplicate": 7,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 0,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 0,
+  "offered": {
+    "order": 550
+  },
+  "served": {
+    "availability": 0,
+    "order": 550
+  },
+  "saturation": {
+    "maxCpuPct": 74.04,
+    "saturated": false
+  },
+  "verify": "== 1. Kuota per kategori (jumlah_order harus <= quota, sold harus = jumlah_order) ==\n kategori_id | kategori | quota | sold | jumlah_order | ok_kuota | ok_sold \n-------------+----------+-------+------+--------------+----------+---------\n           1 | Festival |   100 |  100 |          100 | t        | t\n(1 row)\n\n== 2. Pembelian ganda (user dengan lebih dari 1 order untuk konser yang sama) ==\n user_id | concert_id | jumlah \n---------+------------+--------\n(0 rows)\n\n== 3. Ringkasan ==\n total_order | total_kuota | tiket_melebihi_kuota | user_beli_ganda | order_ganda | kategori_sold_tidak_cocok | hasil \n-------------+-------------+----------------------+-----------------+-------------+---------------------------+-------\n         100 |         100 |                    0 |               0 |           0 |                         0 | PASS\n(1 row)\n\n"
+}

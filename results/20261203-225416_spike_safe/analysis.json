@@ -1,0 +1,178 @@
+{
+  "runId": "20261203-225416_spike_safe",
+  "test": "spike",
+  "mode": "safe",
+  "config": {
+    "runId": "20261203-225416_spike_safe",
+    "test": "spike",
+    "mode": "safe",
+    "label": "",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "k6Env": {
+      "C": 300
+    },
+    "baseline": "results\\20261203-213632_load_safe",
+    "k6ExitCode": 99,
+    "startedAt": "2026-12-03T15:54:16.9016867Z",
+    "finishedAt": "2026-12-03T16:04:28.2798062Z",
+    "gitCommit": "d2a6576",
+    "gitDirty": false
+  },
+  "durationSec": 604.85,
+  "endpoints": {
+    "availability": {
+      "count": 180919,
+      "rps": 299.11382987468113,
+      "p50": 28.139347,
+      "p95": 2324.010295,
+      "p99": 4554.432666,
+      "errorRate": 0,
+      "successPerSec": 299.11382987468113
+    },
+    "order": {
+      "count": 27583,
+      "rps": 45.603042076472505,
+      "p50": 2051.075062,
+      "p95": 4747.235215,
+      "p99": 5946.725739,
+      "errorRate": 0.00003625421455244172,
+      "successPerSec": 43.63230553022463
+    }
+  },
+  "counters": {
+    "orders_success": 26391,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 1191,
+    "server_errors": 0,
+    "timeouts": 1,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 105950,
+  "offered": {
+    "availability": 260000,
+    "order": 54453
+  },
+  "served": {
+    "availability": 180919,
+    "order": 27582
+  },
+  "saturation": {
+    "maxCpuPct": 234.41,
+    "saturated": false
+  },
+  "phases": [
+    {
+      "name": "normal",
+      "startSec": 0,
+      "endSec": 120,
+      "endpoints": {
+        "availability": {
+          "count": 2401,
+          "rps": 20.008333333333333,
+          "p50": 1.474196,
+          "p95": 2.620227,
+          "p99": 5.11424,
+          "errorRate": 0,
+          "successPerSec": 20.008333333333333
+        },
+        "order": {
+          "count": 1,
+          "rps": 0.008333333333333333,
+          "p50": 1.478533,
+          "p95": 1.478533,
+          "p99": 1.478533,
+          "errorRate": 0,
+          "successPerSec": 0
+        }
+      },
+      "dropped": 0
+    },
+    {
+      "name": "pra_buka",
+      "startSec": 120,
+      "endSec": 240,
+      "endpoints": {
+        "availability": {
+          "count": 143766,
+          "rps": 1198.05,
+          "p50": 5.548823,
+          "p95": 1082.479644,
+          "p99": 1624.58597,
+          "errorRate": 0,
+          "successPerSec": 1198.05
+        },
+        "order": {
+          "count": 1190,
+          "rps": 9.916666666666666,
+          "p50": 3.070953,
+          "p95": 679.997646,
+          "p99": 949.756639,
+          "errorRate": 0,
+          "successPerSec": 0
+        }
+      },
+      "dropped": 13693
+    },
+    {
+      "name": "buka",
+      "startSec": 240,
+      "endSec": 300,
+      "endpoints": {
+        "availability": {
+          "count": 25912,
+          "rps": 431.8666666666667,
+          "p50": 2053.966089,
+          "p95": 4726.595269,
+          "p99": 5971.266082,
+          "errorRate": 0,
+          "successPerSec": 431.8666666666667
+        },
+        "order": {
+          "count": 22369,
+          "rps": 372.81666666666666,
+          "p50": 2106.570783,
+          "p95": 4965.148272,
+          "p99": 5959.000013,
+          "errorRate": 0,
+          "successPerSec": 372.81666666666666
+        }
+      },
+      "dropped": 89810
+    },
+    {
+      "name": "pemulihan",
+      "startSec": 300,
+      "endSec": 605,
+      "endpoints": {
+        "availability": {
+          "count": 8840,
+          "rps": 28.983606557377048,
+          "p50": 2.078027,
+          "p95": 2518.388022,
+          "p99": 3285.742284,
+          "errorRate": 0,
+          "successPerSec": 28.983606557377048
+        },
+        "order": {
+          "count": 4023,
+          "rps": 13.190163934426229,
+          "p50": 1774.415248,
+          "p95": 2674.350477,
+          "p99": 3867.609607,
+          "errorRate": 0.00024857071836937607,
+          "successPerSec": 13.186885245901639
+        }
+      },
+      "dropped": 2447
+    }
+  ],
+  "spikeEndSec": 300,
+  "baselineFrom": "20261203-213632_load_safe",
+  "baselineP95": {
+    "availability": 2.256306,
+    "order": 8.7436
+  },
+  "recovery": 160
+}

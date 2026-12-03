@@ -1,0 +1,17 @@
+{
+    "runId":  "20261203-221832_stress_safe",
+    "test":  "stress",
+    "mode":  "safe",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "k6Env":  {
+                  "C":  300
+              },
+    "baseline":  "results\\20261203-213632_load_safe",
+    "k6ExitCode":  99,
+    "startedAt":  "2026-12-03T15:18:32.6416811Z",
+    "finishedAt":  "2026-12-03T15:33:07.3703761Z",
+    "gitCommit":  "d2a6576",
+    "gitDirty":  false
+}
