@@ -1,0 +1,4 @@
+node_modules/
+results/**/raw.csv.gz
+.env
+.superpowers/
