@@ -1,6 +1,6 @@
 # Hasil Eksperimen RushTix
 
-Tanggal pengujian: 3 Desember 2026 · Lingkungan: laptop Windows 11 (Intel Core 5 210H, RAM 16 GB), Docker Desktop.
+Tanggal pengujian: 3–4 Desember 2026 (Run 9 soak: 4 Desember malam) · Lingkungan: laptop Windows 11 (Intel Core 5 210H, RAM 16 GB), Docker Desktop.
 Aplikasi dibatasi **1 CPU / 512 MB**, PostgreSQL **2 CPU / 1 GB**, k6 maksimal **6 CPU / 2.000 VU**.
 Semua angka diambil dari `results/<runId>/analysis.md` (setiap angka menyebut runId-nya).
 
@@ -27,6 +27,8 @@ SLO: p95 cek kuota < 500 ms, p95 beli < 1.000 ms, error (5xx + timeout) < 1%.
 | Pra-buka saja sudah melanggar SLO | **Tidak kokoh** | 3 run pagi ya, 1 run malam tidak |
 | Cache mempercepat cek kuota | **Kokoh** | p95 1,6–4,7 ms di semua run dengan cache |
 | Cache menaikkan kapasitas pembelian | **Belum bisa disimpulkan** | Tertutup macetnya I/O lingkungan (lihat Run 8) |
+| Tidak ada memory leak / degradasi selama 1 jam | **Kokoh** | RAM app datar 128–147 MiB, p95 menit 10–50 datar, data konsisten (Run 9) |
+| Latensi soak (p95 beli 4,8 dtk pada 65% C) | **Tidak sah** | CPU host direbut container lain; saat container itu tenang, p95 beli 6 ms (Run 9) |
 
 ## Detail per run
 
@@ -116,9 +118,10 @@ Kolom `sold` di mode naive juga tidak cocok dengan jumlah order (*lost update*).
 ### Run 8 — Scalability / tuning (cache cek kuota 1 detik)
 
 **Percobaan pertama TIDAK SAH** (`231837_capacity_safe_tuned`, `233601_spike_safe_tuned`).
-Hasilnya ekstrem (p95 beli ±10 detik bahkan di 50 order/s). Investigasi A/B/A menunjukkan penyebabnya
-**volume database yang melambat setelah ±35 run berat**, bukan cache (rincian: `CHANGELOG_FIXES.md` Fix #3,
-folder `*_diagcache`, `*_diagnocache`, `*_diagcache2`, `*_diagfresh`). Run 8 diulang berpasangan, semuanya dengan volume database baru (`-FreshDb`).
+Hasilnya ekstrem (p95 beli ±10 detik bahkan di 50 order/s). Investigasi A/B/A membuktikan penyebabnya **bukan cache**
+(rincian: `CHANGELOG_FIXES.md` Fix #3, folder `*_diagcache`, `*_diagnocache`, `*_diagcache2`, `*_diagfresh`).
+Dugaan awal "volume database melambat" kemudian terbantah: penyebab sebenarnya adalah **disk VM Docker yang macet secara
+intermiten** (lihat di bawah). Run 8 diulang berpasangan, semuanya dengan volume database baru (`-FreshDb`).
 
 **Run ulang berpasangan (semua `-FreshDb`) — hasil TIDAK MEYAKINKAN:**
 
@@ -138,8 +141,51 @@ Yang **bisa** disimpulkan dari Run 8:
 - Dampak cache terhadap **kapasitas pembelian belum bisa disimpulkan**, karena tertutup oleh macetnya I/O lingkungan.
   Perlu diulang di lingkungan yang lebih tenang (container project lain dihentikan).
 
-### Run 9 — Soak
-Tidak dijalankan (opsional, ±1 jam). Perintah: `.\scripts\run-test.ps1 -Test soak -FreshDb -K6Env @{C=300}`.
+### Run 9 — Soak / endurance · `20261204-192931_soak_safe` (4 Desember 2026, malam, `-FreshDb`)
+
+Beban konstan **60 menit**: 195 beli/detik + 780 cek kuota/detik = 975 request/detik (0,65 × ±1.500 request/detik kapasitas
+dari Run 3). Direncanakan 3,51 juta request. Threshold SLO **FAIL** (k6 exit 99).
+
+| Endpoint | Request terkirim | p50 | p95 | p99 | Error (timeout) | Sukses/detik | Tidak terlayani |
+|---|---|---|---|---|---|---|---|
+| cek kuota | 2.394.937 | 783 ms | 1.975 ms | 7.769 ms | 0,75% | 660 (dari 780) | 15,4% |
+| beli | 675.680 | 922 ms | 4.789 ms | 10.000 ms | 2,59% | 183 (dari 195) | 6,2% |
+
+Tren per blok 10 menit (dari `raw.csv.gz`, persentil dihitung per blok):
+
+| Menit | p95 cek kuota | p95 beli | Timeout beli | CPU app (rata-rata) | RAM app |
+|---|---|---|---|---|---|
+| 0–10 | 9.991 ms | 10.000 ms | 13.485 | 81% | 135 MiB |
+| 10–20 | 1.716 ms | 1.953 ms | 85 | 96% | 137 MiB |
+| 20–30 | 1.565 ms | 1.669 ms | 0 | 98% | 133 MiB |
+| 30–40 | 1.446 ms | 1.572 ms | 0 | 95% | 130 MiB |
+| 40–50 | 1.653 ms | 1.743 ms | 0 | 97% | 138 MiB |
+| 50–60 | 2.946 ms | 6.637 ms | 3.906 | 80% | 138 MiB |
+
+**Ketahanan jangka panjang (tujuan soak) — tidak ada degradasi:**
+- **Tidak ada memory leak:** RAM app bergerak di 128–147 MiB (batas 512 MiB) sepanjang 60 menit tanpa tren naik.
+  RAM PostgreSQL 209–243 MiB (cache halaman terisi, lalu stabil).
+- **Tidak ada latensi merayap:** p95 beli di menit 10–50 datar 1,57–1,95 detik, padahal tabel `orders` tumbuh menjadi
+  675.680 baris (82 MB).
+- **0 error 5xx, tidak ada crash.** 35.352 timeout seluruhnya terjadi di menit 0–11 dan 56–57. Menit 12–55
+  (44 menit berturut-turut) tanpa satu pun timeout.
+- **Data tetap konsisten:** 675.680 order = `sold` 675.680, 0 pembelian ganda.
+- **Timeout ≠ gagal beli:** 17.476 pembelian yang timeout di sisi klien (>10 dtk) **tetap tercatat** di database
+  (658.204 sukses + 17.476 timeout = 675.680 order). Pengguna melihat "gagal", padahal tiketnya sudah terbeli.
+
+**Mengapa SLO gagal pada beban "hanya" 65% kapasitas — gangguan lingkungan, bukan RushTix:**
+- Menit 10–55: CPU app **95–100%** untuk 975 request/detik, padahal di Run 3 (`215408`) anak tangga 1.000 request/detik
+  hanya butuh CPU app **60–70%**. Biaya CPU per request ±1,4× lebih mahal dibanding Run 3, dan ±1,6× dibanding menit 58 soak.
+- Selama soak, container cluster kind `task-tracker-control-plane` (project lain) memakai **45–65% CPU** (kemarin ±25–35%).
+  Di menit 56 container itu melonjak ke 242%, lalu turun ke ±25%. Di menit 58 (container itu tenang, tanpa
+  macet I/O), RushTix melayani beban yang **sama** dengan CPU app ±60% dan p95 beli **6 ms** (p50 2 ms), memenuhi SLO.
+  Di menit 59 CPU app tetap rendah (±50%), tetapi p95 beli naik lagi ke 6,1 detik karena macet I/O.
+- Menit 0–1, 5–7, 56–57, dan 59 menunjukkan pola **macet I/O** yang sama dengan Run 8: CPU app dan DB turun, sementara
+  latensi naik (sampai batas timeout 10 detik).
+
+Kesimpulan Run 9: **soak sah untuk pertanyaan ketahanan** (tidak ada memory leak, tidak ada degradasi seiring waktu,
+data konsisten). Angka latensi absolutnya **tidak sah** sebagai ukuran performa RushTix, karena kapasitas efektif host
+turun akibat container lain. Perlu diulang di lingkungan tenang untuk angka latensi.
 
 ## Validitas dan batasan
 
@@ -157,6 +203,8 @@ Tidak dijalankan (opsional, ±1 jam). Perintah: `.\scripts\run-test.ps1 -Test so
 - Di host Docker yang sama berjalan container project lain (cluster kind `task-tracker-control-plane`, `studmate-postgres`)
   sepanjang pengujian. Pengukuran tanpa beban uji (pgbench) menunjukkan **disk VM Docker macet secara intermiten**
   (commit turun 5–10× selama ±25 detik). Ini batasan utama pengujian, dan karena inilah Run 8 tidak meyakinkan.
+  Run 9 menambah bukti kedua: **CPU** juga direbut. Saat `task-tracker-control-plane` memakai 45–65% CPU, biaya CPU per
+  request RushTix ±1,4–1,6× lebih mahal; saat container itu turun ke ±25%, beban yang sama kembali ringan.
 - Run 2–7 dijalankan berurutan pada satu volume database. Latensi di fase normal semua run konsisten (p95 cek kuota 2,3–2,9 ms),
   tetapi variasi recovery time (5–150 dtk) dan perbedaan hasil pra-buka pagi vs malam kemungkinan ikut dipengaruhi gangguan I/O tersebut.
 - **Rekomendasi pengulangan:** hentikan container project lain, jalankan setiap run dengan `-FreshDb`, dan ukur pgbench

@@ -1,4 +1,37 @@
+# --- Dependencies ---
 node_modules/
+
+# --- Data mentah hasil k6 (besar: 20–370 MB/file, melebihi batas 100 MB GitHub) ---
+# Ringkasan (analysis.md/json, summary, docker-stats.jsonl, k6.log) tetap di-commit sebagai bukti.
 results/**/raw.csv.gz
+results/**/raw.csv
+results/**/*.tmp
+
+# --- Rahasia / konfigurasi lokal ---
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# --- Alat bantu sesi AI (lokal) ---
 .superpowers/
+
+# --- Log & artefak tes Node ---
+npm-debug.log*
+yarn-error.log*
+coverage/
+.nyc_output/
+
+# --- Sisa build PDF (HTML perantara) ---
+docs/**/*.html
+
+# --- Editor & OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

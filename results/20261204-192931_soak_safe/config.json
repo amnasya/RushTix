@@ -1,0 +1,18 @@
+{
+    "runId":  "20261204-192931_soak_safe",
+    "test":  "soak",
+    "mode":  "safe",
+    "label":  "",
+    "poolSize":  10,
+    "cacheMs":  0,
+    "freshDb":  true,
+    "k6Env":  {
+                  "C":  300
+              },
+    "baseline":  "",
+    "k6ExitCode":  99,
+    "startedAt":  "2026-12-04T12:29:31.9913024Z",
+    "finishedAt":  "2026-12-04T13:30:04.8212775Z",
+    "gitCommit":  "f2c2128",
+    "gitDirty":  true
+}

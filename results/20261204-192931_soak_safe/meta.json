@@ -1,0 +1,22 @@
+{
+  "test": "soak",
+  "params": {
+    "C": 300,
+    "SOAK_MULT": 0.65,
+    "DURATION": 3600,
+    "AVAIL_RATIO": 4,
+    "availRate": 780,
+    "orderRate": 195
+  },
+  "phases": [
+    {
+      "name": "soak",
+      "startSec": 0,
+      "endSec": 3600
+    }
+  ],
+  "plannedIterations": {
+    "availability": 2808000,
+    "order": 702000
+  }
+}

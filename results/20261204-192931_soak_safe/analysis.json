@@ -1,0 +1,94 @@
+{
+  "runId": "20261204-192931_soak_safe",
+  "test": "soak",
+  "mode": "safe",
+  "config": {
+    "runId": "20261204-192931_soak_safe",
+    "test": "soak",
+    "mode": "safe",
+    "label": "",
+    "poolSize": 10,
+    "cacheMs": 0,
+    "freshDb": true,
+    "k6Env": {
+      "C": 300
+    },
+    "baseline": "",
+    "k6ExitCode": 99,
+    "startedAt": "2026-12-04T12:29:31.9913024Z",
+    "finishedAt": "2026-12-04T13:30:04.8212775Z",
+    "gitCommit": "f2c2128",
+    "gitDirty": true
+  },
+  "durationSec": 3599.313,
+  "endpoints": {
+    "availability": {
+      "count": 2394937,
+      "rps": 665.3872558455835,
+      "p50": 782.708697,
+      "p95": 1974.981945,
+      "p99": 7768.573556,
+      "errorRate": 0.007464079430899435,
+      "successPerSec": 660.4207525156438
+    },
+    "order": {
+      "count": 675680,
+      "rps": 187.7247130215717,
+      "p50": 921.827918,
+      "p95": 4788.502541,
+      "p99": 10000.134729,
+      "errorRate": 0.0258643144683874,
+      "successPerSec": 182.86934201049397
+    }
+  },
+  "counters": {
+    "orders_success": 658204,
+    "orders_sold_out": 0,
+    "orders_duplicate": 0,
+    "orders_not_open": 0,
+    "server_errors": 0,
+    "timeouts": 35352,
+    "unexpected_responses": 0
+  },
+  "droppedIterations": 439385,
+  "offered": {
+    "availability": 2808000,
+    "order": 702000
+  },
+  "served": {
+    "availability": 2377061,
+    "order": 658204
+  },
+  "saturation": {
+    "maxCpuPct": 254.99,
+    "saturated": false
+  },
+  "phases": [
+    {
+      "name": "soak",
+      "startSec": 0,
+      "endSec": 3600,
+      "endpoints": {
+        "availability": {
+          "count": 2394937,
+          "rps": 665.2602777777778,
+          "p50": 782.708697,
+          "p95": 1974.981945,
+          "p99": 7768.573556,
+          "errorRate": 0.007464079430899435,
+          "successPerSec": 660.2947222222223
+        },
+        "order": {
+          "count": 675680,
+          "rps": 187.6888888888889,
+          "p50": 921.827918,
+          "p95": 4788.502541,
+          "p99": 10000.134729,
+          "errorRate": 0.0258643144683874,
+          "successPerSec": 182.83444444444444
+        }
+      },
+      "dropped": 439225
+    }
+  ]
+}
